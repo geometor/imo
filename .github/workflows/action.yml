@@ -20,9 +20,5 @@ jobs:
       - name: Deploy Sphinx documentation
         uses: photon-platform/action-deploy-sphinx-gh-pages@v20
         with:
-
-          modules_repo_urls: |
-            https://github.com/geometor/model.git
-            https://github.com/geometor/imo.git
-
+          modules_repo_urls: 'https://github.com/geometor/model.git,https://github.com/geometor/divine.git,https://github.com/geometor/explorer.git,https://github.com/geometor/imo.git'
           python_version: '3.13'
