@@ -1,0 +1,53 @@
+src.geometor.imo.solutions.y1959_p4
+===================================
+
+.. py:module:: src.geometor.imo.solutions.y1959_p4
+
+.. autoapi-nested-parse::
+
+   IMO 1959/4 — Right Triangle with Geometric-Mean Median.
+
+   Problem statement:
+       Construct a right triangle with given hypotenuse c such that the median
+       drawn to the hypotenuse is the geometric mean of the two legs of the triangle.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.imo.solutions.y1959_p4.build_model
+   src.geometor.imo.solutions.y1959_p4.verify
+
+
+Module Contents
+---------------
+
+.. py:function:: build_model() -> geometor.model.Model
+
+   Construct the exact straightedge-and-compass solution for IMO 1959/4.
+
+   Uses hypotenuse ``AB`` of exact length ``c = 4`` over ``Q(sqrt(3))`` with
+   zero floating-point coordinates:
+
+   1. Given hypotenuse endpoints ``A = (-2, 0)``, ``B = (2, 0)`` and midpoint ``O = (0, 0)``.
+   2. Thales circle ``Omega = (O, A)`` of radius ``c / 2 = 2``.
+   3. Perpendicular to ``AB`` at ``O`` via equilateral poles ``U, V = (A, B) ∩ (B, A)``,
+      meeting ``Omega`` at top pole ``T = (0, 2)``.
+   4. Perpendicular bisector of ``OT`` via ``(O, T) ∩ (T, O)`` -> horizontal altitude line
+      ``l`` at exact height ``h = c / 4 = 1`` through midpoint ``H = (0, 1)``.
+   5. Intersections ``C = (sqrt(3), 1)`` and ``C1 = (-sqrt(3), 1)`` of ``l`` with ``Omega``
+      yield the two symmetric solutions (15°–75°–90° right triangles).
+
+   :returns: Exact float-free ``geometor.model.Model`` construction.
+
+
+.. py:function:: verify() -> geometor.imo.workbench.VerificationReport
+
+   Verify both the instantiated ``Model`` and generic symbolic proof for IMO 1959/4.
+
+   :returns: :class:`VerificationReport` with exact Rational Trigonometry & algebraic checks.
+
+

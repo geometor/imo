@@ -1,0 +1,1153 @@
+:order: 2
+:nav_title: 1970–1979
+:breadcrumb_title: 1970–1979
+
+.. _imo-decade-1970_1979:
+
+1970–1979 (IMO 12–21)
+=====================
+
+**60 problems** in this span · **21 geometry-flagged**.
+
+.. contents:: Years
+   :local:
+   :depth: 1
+
+IMO 1970 (3 geometry)
+---------------------
+
+.. _imo-prob-1970_p1:
+
+IMO 1970/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let M be a point on the side AB of ∆ABC. Let r1 , r2 and r be the radii
+   | of the inscribed circles of triangles AM C, BM C and ABC. Let q1 , q2 and q
+   | be the radii of the escribed circles of the same triangles that lie in the angle
+   | ACB. Prove that
+   | r
+   | r1 r2
+   | ·
+   | = .
+   | q1 q2
+   | q
+
+.. _imo-prob-1970_p2:
+
+IMO 1970/2
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let a, b and n be integers greater than 1, and let a and b be the bases of
+   | two number systems. An−1 and An are numbers in the system with base a,
+   | and Bn−1 and Bn are numbers in the system with base b; these are related as
+   | follows:
+   | An = xn xn−1 · · · x0 , An−1 = xn−1 xn−2 · · · x0 ,
+   | Bn = xn xn−1 · · · x0 , Bn−1 = xn−1 xn−2 · · · x0 ,
+   | xn 6= 0, xn−1 6= 0.
+   | Prove:
+   |
+   | An−1
+   | Bn−1
+   | <
+   | if and only if a > b.
+   | An
+   | Bn
+
+.. _imo-prob-1970_p3:
+
+IMO 1970/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | The real numbers a0 , a1 , ..., an , ... satisfy the condition:
+   | 1 = a0 ≤ a1 ≤ a2 ≤ · · · ≤ an ≤ · · · .
+   | The numbers b1 , b2 , ..., bn , ... are defined by
+   | bn =
+   |
+   | n µ
+   | X
+   | k=1
+   |
+   | ak−1
+   | 1−
+   | ak
+   |
+   | ¶
+   |
+   | √ .
+   | ak
+   |
+   | (a) Prove that 0 ≤ bn < 2 for all n.
+   | (b) Given c with 0 ≤ c < 2, prove that there exist numbers a0 , a1 , ... with
+   | the above properties such that bn > c for large enough n.
+
+.. _imo-prob-1970_p4:
+
+IMO 1970/4
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Find the set of all positive integers n with the property that the set {n, n +
+   | 1, n + 2, n + 3, n + 4, n + 5} can be partitioned into two sets such that the
+   | product of the numbers in one set equals the product of the numbers in the
+   | other set.
+
+.. _imo-prob-1970_p5:
+
+IMO 1970/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | In the tetrahedron ABCD, angle BDC is a right angle. Suppose that the
+   | foot H of the perpendicular from D to the plane ABC is the intersection of
+   | the altitudes of ∆ABC. Prove that
+   | (AB + BC + CA)2 ≤ 6(AD2 + BD2 + CD2 ).
+   | For what tetrahedra does equality hold?
+
+.. _imo-prob-1970_p6:
+
+IMO 1970/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | In a plane there are 100 points, no three of which are collinear. Consider all
+   | possible triangles having these points as vertices. Prove that no more than
+   | 70% of these triangles are acute-angled.
+
+IMO 1971 (3 geometry)
+---------------------
+
+.. _imo-prob-1971_p1:
+
+IMO 1971/1
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that the following assertion is true for n = 3 and n = 5, and that it is
+   | false for every other natural number n > 2 :
+   | If a1 , a2 , ..., an are arbitrary real numbers, then
+   | (a1 − a2 )(a1 − a3 ) · · · (a1 − an ) + (a2 − a1 )(a2 − a3 ) · · · (a2 − an )
+   | + · · · + (an − a1 )(an − a2 ) · · · (an − an−1 ) ≥ 0
+
+.. _imo-prob-1971_p2:
+
+IMO 1971/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Consider a convex polyhedron P1 with nine vertices A1 A2 , ..., A9 ; let Pi be
+   | the polyhedron obtained from P1 by a translation that moves vertex A1 to
+   | Ai (i = 2, 3, ..., 9). Prove that at least two of the polyhedra P1 , P2 , ..., P9 have
+   | an interior point in common.
+
+.. _imo-prob-1971_p3:
+
+IMO 1971/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that the set of integers of the form 2k − 3(k = 2, 3, ...) contains an
+   | infinite subset in which every two members are relatively prime.
+
+.. _imo-prob-1971_p4:
+
+IMO 1971/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | All the faces of tetrahedron ABCD are acute-angled triangles. We consider
+   | all closed polygonal paths of the form XY ZT X defined as follows: X is a
+   | point on edge AB distinct from A and B; similarly, Y, Z, T are interior points
+   | of edges BCCD, DA, respectively. Prove:
+   | (a) If 6 DAB + 6 BCD 6= 6 CDA + 6 ABC, then among the polygonal paths,
+   | there is none of minimal length.
+   | (b) If 6 DAB + 6 BCD = 6 CDA + 6 ABC, then there are infinitely many
+   | shortest polygonal paths, their common length being 2AC sin(α/2), where
+   | α = 6 BAC + 6 CAD + 6 DAB.
+
+.. _imo-prob-1971_p5:
+
+IMO 1971/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that for every natural number m, there exists a finite set S of points
+   | in a plane with the following property: For every point A in S, there are
+   | exactly m points in S which are at unit distance from A.
+
+.. _imo-prob-1971_p6:
+
+IMO 1971/6
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let A = (aij )(i, j = 1, 2, ..., n) be a square matrix whose elements are nonnegative integers. Suppose that whenever an element aij = 0, the sum of the
+   | elements in the ith row and the jth column is ≥ n. Prove that the sum of
+   | all the elements of the matrix is ≥ n2 /2.
+
+IMO 1972 (2 geometry)
+---------------------
+
+.. _imo-prob-1972_p1:
+
+IMO 1972/1
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Prove that from a set of ten distinct two-digit numbers (in the decimal system), it is possible to select two disjoint subsets whose members have the
+   | same sum.
+
+.. _imo-prob-1972_p2:
+
+IMO 1972/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Prove that if n ≥ 4, every quadrilateral that can be inscribed in a circle can
+   | be dissected into n quadrilaterals each of which is inscribable in a circle.
+
+.. _imo-prob-1972_p3:
+
+IMO 1972/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let m and n be arbitrary non-negative integers. Prove that
+   | (2m)!(2n)!
+   | m0n!(m + n)!
+   | is an integer. (0! = 1.)
+
+.. _imo-prob-1972_p4:
+
+IMO 1972/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all solutions (x1 , x2 , x3 , x4 , x5 ) of the system of inequalities
+   | (x21 − x3 x5 )(x22 − x3 x5 )
+   | (x22 − x4 x1 )(x23 − x4 x1 )
+   | (x23 − x5 x2 )(x24 − x5 x2 )
+   | (x24 − x1 x3 )(x25 − x1 x3 )
+   | (x25 − x2 x4 )(x21 − x2 x4 )
+   |
+   | ≤
+   | ≤
+   | ≤
+   | ≤
+   | ≤
+   |
+   | where x1 , x2 , x3 , x4 , x5 are positive real numbers.
+
+.. _imo-prob-1972_p5:
+
+IMO 1972/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let f and g be real-valued functions defined for all real values of x and y,
+   | and satisfying the equation
+   | f (x + y) + f (x − y) = 2f (x)g(y)
+   | for all x, y. Prove that if f (x) is not identically zero, and if \|f (x)\| ≤ 1 for all
+   | x, then \|g(y)\| ≤ 1 for all y.
+
+.. _imo-prob-1972_p6:
+
+IMO 1972/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Given four distinct parallel planes, prove that there exists a regular tetrahedron with a vertex on each plane.
+
+IMO 1973 (3 geometry)
+---------------------
+
+.. _imo-prob-1973_p1:
+
+IMO 1973/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | −−→ −−→
+   | −−→
+   | Point O lies on line g; OP1 , OP2 , ..., OPn are unit vectors such that points
+   | P1 , P2 , ..., Pn all lie in a plane containing g and on one side of g. Prove that
+   | if n is odd,
+   | ¯−−→ −−→
+   | −−→¯¯
+   | ¯
+   | ¯OP1 + OP2 + · · · + OPn ¯ ≥ 1
+   | ¯−−→¯
+   | −−→
+   | ¯
+   | ¯
+   | Here ¯OM ¯ denotes the length of vector OM .
+
+.. _imo-prob-1973_p2:
+
+IMO 1973/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Determine whether or not there exists a finite set M of points in space not
+   | lying in the same plane such that, for any two points A and B of M, one can
+   | select two other points C and D of M so that lines AB and CD are parallel
+   | and not coincident.
+
+.. _imo-prob-1973_p3:
+
+IMO 1973/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let a and b be real numbers for which the equation
+   | x4 + ax3 + bx2 + ax + 1 = 0
+   | has at least one real solution. For all such pairs (a, b), find the minimum
+   | value of a2 + b2 .
+
+.. _imo-prob-1973_p4:
+
+IMO 1973/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | A soldier needs to check on the presence of mines in a region having the
+   | shape of an equilateral triangle. The radius of action of his detector is equal
+   | to half the altitude of the triangle. The soldier leaves from one vertex of the
+   | triangle. What path shouid he follow in order to travel the least possible
+   | distance and still accomplish his mission?
+
+.. _imo-prob-1973_p5:
+
+IMO 1973/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | G is a set of non-constant functions of the real variable x of the form
+   | f (x) = ax + b, a and b are real numbers,
+   | and G has the following properties:
+   | (a) If f and g are in G, then g ◦ f is in G; here (g ◦ f )(x) = g[f (x)].
+   | (b) If f is in G, then its inverse f −1 is in G; here the inverse of f (x) = ax + b
+   | is f −1 (x) = (x − b)/a.
+   | (c) For every f in G, there exists a real number xf such that f (xf ) = xf .
+   | Prove that there exists a real number k such that f (k) = k for all f in G.
+
+.. _imo-prob-1973_p6:
+
+IMO 1973/6
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let a1 , a2 , ..., an be n positive numbers, and let q be a given real number such
+   | that 0 < q < 1. Find n numbers b1 , b2 , ..., bn for which
+   | (a) ak < bk for k = 1, 2, · · · , n,
+   | (b) q < bk+1
+   | < 1q for k = 1, 2, ..., n − 1,
+   | bk
+   | (c) b1 + b2 + · · · + bn < 1+q
+   | (a1 + a2 + · · · + an ).
+   | 1−q
+
+IMO 1974 (1 geometry)
+---------------------
+
+.. _imo-prob-1974_p1:
+
+IMO 1974/1
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Three players A, B and C play the following game: On each of three cards
+   | an integer is written. These three numbers p, q, r satisfy 0 < p < q < r. The
+   | three cards are shuffled and one is dealt to each player. Each then receives
+   | the number of counters indicated by the card he holds. Then the cards are
+   | shuffled again; the counters remain with the players.
+   | This process (shuffling, dealing, giving out counters) takes place for at least
+   | two rounds. After the last round, A has 20 counters in all, B has 10 and C
+   | has 9. At the last round B received r counters. Who received q counters on
+   | the first round?
+
+.. _imo-prob-1974_p2:
+
+IMO 1974/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | In the triangle ABC, prove that there is a point D on side AB such that CD
+   | is the geometric mean of AD and DB if and only if
+   | sin A sin B ≤ sin2
+
+.. _imo-prob-1974_p3:
+
+IMO 1974/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that the number
+   | n ≥ 0.
+   |
+   | Pn
+   |
+   | k=0
+   |
+   | ³
+   |
+   | ´
+   |
+   | 2n+1
+   | 2k+1
+   |
+   | C
+   | .
+   |
+   | 23k is not divisible by 5 for any integer
+
+.. _imo-prob-1974_p4:
+
+IMO 1974/4
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Consider decompositions of an 8 × 8 chessboard into p non-overlapping rectangles subject to the following conditions:
+   | (i) Each rectangle has as many white squares as black squares.
+   | (ii) If ai is the number of white squares in the i-th rectangle, then a1 < a2 <
+   | · · · < ap . Find the maximum value of p for which such a decomposition is
+   | possible. For this value of p, determine all possible sequences a1 , a2 , · · · , ap .
+
+.. _imo-prob-1974_p5:
+
+IMO 1974/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Determine all possible values of
+   | S=
+   |
+   | a
+   | b
+   | c
+   | d
+   | +
+   | +
+   | +
+   | a+b+d a+b+c b+c+d a+c+d
+   |
+   | where a, b, c, d are arbitrary positive numbers.
+
+.. _imo-prob-1974_p6:
+
+IMO 1974/6
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let P be a non-constant polynomial with integer coefficients. If n(P ) is
+   | the number of distinct integers k such that (P (k))2 = 1, prove that n(P ) −
+   | deg(P ) ≤ 2, where deg(P ) denotes the degree of the polynomial P.
+
+IMO 1975 (2 geometry)
+---------------------
+
+.. _imo-prob-1975_p1:
+
+IMO 1975/1
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let xi , yi (i = 1, 2, ..., n) be real numbers such that
+   | x1 ≥ x2 ≥ · · · ≥ xn and y1 ≥ y2 ≥ · · · ≥ yn .
+   | Prove that, if z1 , z2 , · · · , zn is any permutation of y1 , y2 , · · · , yn , then
+   | n
+   | X
+   |
+   | (xi − yi ) ≤
+   |
+   | i=1
+   |
+   | n
+   | X
+   |
+   | (xi − zi )2 .
+   |
+   | i=1
+
+.. _imo-prob-1975_p2:
+
+IMO 1975/2
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let a1 , a2 , a3, · · · be an infinite increasing sequence of positive integers. Prove
+   | that for every p ≥ 1 there are infinitely many am which can be written in
+   | the form
+   | am = xap + yaq
+   | with x, y positive integers and q > p.
+
+.. _imo-prob-1975_p3:
+
+IMO 1975/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, newclid``
+
+.. container:: imo-statement
+
+   | On the sides of an arbitrary triangle ABC, triangles ABR, BCP, CAQ are
+   | constructed externally with 6 CBP = 6 CAQ = 45◦ , 6 BCP = 6 ACQ =
+   | 30◦ , 6 ABR = 6 BAR = 15◦ . Prove that 6 QRP = 90◦ and QR = RP.
+
+.. _imo-prob-1975_p4:
+
+IMO 1975/4
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | When 44444444 is written in decimal notation, the sum of its digits is A. Let
+   | B be the sum of the digits of A. Find the sum of the digits of B. (A and B
+   | are written in decimal notation.)
+
+.. _imo-prob-1975_p5:
+
+IMO 1975/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: lattice-geometry]**
+
+**Toolsets:** ``geometor.model, sympy, sympy.ntheory``
+
+.. container:: imo-statement
+
+   | Determine, with proof, whether or not one can find 1975 points on the circumference of a circle with unit radius such that the distance between any
+   | two of them is a rational number.
+
+.. _imo-prob-1975_p6:
+
+IMO 1975/6
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all polynomials P, in two variables, with the following properties:
+   | (i) for a positive integer n and all real t, x, y
+   | P (tx, ty) = tn P (x, y)
+   |
+   | (that is, P is homogeneous of degree n),
+   | (ii) for all real a, b, c,
+   | P (b + c, a) + P (c + a, b) + P (a + b, c) = 0,
+   | (iii) P (1, 0) = 1.
+
+IMO 1976 (2 geometry)
+---------------------
+
+.. _imo-prob-1976_p1:
+
+IMO 1976/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | In a plane convex quadrilateral of area 32, the sum of the lengths of two
+   | opposite sides and one diagonal is 16. Determine all possible lengths of the
+   | other diagonal.
+
+.. _imo-prob-1976_p2:
+
+IMO 1976/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let P1 (x) = x2 − 2 and Pj (x) = P1 (Pj−1 (x)) for j = 2, 3, · · ·. Show that,
+   | for any positive integer n, the roots of the equation Pn (x) = x are real and
+   | distinct.
+
+.. _imo-prob-1976_p3:
+
+IMO 1976/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | A rectangular box can be filled completely with unit cubes. If one places as
+   | many cubes as possible, each with volume 2, in the box, so that their edges
+   | are parallel to the edges of the box, one can fill exactly 40% of the box.
+   | Determine the possible dimensions of all such boxes.
+
+.. _imo-prob-1976_p4:
+
+IMO 1976/4
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Determine, with proof, the largest number which is the product of positive
+   | integers whose sum is 1976.
+
+.. _imo-prob-1976_p5:
+
+IMO 1976/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Consider the system of p equations in q = 2p unknowns x1 , x2 , · · · , xq :
+   | a11 x1 + a12 x2 + · · · + a1q xq = 0
+   | a21 x1 + a22 x2 + · · · + a2q xq = 0
+   | ···
+   | ap1 x1 + ap2 x2 + · · · + apq xq = 0
+   | with every coefficient aij member of the set {−1, 0, 1}. Prove that the system
+   | has a solution (x1 , x2 , · · · , xq ) such that
+   | (a) all xj (j = 1, 2, ..., q) are integers,
+   | (b) there is at least one value of j for which xj 6= 0,
+   | (c) \|xj \| ≤ q(j = 1, 2, ..., q).
+
+.. _imo-prob-1976_p6:
+
+IMO 1976/6
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | A sequence {un } is defined by
+   | u0 = 2, u1 = 5/2, un+1 = un (u2n−1 − 2) − u1 for n = 1, 2, · · ·
+   |
+   | Prove that for positive integers n,
+   | n
+   |
+   | n
+   |
+   | [un ] = 2[2 −(−1) ]/3
+   | where [x] denotes the greatest integer ≤ x.
+
+IMO 1977 (1 geometry)
+---------------------
+
+.. _imo-prob-1977_p1:
+
+IMO 1977/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Equilateral triangles ABK, BCL, CDM, DAN are constructed inside the
+   | square ABCD. Prove that the midpoints of the four segments KL, LM, M N, N K
+   | and the midpoints of the eight segments AKBK, BL, CL, CM, DM, DN, AN
+   | are the twelve vertices of a regular dodecagon.
+
+.. _imo-prob-1977_p2:
+
+IMO 1977/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | In a finite sequence of real numbers the sum of any seven successive terms is
+   | negative, and the sum of any eleven successive terms is positive. Determine
+   | the maximum number of terms in the sequence.
+
+.. _imo-prob-1977_p3:
+
+IMO 1977/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let n be a given integer > 2, and let Vn be the set of integers 1 + kn, where
+   | k = 1, 2, .... A number m ∈ Vn is called indecomposable in Vn if there do not
+   | exist numbers p, q ∈ Vn such that pq = m. Prove that there exists a number
+   | r ∈ Vn that can be expressed as the product of elements indecomposable in
+   | Vn in more than one way. (Products which differ only in the order of their
+   | factors will be considered the same.)
+
+.. _imo-prob-1977_p4:
+
+IMO 1977/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Four real constants a, b, A, B are given, and
+   | f (θ) = 1 − a cos θ − b sin θ − A cos 2θ − B sin 2θ.
+   | Prove that if f (θ) ≥ 0 for all real θ, then
+   | a2 + b2 ≤ 2 and A2 + B 2 ≤ 1.
+
+.. _imo-prob-1977_p5:
+
+IMO 1977/5
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let a and b be positive integers. When a2 +b2 is divided by a+b, the quotient
+   | is q and the remainder is r. Find all pairs (a, b) such that q 2 + r = 1977.
+
+.. _imo-prob-1977_p6:
+
+IMO 1977/6
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let f (n) be a function defined on the set of all positive integers and having
+   | all its values in the same set. Prove that if
+   | f (n + 1) > f (f (n))
+   | for each positive integer n, then
+   | f (n) = n for each n.
+
+IMO 1978 (2 geometry)
+---------------------
+
+.. _imo-prob-1978_p1:
+
+IMO 1978/1
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | m and n are natural numbers with 1 ≤ m < n. In their decimal
+   | representations, the last three digits of 1978m are equal, respectively, to the
+   | last three digits of 1978n . Find m and n such that m + n has its least value.
+
+.. _imo-prob-1978_p2:
+
+IMO 1978/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | P is a given point inside a given sphere. Three mutually perpendicular rays from P intersect the sphere at points U, V, and W ; Q denotes the
+   | vertex diagonally opposite to P in the parallelepiped determined by P U, P V,
+   | and P W. Find the locus of Q for all such triads of rays from P
+
+.. _imo-prob-1978_p3:
+
+IMO 1978/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | The set of all positive integers is the union of two disjoint subsets
+   | {f (1), f (2), ..., f (n), ...}, {g(1), g(2), ..., g(n), ...}, where
+   | f (1) < f (2) < · · · < f (n) < · · · ,
+   | g(1) < g(2) < · · · < g(n) < · · · ,
+   | and
+   | g(n) = f (f (n)) + 1for all n ≥ 1.
+   | Determine f (240).
+
+.. _imo-prob-1978_p4:
+
+IMO 1978/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | In triangle ABC, AB = AC. A circle is tangent internally to the
+   | circumcircle of triangle ABC and also to sides AB, AC at P, Q, respectively.
+   | Prove that the midpoint of segment P Q is the center of the incircle of triangle
+   | ABC.
+
+.. _imo-prob-1978_p5:
+
+IMO 1978/5
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let {ak }(k = 1, 2, 3, ..., n, ...) be a sequence of distinct positive
+   | integers. Prove that for all natural numbers n,
+   | n
+   | X
+   | ak
+   | k=1 k
+   |
+   | ≥
+   |
+   | n
+   | X
+   | k=1 k
+   |
+   | .
+
+.. _imo-prob-1978_p6:
+
+IMO 1978/6
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | An international society has its members from six different countries.
+   | The list of members contains 1978 names, numbered 1, 2, ..., 1978. Prove that
+   | there is at least one member whose number is the sum of the numbers of two
+   | members from his own country, or twice as large as the number of one member
+   | from his own country.
+
+IMO 1979 (2 geometry)
+---------------------
+
+.. _imo-prob-1979_p1:
+
+IMO 1979/1
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let p and q be natural numbers such that
+   | p
+   | 1 1 1
+   | = 1 − + − + ··· −
+   | +
+   | .
+   | q
+   | 2 3 4
+   | 1318 1319
+   | Prove that p is divisible by 1979.
+
+.. _imo-prob-1979_p2:
+
+IMO 1979/2
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | A prism with pentagons A1 A2 A3 A4 A5 and B1 B2 B3 B4 B5 as top and
+   | bottom faces is given. Each side of the two pentagons and each of the linesegments Ai Bj for all i, j = 1, ..., 5, is colored either red or green. Every
+   | triangle whose vertices are vertices of the prism and whose sides have all
+   | been colored has two sides of a different color. Show that all 10 sides of the
+   | top and bottom faces are the same color.
+
+.. _imo-prob-1979_p3:
+
+IMO 1979/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Two circles in a plane intersect. Let A be one of the points of
+   | intersection. Starting simultaneously from A two points move with constant
+   | speeds, each point travelling along its own circle in the same sense. The two
+   | points return to A simultaneously after one revolution. Prove that there is
+   | a fixed point P in the plane such that, at any time, the distances from P to
+   | the moving points are equal.
+
+.. _imo-prob-1979_p4:
+
+IMO 1979/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Given a plane π, a point P in this plane and a point Q not in π,
+   | find all points R in π such that the ratio (QP + P A)/QR is a maximum.
+
+.. _imo-prob-1979_p5:
+
+IMO 1979/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all real numbers a for which there exist non-negative real
+   | numbers x1 , x2 , x3 , x4 , x5 satisfying the relations
+   | X
+   | k=1
+   |
+   | kxk = a,
+   |
+   | X
+   | k=1
+   |
+   | k 3 xk = a2 ,
+   |
+   | X
+   |
+   | k 5 xk = a 3 .
+   |
+   | k=1
+
+.. _imo-prob-1979_p6:
+
+IMO 1979/6
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let A and E be opposite vertices of a regular octagon. A frog starts
+   | jumping at vertex A. From any vertex of the octagon except E, it may jump
+   | to either of the two adjacent vertices. When it reaches vertex E, the frog
+   | stops and stays there.. Let an be the number of distinct paths of exactly n
+   | jumps ending at E. Prove that a2n−1 = 0,
+   | a2n = √ (xn−1 − y n−1 ), n = 1, 2, 3, · · · ,
+   | √
+   | √
+   | where x = 2 + 2 and y = 2 − 2.
+   | Note. A path of n jumps is a sequence of vertices (P0 , ..., Pn ) such that
+   | (i) P0 = A, Pn = E;
+   | (ii) for every i, 0 ≤ i ≤ n − 1, Pi is distinct from E;
+   | (iii) for every i, 0 ≤ i ≤ n − 1, Pi and Pi+1 are adjacent.

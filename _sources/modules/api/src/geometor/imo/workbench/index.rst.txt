@@ -1,0 +1,203 @@
+src.geometor.imo.workbench
+==========================
+
+.. py:module:: src.geometor.imo.workbench
+
+.. autoapi-nested-parse::
+
+   Solution registration, exact symbolic verification, and practice scaffolding.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.imo.workbench.CheckResult
+   src.geometor.imo.workbench.VerificationReport
+   src.geometor.imo.workbench.SolutionSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.imo.workbench.assert_model_exact
+   src.geometor.imo.workbench.imo_solution
+   src.geometor.imo.workbench.all_solutions
+   src.geometor.imo.workbench.get_solution
+   src.geometor.imo.workbench.verify_solution
+   src.geometor.imo.workbench.scaffold_solution
+
+
+Module Contents
+---------------
+
+.. py:class:: CheckResult
+
+   Single symbolic proof check outcome.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: passed
+      :type:  bool
+
+
+   .. py:attribute:: detail
+      :type:  str
+      :value: ''
+
+
+
+.. py:class:: VerificationReport
+
+   Aggregated verification result for one IMO solution.
+
+
+   .. py:attribute:: problem_id
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: passed
+      :type:  bool
+
+
+   .. py:attribute:: checks
+      :type:  tuple[CheckResult, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: summary
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: has_model
+      :type:  bool
+      :value: False
+
+
+
+.. py:class:: SolutionSpec
+
+   Registered exact symbolic solution for an IMO problem.
+
+
+   .. py:attribute:: problem_id
+      :type:  str
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: method
+      :type:  str
+
+
+   .. py:attribute:: field
+      :type:  str
+
+
+   .. py:attribute:: toolsets
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: verify_fn
+      :type:  collections.abc.Callable[[], VerificationReport]
+
+
+   .. py:attribute:: build_model_fn
+      :type:  collections.abc.Callable[[], geometor.model.Model] | None
+      :value: None
+
+
+
+   .. py:attribute:: summary
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: notes
+      :type:  tuple[str, ...]
+
+
+.. py:function:: assert_model_exact(model: geometor.model.Model) -> None
+
+   Verify every point and circle radius in a ``geometor.model.Model`` is float-free.
+
+   :param model: Populated exact symbolic ``geometor.model.Model``.
+
+   :raises TypeError: If any coordinate or radius contains floating-point approximations.
+
+
+.. py:function:: imo_solution(problem_id: str, *, title: str, method: str, field: str = 'Q', toolsets: tuple[str, ...] = ('geometor.model', 'sympy'), build_model_fn: collections.abc.Callable[[], geometor.model.Model] | None = None, summary: str = '', notes: tuple[str, ...] = ()) -> collections.abc.Callable[[collections.abc.Callable[[], VerificationReport]], collections.abc.Callable[[], VerificationReport]]
+
+   Register a solution verifier (and optional symbolic geometry model) in the workbench.
+
+   :param problem_id: Canonical IMO problem identifier such as ``'1959/4'``.
+   :param title: Concise human-facing title for the solution.
+   :param method: Brief description of proof strategy / symbolic engine.
+   :param field: Exact algebraic number field or parametric ring (e.g. ``'Q(sqrt(3))'``).
+   :param toolsets: Tuple of GEOMETOR / symbolic toolsets used.
+   :param build_model_fn: Optional callable constructing an exact ``geometor.model.Model``.
+   :param summary: Short prose summary of the proof idea.
+   :param notes: Optional tuple of structured proof steps or remarks.
+
+   :returns: Decorator registering the verifier function.
+
+
+.. py:function:: all_solutions() -> dict[str, SolutionSpec]
+
+   Return mapping of canonical IMO problem IDs to registered :class:`SolutionSpec`.
+
+
+.. py:function:: get_solution(problem_id: str) -> SolutionSpec
+
+   Return the registered :class:`SolutionSpec` for one IMO problem.
+
+   :param problem_id: Canonical or alternate problem identifier.
+
+   :returns: Matching :class:`SolutionSpec`.
+
+   :raises KeyError: If no solution is registered for ``problem_id``.
+
+
+.. py:function:: verify_solution(problem_id: str) -> VerificationReport
+
+   Execute a registered solution's symbolic proof checks and float-free model audit.
+
+   :param problem_id: Canonical or alternate problem identifier.
+
+   :returns: :class:`VerificationReport` summarizing all assertions.
+
+
+.. py:function:: scaffold_solution(problem_id: str, *, solutions_dir: pathlib.Path | None = None, overwrite: bool = False) -> pathlib.Path
+
+   Generate a ready-to-solve practice module for any IMO problem.
+
+   :param problem_id: Canonical or alternate IMO problem identifier (e.g. ``'1960/4'``).
+   :param solutions_dir: Optional target directory (defaults to ``src/geometor/imo/solutions``).
+   :param overwrite: When ``True``, replace an existing file.
+
+   :returns: Path to the created Python module.
+
+   :raises FileExistsError: If the target file exists and ``overwrite`` is ``False``.
+
+

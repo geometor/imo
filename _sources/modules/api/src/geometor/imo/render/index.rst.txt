@@ -1,0 +1,52 @@
+src.geometor.imo.render
+=======================
+
+.. py:module:: src.geometor.imo.render
+
+.. autoapi-nested-parse::
+
+   Canonical `.euclid-graphic` SVG renderer backed by ``geometor.explorer.render``.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.imo.render.FIGURES_DIR
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.imo.render.render_solution_figure
+   src.geometor.imo.render.render_all_figures
+
+
+Module Contents
+---------------
+
+.. py:data:: FIGURES_DIR
+
+.. py:function:: render_solution_figure(problem_id: str, *, output_dir: pathlib.Path | None = None) -> pathlib.Path | None
+
+   Render one registered geometric IMO solution via ``geometor.explorer.render``.
+
+   :param problem_id: Canonical IMO problem identifier (e.g. ``'1959/4'``).
+   :param output_dir: Target directory (defaults to ``docsrc/_static/figures``).
+
+   :returns: Path to the written SVG file, or ``None`` if the solution has no geometric model.
+
+
+.. py:function:: render_all_figures(*, output_dir: pathlib.Path | None = None) -> list[pathlib.Path]
+
+   Render `.euclid-graphic` SVGs for all registered geometric IMO solutions.
+
+   :param output_dir: Target directory (defaults to ``docsrc/_static/figures``).
+
+   :returns: List of generated SVG file paths.
+
+

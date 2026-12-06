@@ -1,0 +1,278 @@
+src.geometor.imo.catalog
+========================
+
+.. py:module:: src.geometor.imo.catalog
+
+.. autoapi-nested-parse::
+
+   IMO problem catalog, geometry taxonomy, and exact-symbolic validation helpers.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.imo.catalog.DOMAIN_LABELS
+   src.geometor.imo.catalog.GEOMETRY_SUBTYPES
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.imo.catalog.CatalogEntrySpec
+   src.geometor.imo.catalog.IMOProblem
+   src.geometor.imo.catalog.IMOCatalog
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.imo.catalog.normalize_problem_id
+   src.geometor.imo.catalog.assert_no_floats
+   src.geometor.imo.catalog.load_catalog_manifest
+
+
+Module Contents
+---------------
+
+.. py:data:: DOMAIN_LABELS
+   :type:  dict[str, str]
+
+.. py:data:: GEOMETRY_SUBTYPES
+   :type:  tuple[str, ...]
+   :value: ('plane-euclidean', 'construction', 'locus', 'solid-3d', 'geometric-inequality',...
+
+
+.. py:class:: CatalogEntrySpec
+
+   Metadata descriptor for an atomic mathematical catalog entry.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+
+   .. py:attribute:: chapter
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: source_locus
+      :type:  str
+
+
+   .. py:attribute:: field
+      :type:  str
+      :value: 'exact-symbolic'
+
+
+
+   .. py:attribute:: status
+      :type:  str
+      :value: 'open'
+
+
+
+.. py:class:: IMOProblem
+
+   Structured record for one International Mathematical Olympiad problem.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: year
+      :type:  int
+
+
+   .. py:attribute:: number
+      :type:  int
+
+
+   .. py:attribute:: statement
+      :type:  str
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: is_geometry
+      :type:  bool
+
+
+   .. py:attribute:: geometry_subtype
+      :type:  str | None
+
+
+   .. py:attribute:: shortlist
+      :type:  str | None
+
+
+   .. py:attribute:: benchmarks
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: toolsets
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: status
+      :type:  str
+
+
+   .. py:attribute:: pdf
+      :type:  str
+
+
+   .. py:attribute:: shortlist_pdf
+      :type:  str | None
+
+
+   .. py:property:: decade
+      :type: str
+
+
+      Return decade bucket label such as ``'1950s'`` or ``'2020s'``.
+
+
+   .. py:property:: domain_code
+      :type: str
+
+
+      Return single-letter IMO domain code (``G``, ``A``, ``N``, or ``C``).
+
+
+   .. py:property:: excerpt
+      :type: str
+
+
+      Return compact single-line excerpt of the problem statement.
+
+
+.. py:function:: normalize_problem_id(raw_id: str | tuple[int, int]) -> str
+
+   Normalize an IMO problem identifier into canonical ``YYYY/N`` form.
+
+   Accepts ``'1959/4'``, ``'1959_p4'``, ``'y1959_p4'``, ``'1959-4'``, or ``(1959, 4)``.
+
+   :param raw_id: Raw string or ``(year, number)`` pair.
+
+   :returns: Canonical string such as ``'1959/4'``.
+
+   :raises ValueError: If ``raw_id`` cannot be parsed as a year and problem number.
+
+
+.. py:function:: assert_no_floats(expr: object) -> None
+
+   Raise ``TypeError`` if ``expr`` is a Python ``float`` or contains ``sympy.Float`` atoms.
+
+   :param expr: Python object or SymPy symbolic expression to inspect.
+
+   :raises TypeError: If any floating-point approximation is present.
+
+
+.. py:function:: load_catalog_manifest(manifest_path: pathlib.Path | None = None) -> list[CatalogEntrySpec]
+
+   Load atomic catalog entries from ``resources/catalog_manifest.json``.
+
+   :param manifest_path: Optional override path to a catalog manifest JSON file.
+
+   :returns: Ordered list of :class:`CatalogEntrySpec` records.
+
+
+.. py:class:: IMOCatalog(problems: list[IMOProblem])
+
+   Queryable archive of International Mathematical Olympiad problems (1959–2023).
+
+
+   .. py:method:: load(problems_path: pathlib.Path | None = None, *, overlay_solutions: bool = True) -> IMOCatalog
+      :classmethod:
+
+
+      Load the canonical IMO problem archive from ``resources/problems.json``.
+
+      :param problems_path: Optional override path to a ``problems.json`` file.
+      :param overlay_solutions: When ``True``, dynamically mark problems that have
+                                registered solutions in :mod:`geometor.imo.solutions` as ``'verified'``.
+
+      :returns: Populated :class:`IMOCatalog` instance.
+
+
+
+   .. py:property:: problems
+      :type: tuple[IMOProblem, ...]
+
+
+      Return all problems in chronological order.
+
+
+   .. py:property:: years
+      :type: list[int]
+
+
+      Return sorted list of IMO years represented in the archive.
+
+
+   .. py:method:: get(raw_id: str | tuple[int, int]) -> IMOProblem
+
+      Look up one IMO problem by canonical or alternate ID.
+
+      :param raw_id: Problem identifier such as ``'1959/4'`` or ``'1959_p4'``.
+
+      :returns: Matching :class:`IMOProblem`.
+
+      :raises KeyError: If no problem matches the normalized identifier.
+
+
+
+   .. py:method:: filter(*, year: int | None = None, decade: str | None = None, domain: str | None = None, geometry_only: bool = False, subtype: str | None = None, benchmark: str | None = None, status: str | None = None, query: str | None = None) -> list[IMOProblem]
+
+      Filter the IMO archive by domain, geometry flag, subtype, year, or text.
+
+      :param year: Exact Olympiad year (e.g. ``1959``).
+      :param decade: Decade prefix such as ``'1950s'``, ``'1960'``, or ``'2020s'``.
+      :param domain: Primary domain name or code (``G``, ``A``, ``N``, ``C``).
+      :param geometry_only: If ``True``, include only geometry-flagged problems.
+      :param subtype: Geometry subtype (e.g. ``'plane-euclidean'``, ``'construction'``).
+      :param benchmark: Benchmark membership (e.g. ``'imo_ag_30'``, ``'newclid_imo'``).
+      :param status: Practice status (``'open'`` or ``'verified'``).
+      :param query: Case-insensitive substring search in problem statements and IDs.
+
+      :returns: Matching list of :class:`IMOProblem` records in chronological order.
+
+
+
+   .. py:method:: geometry_problems(subtype: str | None = None) -> list[IMOProblem]
+
+      Return all geometry-flagged problems, optionally restricted to one subtype.
+
+      :param subtype: Optional geometry subtype filter.
+
+      :returns: Chronologically ordered list of geometry-flagged problems.
+
+
+
+   .. py:method:: stats() -> dict[str, object]
+
+      Compute summary statistics across the entire archive.
+
+      :returns: Dictionary containing totals, domain counts, geometry subtype breakdown,
+                benchmark coverage, and verified solution counts.
+
+
+

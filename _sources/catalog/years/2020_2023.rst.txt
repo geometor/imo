@@ -1,0 +1,462 @@
+:order: 7
+:nav_title: 2020–2023
+:breadcrumb_title: 2020–2023
+
+.. _imo-decade-2020_2023:
+
+2020–2023 (IMO 61–64)
+=====================
+
+**24 problems** in this span · **7 geometry-flagged**.
+
+.. contents:: Years
+   :local:
+   :depth: 1
+
+IMO 2020 (2 geometry)
+---------------------
+
+.. _imo-prob-2020_p1:
+
+IMO 2020/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2020-G2`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Consider the convex quadrilateral ABCD. The point P is in the interior of ABCD.
+   | The following ratio equalities hold:
+   | ∠P AD : ∠P BA : ∠DP A = 1 : 2 : 3 = ∠CBP : ∠BAP : ∠BP C.
+   | Prove that the following three lines meet in a point: the internal bisectors of angles ∠ADP and
+   | ∠P CB and the perpendicular bisector of segment AB.
+
+.. _imo-prob-2020_p2:
+
+IMO 2020/2
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2020-A4``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that
+   |
+   | The real numbers a, b, c, d are such that a ≥ b ≥ c ≥ d > 0 and a + b + c + d = 1.
+   | (a + 2b + 3c + 4d) aa bb cc dd < 1.
+
+.. _imo-prob-2020_p3:
+
+IMO 2020/3
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | There are 4n pebbles of weights 1, 2, 3, . . . , 4n. Each pebble is coloured in one of n
+   | colours and there are four pebbles of each colour. Show that we can arrange the pebbles into two
+   | piles so that the following two conditions are both satisfied:
+   | • The total weights of both piles are the same.
+   | • Each pile contains two pebbles of each colour.
+   |
+   | Tuesday, 22. September 2020
+
+.. _imo-prob-2020_p4:
+
+IMO 2020/4
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2020-C3``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | There is an integer n > 1. There are n2 stations on a slope of a mountain, all at
+   | different altitudes. Each of two cable car companies, A and B, operates k cable cars; each cable
+   | car provides a transfer from one of the stations to a higher one (with no intermediate stops). The
+   | k cable cars of A have k different starting points and k different finishing points, and a cable car
+   | which starts higher also finishes higher. The same conditions hold for B. We say that two stations
+   | are linked by a company if one can start from the lower station and reach the higher one by using
+   | one or more cars of that company (no other movements between stations are allowed).
+   | Determine the smallest positive integer k for which one can guarantee that there are two stations
+   | that are linked by both companies.
+
+.. _imo-prob-2020_p5:
+
+IMO 2020/5
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | A deck of n > 1 cards is given. A positive integer is written on each card. The deck
+   | has the property that the arithmetic mean of the numbers on each pair of cards is also the geometric
+   | mean of the numbers on some collection of one or more cards.
+   | For which n does it follow that the numbers on the cards are all equal?
+
+.. _imo-prob-2020_p6:
+
+IMO 2020/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]** · Shortlist ``2020-G9``
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that there exists a positive constant c such that the following statement is true:
+   | Consider an integer n > 1, and a set S of n points in the plane such that the distance between
+   | any two different points in S is at least 1. It follows that there is a line ℓ separating S such that the
+   | distance from any point of S to ℓ is at least cn−1/3 .
+   | (A line ℓ separates a set of points S if some segment joining two points in S crosses ℓ.)
+   | Note. Weaker results with cn−1/3 replaced by cn−α may be awarded points depending on the value
+   | of the constant α > 1/3.
+
+IMO 2021 (2 geometry)
+---------------------
+
+.. _imo-prob-2021_p1:
+
+IMO 2021/1
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2021-N1``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let n > 100 be an integer. Ivan writes the numbers n, n + 1, . . . , 2n each on different
+   | cards. He then shuffles these n + 1 cards, and divides them into two piles. Prove that at least one of
+   | the piles contains two cards such that the sum of their numbers is a perfect square.
+
+.. _imo-prob-2021_p2:
+
+IMO 2021/2
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2021-A3``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Show that the inequality
+   | n ∑
+   | n √
+   | n ∑
+   | n √
+   | ∑
+   | ∑
+   | \|xi − xj \| 6
+   | \|xi + xj \|
+   | i=1 j=1
+   |
+   | i=1 j=1
+   |
+   | holds for all real numbers x1 , . . . , xn .
+
+.. _imo-prob-2021_p3:
+
+IMO 2021/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2021-G7`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let D be an interior point of the acute triangle ABC with AB > AC so that ∠DAB =
+   | ∠CAD. The point E on the segment AC satisfies ∠ADE = ∠BCD, the point F on the segment
+   | AB satisfies ∠F DA = ∠DBC, and the point X on the line AC satisfies CX = BX. Let O1 and O2
+   | be the circumcentres of the triangles ADC and EXD, respectively. Prove that the lines BC, EF ,
+   | and O1 O2 are concurrent.
+
+.. _imo-prob-2021_p4:
+
+IMO 2021/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2021-G2``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let Γ be a circle with centre I, and ABCD a convex quadrilateral such that each of
+   | the segments AB, BC, CD and DA is tangent to Γ. Let Ω be the circumcircle of the triangle AIC.
+   | The extension of BA beyond A meets Ω at X, and the extension of BC beyond C meets Ω at Z.
+   | The extensions of AD and CD beyond D meet Ω at Y and T , respectively. Prove that
+   | AD + DT + T X + XA = CD + DY + Y Z + ZC.
+
+.. _imo-prob-2021_p5:
+
+IMO 2021/5
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2021-C3``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Two squirrels, Bushy and Jumpy, have collected 2021 walnuts for the winter. Jumpy
+   | numbers the walnuts from 1 through 2021, and digs 2021 little holes in a circular pattern in the
+   | ground around their favourite tree. The next morning Jumpy notices that Bushy had placed one
+   | walnut into each hole, but had paid no attention to the numbering. Unhappy, Jumpy decides to
+   | reorder the walnuts by performing a sequence of 2021 moves. In the k-th move, Jumpy swaps the
+   | positions of the two walnuts adjacent to walnut k.
+   | Prove that there exists a value of k such that, on the k-th move, Jumpy swaps some walnuts a
+   | and b such that a < k < b.
+
+.. _imo-prob-2021_p6:
+
+IMO 2021/6
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2021-A6``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let m > 2 be an integer, A be a finite set of (not necessarily positive) integers, and
+   | B1 , B2 , B3 , . . . , Bm be subsets of A. Assume that for each k = 1, 2, . . . , m the sum of the elements of
+   | Bk is mk . Prove that A contains at least m/2 elements.
+
+IMO 2022 (1 geometry)
+---------------------
+
+.. _imo-prob-2022_p1:
+
+IMO 2022/1
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2022-C2``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | The Bank of Oslo issues two types of coin: aluminium (denoted A) and bronze
+   | (denoted B). Marianne has n aluminium coins and n bronze coins, arranged in a row in some
+   | arbitrary initial order. A chain is any subsequence of consecutive coins of the same type. Given a
+   | fixed positive integer k 6 2n, Marianne repeatedly performs the following operation: she identifies
+   | the longest chain containing the k th coin from the left, and moves all coins in that chain to the left end
+   | of the row. For example, if n = 4 and k = 4, the process starting from the ordering AABBBABA
+   | would be
+   | AABBBABA → BBBAAABA → AAABBBBA → BBBBAAAA → BBBBAAAA → · · · .
+   | Find all pairs (n, k) with 1 6 k 6 2n such that for every initial ordering, at some moment during
+   | the process, the leftmost n coins will all be of the same type.
+
+.. _imo-prob-2022_p2:
+
+IMO 2022/2
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2022-A3``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let R+ denote the set of positive real numbers. Find all functions f : R+ → R+ such
+   | that for each x ∈ R+ , there is exactly one y ∈ R+ satisfying
+   | xf (y) + yf (x) 6 2.
+
+.. _imo-prob-2022_p3:
+
+IMO 2022/3
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2022-N7``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let k be a positive integer and let S be a finite set of odd prime numbers. Prove that
+   | there is at most one way (up to rotation and reflection) to place the elements of S around a circle
+   | such that the product of any two neighbours is of the form x2 + x + k for some positive integer x.
+
+.. _imo-prob-2022_p4:
+
+IMO 2022/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2022-G1`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let ABCDE be a convex pentagon such that BC = DE. Assume that there is a
+   | point T inside ABCDE with T B = T D, T C = T E and ∠ABT = ∠T EA. Let line AB intersect
+   | lines CD and CT at points P and Q, respectively. Assume that the points P , B, A, Q occur on their
+   | line in that order. Let line AE intersect lines CD and DT at points R and S, respectively. Assume
+   | that the points R, E, A, S occur on their line in that order. Prove that the points P , S, Q, R lie on
+   | a circle.
+
+.. _imo-prob-2022_p5:
+
+IMO 2022/5
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2022-N4``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Find all triples (a, b, p) of positive integers with p prime and
+   | ap = b! + p.
+
+.. _imo-prob-2022_p6:
+
+IMO 2022/6
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2022-C8``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let n be a positive integer. A Nordic square is an n×n board containing all the integers
+   | from 1 to n2 so that each cell contains exactly one number. Two different cells are considered adjacent
+   | if they share a common side. Every cell that is adjacent only to cells containing larger numbers is
+   | called a valley. An uphill path is a sequence of one or more cells such that:
+   | (i) the first cell in the sequence is a valley,
+   | (ii) each subsequent cell in the sequence is adjacent to the previous cell, and
+   | (iii) the numbers written in the cells in the sequence are in increasing order.
+   | Find, as a function of n, the smallest possible total number of uphill paths in a Nordic square.
+
+IMO 2023 (2 geometry)
+---------------------
+
+.. _imo-prob-2023_p1:
+
+IMO 2023/1
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Determine all composite integers n > 1 that satisfy the following property: if d1 , d2 , . . . , dk
+   | are all the positive divisors of n with 1 = d1 < d2 < · · · < dk = n, then di divides di+1 + di+2 for
+   | every 1 ⩽ i ⩽ k − 2.
+
+.. _imo-prob-2023_p2:
+
+IMO 2023/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let ABC be an acute-angled triangle with AB < AC. Let Ω be the circumcircle of
+   | ABC. Let S be the midpoint of the arc CB of Ω containing A. The perpendicular from A to BC
+   | meets BS at D and meets Ω again at E ̸= A. The line through D parallel to BC meets line BE
+   | at L. Denote the circumcircle of triangle BDL by ω. Let ω meet Ω again at P ̸= B.
+   | Prove that the line tangent to ω at P meets line BS on the internal angle bisector of ∠BAC.
+
+.. _imo-prob-2023_p3:
+
+IMO 2023/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | For each integer k ⩾ 2, determine all infinite sequences of positive integers a1 , a2 , . . .
+   | for which there exists a polynomial P of the form P (x) = xk + ck−1 xk−1 + · · · + c1 x + c0 , where
+   | c0 , c1 , . . . , ck−1 are non-negative integers, such that
+   | P (an ) = an+1 an+2 · · · an+k
+   | for every integer n ⩾ 1.
+
+.. _imo-prob-2023_p4:
+
+IMO 2023/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let x1 , x2 , . . . , x2023 be pairwise different positive real numbers such that
+   | √
+   | (
+   | )
+   | an = (x1 + x2 + · · · + xn )
+   | +
+   | + ··· +
+   | x1 x2
+   | xn
+   |
+   | is an integer for every n = 1, 2, . . . , 2023. Prove that a2023 ⩾ 3034.
+
+.. _imo-prob-2023_p5:
+
+IMO 2023/5
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let n be a positive integer. A Japanese triangle consists of 1 + 2 + · · · + n circles
+   | arranged in an equilateral triangular shape such that for each i = 1, 2, . . . , n, the ith row contains
+   | exactly i circles, exactly one of which is coloured red. A ninja path in a Japanese triangle is a
+   | sequence of n circles obtained by starting in the top row, then repeatedly going from a circle to one
+   | of the two circles immediately below it and finishing in the bottom row. Here is an example of a
+   | Japanese triangle with n = 6, along with a ninja path in that triangle containing two red circles.
+   |
+   | n=6
+   |
+   | In terms of n, find the greatest k such that in each Japanese triangle there is a ninja path containing
+   | at least k red circles.
+
+.. _imo-prob-2023_p6:
+
+IMO 2023/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let ABC be an equilateral triangle. Let A1 , B1 , C1 be interior points of ABC such
+   | that BA1 = A1 C, CB1 = B1 A, AC1 = C1 B, and
+   | ∠BA1 C + ∠CB1 A + ∠AC1 B = 480◦ .
+   | Let BC1 and CB1 meet at A2 , let CA1 and AC1 meet at B2 , and let AB1 and BA1 meet at C2 .
+   | Prove that if triangle A1 B1 C1 is scalene, then the three circumcircles of triangles AA1 A2 , BB1 B2
+   | and CC1 C2 all pass through two common points.
+   | (Note: a scalene triangle is one where no two sides have equal length.)

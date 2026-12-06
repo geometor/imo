@@ -1,0 +1,1241 @@
+:order: 1
+:nav_title: 1959–1969
+:breadcrumb_title: 1959–1969
+
+.. _imo-decade-1959_1969:
+
+1959–1969 (IMO 1–11)
+====================
+
+**68 problems** in this span · **36 geometry-flagged**.
+
+.. contents:: Years
+   :local:
+   :depth: 1
+
+IMO 1959 (3 geometry)
+---------------------
+
+.. _imo-prob-1959_p1:
+
+IMO 1959/1
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that the fraction 21n+4
+   | is irreducible for every natural number n.
+   | 14n+3
+
+.. _imo-prob-1959_p2:
+
+IMO 1959/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | For what real values of x is
+   | q
+   | q
+   | √
+   | √
+   | (x + 2x − 1) + (x − 2x − 1) = A,
+   | √
+   | given (a) A = 2, (b) A = 1, (c) A = 2, where only non-negative real
+   | numbers are admitted for square roots?
+
+.. _imo-prob-1959_p3:
+
+IMO 1959/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let a, b, c be real numbers. Consider the quadratic equation in cos x :
+   | a cos2 x + b cos x + c = 0.
+   | Using the numbers a, b, c, form a quadratic equation in cos 2x, whose roots
+   | are the same as those of the original equation. Compare the equations in
+   | cos x and cos 2x for a = 4, b = 2, c = −1.
+
+.. _imo-prob-1959_p4:
+
+IMO 1959/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: construction]** · :ref:`Verified Solution <imo-sol-y1959_p4>`
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.elements, sympy``
+
+.. container:: imo-statement
+
+   | Construct a right triangle with given hypotenuse c such that the median
+   | drawn to the hypotenuse is the geometric mean of the two legs of the triangle.
+
+.. _imo-prob-1959_p5:
+
+IMO 1959/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · :ref:`Verified Solution <imo-sol-y1959_p5>`
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | An arbitrary point M is selected in the interior of the segment AB. The
+   | squares AM CD and M BEF are constructed on the same side of AB, with
+   | the segments AM and M B as their respective bases. The circles circumscribed about these squares, with centers P and Q, intersect at M and also
+   | at another point N. Let N 0 denote the point of intersection of the straight
+   | lines AF and BC.
+   | (a) Prove that the points N and N 0 coincide.
+   | (b) Prove that the straight lines M N pass through a fixed point S independent of the choice of M.
+   | (c) Find the locus of the midpoints of the segments P Q as M varies between
+   | A and B.
+
+.. _imo-prob-1959_p6:
+
+IMO 1959/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Two planes, P and Q, intersect along the line p. The point A is given in the
+   | plane P, and the point C in the plane Q; neither of these points lies on the
+   | straight line p. Construct an isosceles trapezoid ABCD (with AB parallel to
+   | CD) in which a circle can be inscribed, and with vertices B and D lying in
+   | the planes P and Q respectively.
+
+IMO 1960 (5 geometry)
+---------------------
+
+.. _imo-prob-1960_p1:
+
+IMO 1960/1
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Determine all three-digit numbers N having the property that N is divisible
+   | by 11, and N/11 is equal to the sum of the squares of the digits of N.
+
+.. _imo-prob-1960_p2:
+
+IMO 1960/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | For what values of the variable x does the following inequality hold:
+   | 4x2
+   | √
+   | < 2x + 9?
+   | (1 − 1 + 2x)2
+
+.. _imo-prob-1960_p3:
+
+IMO 1960/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | In a given right triangle ABC, the hypotenuse BC, of length a, is divided
+   | into n equal parts (n an odd integer). Let α be the acute angle subtending,
+   | from A, that segment which contains the midpoint of the hypotenuse. Let h
+   | be the length of the altitude to the hypotenuse of the triangle. Prove:
+   | 4nh
+   | tan α = 2
+   | .
+   | (n − 1)a
+
+.. _imo-prob-1960_p4:
+
+IMO 1960/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: construction]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.elements, sympy``
+
+.. container:: imo-statement
+
+   | Construct triangle ABC, given ha , hb (the altitudes from A and B) and ma ,
+   | the median from vertex A.
+
+.. _imo-prob-1960_p5:
+
+IMO 1960/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Consider the cube ABCDA0 B 0 C 0 D0 (with face ABCD directly above face
+   | A0 B 0 C 0 D0 ).
+   | (a) Find the locus of the midpoints of segments XY, where X is any point
+   | of AC and Y is any point of B 0 D0 .
+   | (b) Find the locus of points Z which lie on the segments XY of part (a) with
+   | ZY = 2XZ.
+
+.. _imo-prob-1960_p6:
+
+IMO 1960/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Consider a cone of revolution with an inscribed sphere tangent to the base
+   | of the cone. A cylinder is circumscribed about this sphere so
+   | that one of its bases lies in the base of the cone. Let V1 be the volume of the
+   | cone and V2 the volume of the cylinder.
+   | (a) Prove that V1 6= V2 .
+   | (b) Find the smallest number k for which V1 = kV2 , for this case, construct
+   | the angle subtended by a diameter of the base of the cone at the vertex of
+   | the cone.
+
+.. _imo-prob-1960_p7:
+
+IMO 1960/7 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | An isosceles trapezoid with bases a and c and altitude h is given.
+   | (a) On the axis of symmetry of this trapezoid, find all points P such that
+   | both legs of the trapezoid subtend right angles at P.
+   | (b) Calculate the distance of P from either base.
+   | (c) Determine under what conditions such points P actually exist. (Discuss
+   | various cases that might arise.)
+
+IMO 1961 (4 geometry)
+---------------------
+
+.. _imo-prob-1961_p1:
+
+IMO 1961/1
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Solve the system of equations:
+   | x+y+z = a
+   | x + y 2 + z 2 = b2
+   | xy = z 2
+   |
+   | where a and b are constants. Give the conditions that a and b must satisfy
+   | so that x, y, z (the solutions of the system) are distinct positive numbers.
+
+.. _imo-prob-1961_p2:
+
+IMO 1961/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | √
+   | Let a, b, c be the sides of a triangle, and T its area. Prove: a2 +b2 +c2 ≥ 4 3T.
+   | In what case does equality hold?
+
+.. _imo-prob-1961_p3:
+
+IMO 1961/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Solve the equation cosn x − sinn x = 1, where n is a natural number.
+
+.. _imo-prob-1961_p4:
+
+IMO 1961/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Consider triangle P1 P2 P3 and a point P within the triangle. Lines P1 P, P2 P, P3 P
+   | intersect the opposite sides in points Q1 , Q2 , Q3 respectively. Prove that, of
+   | the numbers
+   | P1 P P2 P P3 P
+   | ,
+   | ,
+   | P Q1 P Q2 P Q 3
+   | at least one is ≤ 2 and at least one is ≥ 2.
+
+.. _imo-prob-1961_p5:
+
+IMO 1961/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: construction]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.elements, sympy``
+
+.. container:: imo-statement
+
+   | Construct triangle ABC if AC = b, AB = c and 6 AM B = ω, where M is
+   | the midpoint of segment BC and ω < 90◦ . Prove that a
+   | solution exists if and only if
+   | b tan
+   |
+   | ω
+   | ≤ c < b.
+   |
+   | In what case does the equality hold?
+
+.. _imo-prob-1961_p6:
+
+IMO 1961/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Consider a plane ε and three non-collinear points A, B, C on the same side of
+   | ε; suppose the plane determined by these three points is not parallel to ε. In
+   | plane a take three arbitrary points A0 , B 0 , C 0 . Let L, M, N be the midpoints
+   | of segments AA0 , BB 0 , CC 0 ; let G be the centroid of triangle LM N. (We will
+   | not consider positions of the points A0 , B 0 , C 0 such that the points L, M, N
+   | do not form a triangle.) What is the locus of point G as A0 , B 0 , C 0 range
+   | independently over the plane ε?
+
+IMO 1962 (4 geometry)
+---------------------
+
+.. _imo-prob-1962_p1:
+
+IMO 1962/1
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Find the smallest natural number n which has the following properties:
+   | (a) Its decimal representation has 6 as the last digit.
+   | (b) If the last digit 6 is erased and placed in front of the remaining digits,
+   | the resulting number is four times as large as the original number n.
+
+.. _imo-prob-1962_p2:
+
+IMO 1962/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Determine all real numbers x which satisfy the inequality:
+   | √
+   |
+   | 3−x−
+   |
+   | √
+   |
+   | x+1> .
+
+.. _imo-prob-1962_p3:
+
+IMO 1962/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Consider the cube ABCDA0 B 0 C 0 D0 (ABCD and A0 B 0 C 0 D0 are the upper and
+   | lower bases, respectively, and edges AA0 , BB 0 , CC 0 , DD0 are parallel). The
+   | point X moves at constant speed along the perimeter of the square ABCD
+   | in the direction ABCDA, and the point Y moves at the same rate along
+   | the perimeter of the square B 0 C 0 CB in the direction B 0 C 0 CBB 0 . Points X
+   | and Y begin their motion at the same instant from the starting positions A
+   | and B 0 , respectively. Determine and draw the locus of the midpoints of the
+   | segments XY.
+
+.. _imo-prob-1962_p4:
+
+IMO 1962/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Solve the equation cos2 x + cos2 2x + cos2 3x = 1.
+
+.. _imo-prob-1962_p5:
+
+IMO 1962/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: construction]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.elements, sympy``
+
+.. container:: imo-statement
+
+   | On the circle K there are given three distinct points A, B, C. Construct (using
+   | only straightedge and compasses) a fourth point D on K such that a circle
+   | can be inscribed in the quadrilateral thus obtained.
+
+.. _imo-prob-1962_p6:
+
+IMO 1962/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Consider an isosceles triangle. Let r be the radius of its circumscribed circle
+   | and ρ the radius of its inscribed circle. Prove that the distance d between
+   | the centers of these two circles is
+   | d = sqrt(r(r - 2\*rho)).
+
+.. _imo-prob-1962_p7:
+
+IMO 1962/7 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | The tetrahedron SABC has the following property: there exist five spheres,
+   | each tangent to the edges SA, SB, SC, BC, CA, AB, or to their extensions.
+   | (a) Prove that the tetrahedron SABC is regular.
+   | (b) Prove conversely that for every regular tetrahedron five such spheres
+   | exist.
+
+IMO 1963 (2 geometry)
+---------------------
+
+.. _imo-prob-1963_p1:
+
+IMO 1963/1
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all real roots of the equation
+   | q
+   |
+   | √
+   | x2 − p + 2 x2 − 1 = x,
+   |
+   | where p is a real parameter.
+
+.. _imo-prob-1963_p2:
+
+IMO 1963/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Point A and segment BC are given. Determine the locus of points in space
+   | which are vertices of right angles with one side passing through A, and the
+   | other side intersecting the segment BC.
+
+.. _imo-prob-1963_p3:
+
+IMO 1963/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | In an n-gon all of whose interior angles are equal, the lengths of consecutive
+   | sides satisfy the relation
+   | a1 ≥ a2 ≥ · · · ≥ an .
+   | Prove that a1 = a2 = · · · = an .
+
+.. _imo-prob-1963_p4:
+
+IMO 1963/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all solutions x1, x2, x3, x4, x5 of the system
+   | x5 + x2 = y x1
+   | x1 + x3 = y x2
+   | x2 + x4 = y x3
+   | x3 + x5 = y x4
+   | x4 + x1 = y x5,
+   | where y is a parameter.
+
+.. _imo-prob-1963_p5:
+
+IMO 1963/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that cos(pi/7) - cos(2\*pi/7) + cos(3\*pi/7) = 1/2.
+
+.. _imo-prob-1963_p6:
+
+IMO 1963/6
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Five students, A, B, C, D, E, took part in a contest. One prediction was that
+   | the contestants would finish in the order ABCDE. This prediction was very
+   | poor. In fact no contestant finished in the position predicted, and no two
+   | contestants predicted to finish consecutively actually did so. A second prediction had the contestants finishing in the order DAECB. This prediction
+   | was better. Exactly two of the contestants finished in the places predicted,
+   | and two disjoint pairs of students predicted to finish consecutively actually
+   | did so. Determine the order in which the contestants finished.
+
+IMO 1964 (4 geometry)
+---------------------
+
+.. _imo-prob-1964_p1:
+
+IMO 1964/1
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | (a) Find all positive integers n for which 2n − 1 is divisible by 7.
+   | (b) Prove that there is no positive integer n for which 2n + 1 is divisible by
+   | 7.
+
+.. _imo-prob-1964_p2:
+
+IMO 1964/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Suppose a, b, c are the sides of a triangle. Prove that
+   | a2 (b + c − a) + b2 (c + a − b) + c2 (a + b − c) ≤ 3abc.
+
+.. _imo-prob-1964_p3:
+
+IMO 1964/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | A circle is inscribed in triangle ABC with sides a, b, c. Tangents to the circle
+   | parallel to the sides of the triangle are constructed. Each of these tangents
+   | cuts off a triangle from ∆ABC. In each of these triangles, a circle is inscribed.
+   | Find the sum of the areas of all four inscribed circles (in terms of a, b, c).
+
+.. _imo-prob-1964_p4:
+
+IMO 1964/4
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Seventeen people correspond by mail with one another - each one with all
+   | the rest. In their letters only three different topics are discussed. Each pair
+   | of correspondents deals with only one of these topics. Prove that there are
+   | at least three people who write to each other about the same topic.
+
+.. _imo-prob-1964_p5:
+
+IMO 1964/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Suppose five points in a plane are situated so that no two of the straight lines
+   | joining them are parallel, perpendicular, or coincident. From each point perpendiculars are drawn to all the lines joining the other four points. Determine
+   | the maximum number of intersections that these perpendiculars can have.
+
+.. _imo-prob-1964_p6:
+
+IMO 1964/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | In tetrahedron ABCD, vertex D is connected with D0 the centroid of ∆ABC.
+   | Lines parallel to DD0 are drawn through A, B and C. These lines intersect the
+   | planes BCD, CAD and ABD in points A1 , B1 and C1 , respectively. Prove
+   | that the volume of ABCD is one third the volume of A1 B1 C1 D0 . Is the result
+   | true if point D0 is selected anywhere within ∆ABC?
+
+IMO 1965 (3 geometry)
+---------------------
+
+.. _imo-prob-1965_p1:
+
+IMO 1965/1
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Determine all values x in the interval 0 ≤ x ≤ 2π which satisfy the inequality
+   | ¯√
+   | ¯
+   | √
+   | √
+   | 2 cos x ≤ ¯¯ 1 + sin 2x − 1 − sin 2x¯¯ ≤ 2.
+
+.. _imo-prob-1965_p2:
+
+IMO 1965/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Consider the system of equations
+   | a11 x1 + a12 x2 + a13 x3 = 0
+   | a21 x1 + a22 x2 + a23 x3 = 0
+   | a31 x1 + a32 x2 + a33 x3 = 0
+   | with unknowns x1 , x2 , x3 . The coefficients satisfy the conditions:
+   | (a) a11 , a22 , a33 are positive numbers;
+   | (b) the remaining coefficients are negative numbers;
+   | (c) in each equation, the sum of the coefficients is positive.
+   | Prove that the given system has only the solution x1 = x2 = x3 = 0.
+
+.. _imo-prob-1965_p3:
+
+IMO 1965/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Given the tetrahedron ABCD whose edges AB and CD have lengths a and
+   | b respectively. The distance between the skew lines AB and CD is d, and
+   | the angle between them is ω. Tetrahedron ABCD is divided into two solids
+   | by plane ε, parallel to lines AB and CD. The ratio of the distances of ε from
+   | AB and CD is equal to k. Compute the ratio of the volumes of the two solids
+   | obtained.
+
+.. _imo-prob-1965_p4:
+
+IMO 1965/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all sets of four real numbers x1 , x2 , x3 , x4 such that the sum of any one
+   | and the product of the other three is equal to 2.
+
+.. _imo-prob-1965_p5:
+
+IMO 1965/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: locus]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Consider ∆OAB with acute angle AOB. Through a point M 6= O perpendiculars are drawn to OA and OB, the feet of which are P and Q respectively.
+   | The point of intersection of the altitudes of ∆OP Q is H. What is the locus
+   | of H if M is permitted to range over (a) the side AB, (b) the interior of
+   | ∆OAB?
+
+.. _imo-prob-1965_p6:
+
+IMO 1965/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | In a plane a set of n points (n ≥ 3) is given. Each pair of points is connected
+   | by a segment. Let d be the length of the longest of these segments. We define
+   | a diameter of the set to be any connecting segment of length d. Prove that
+   | the number of diameters of the given set is at most n.
+
+IMO 1966 (3 geometry)
+---------------------
+
+.. _imo-prob-1966_p1:
+
+IMO 1966/1
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | In a mathematical contest, three problems, A, B, C were posed. Among the
+   | participants there were 25 students who solved at least one problem each.
+   | Of all the contestants who did not solve problem A, the number who solved
+   | B was twice the number who solved C. The number of students who solved
+   | only problem A was one more than the number of students who solved A
+   | and at least one other problem. Of all students who solved just one problem,
+   | half did not solve problem A. How many students solved only problem B?
+
+.. _imo-prob-1966_p2:
+
+IMO 1966/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let a, b, c be the lengths of the sides of a triangle, and α, β, γ, respectively,
+   | the angles opposite these sides. Prove that if
+   | γ
+   | a + b = tan (a tan α + b tan β),
+   | the triangle is isosceles.
+
+.. _imo-prob-1966_p3:
+
+IMO 1966/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Prove: The sum of the distances of the vertices of a regular tetrahedron from
+   | the center of its circumscribed sphere is less than the sum of the distances of
+   | these vertices from any other point in space.
+
+.. _imo-prob-1966_p4:
+
+IMO 1966/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that for every natural number n, and for every real number x 6=
+   | kπ/2t (t = 0, 1, ..., n; k any integer)
+   | +
+   | + ··· +
+   | = cot x − cot 2n x.
+   | n
+   | sin 2x sin 4x
+   | sin 2 x
+
+.. _imo-prob-1966_p5:
+
+IMO 1966/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Solve the system of equations
+   | \|a1 − a2 \| x2
+   | \|a2 − a1 \| x1
+   | \|a3 − a1 \| x1 + \|a3 − a2 \| x2
+   | \|a4 − a1 \| x1 + \|a4 − a2 \| x2
+   |
+   | + \|a1 − a3 \| x3 + \|a1 − a4 \| x4 = 1
+   | + \|a2 − a3 \| x3 + \|a2 − a3 \| x3 = 1
+   | =1
+   | + \|a4 − a3 \| x3
+   | =1
+   |
+   | where a1 , a2 , a3 , a4 are four different real numbers.
+
+.. _imo-prob-1966_p6:
+
+IMO 1966/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | In the interior of sides BC, CA, AB of triangle ABC, any points K, L, M,
+   | respectively, are selected. Prove that the area of at least one of the triangles
+   | AM L, BKM, CLK is less than or equal to one quarter of the area of triangle
+   | ABC.
+
+IMO 1967 (3 geometry)
+---------------------
+
+.. _imo-prob-1967_p1:
+
+IMO 1967/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let ABCD be a parallelogram with side lengths AB = a, AD = 1, and with
+   | BAD = α. If ∆ABD is acute, prove that the four circles of radius 1 with
+   | centers A, B, C, D cover the parallelogram if and only if
+   | √
+   | a ≤ cos α + 3 sin α.
+
+.. _imo-prob-1967_p2:
+
+IMO 1967/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Prove that if one and only one edge of a tetrahedron is greater than 1, then
+   | its volume is ≤ 1/8.
+
+.. _imo-prob-1967_p3:
+
+IMO 1967/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let k, m, n be natural numbers such that m + k + 1 is a prime greater than
+   | n + 1. Let cs = s(s + 1). Prove that the product
+   | (cm+1 − ck )(cm+2 − ck ) · · · (cm+n − ck )
+   | is divisible by the product c1 c2 · · · cn .
+
+.. _imo-prob-1967_p4:
+
+IMO 1967/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: construction]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.elements, sympy``
+
+.. container:: imo-statement
+
+   | Let A0 B0 C0 and A1 B1 C1 be any two acute-angled triangles. Consider all
+   | triangles ABC that are similar to ∆A1 B1 C1 (so that vertices A1 , B1 , C1 correspond to vertices A, B, C, respectively) and circumscribed about triangle
+   | A0 B0 C0 (where A0 lies on BC, B0 on CA, and AC0 on AB). Of all such
+   | possible triangles, determine the one with maximum area, and construct it.
+
+.. _imo-prob-1967_p5:
+
+IMO 1967/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Consider the sequence {cn }, where
+   | c1 = a1 + a2 + · · · + a8
+   | c2 = a21 + a22 + · · · + a28
+   | ···
+   | cn = an1 + an2 + · · · + an8
+   | ···
+   | in which a1 , a2 , · · · , a8 are real numbers not all equal to zero. Suppose that
+   | an infinite number of terms of the sequence {cn } are equal to zero. Find all
+   | natural numbers n for which cn = 0.
+
+.. _imo-prob-1967_p6:
+
+IMO 1967/6
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | In a sports contest, there were m medals awarded on n successive days (n >
+   | 1). On the first day, one medal and 1/7 of the remaining m − 1 medals
+   | were awarded. On the second day, two medals and 1/7 of the now remaining
+   | medals were awarded; and so on. On the n-th and last day, the remaining n
+   | medals were awarded. How many days did the contest last, and how many
+   | medals were awarded altogether?
+
+IMO 1968 (2 geometry)
+---------------------
+
+.. _imo-prob-1968_p1:
+
+IMO 1968/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Prove that there is one and only one triangle whose side lengths are consecutive integers, and one of whose angles is twice as large as another.
+
+.. _imo-prob-1968_p2:
+
+IMO 1968/2
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Find all natural numbers x such that the product of their digits (in decimal
+   | notation) is equal to x2 − 10x − 22.
+
+.. _imo-prob-1968_p3:
+
+IMO 1968/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Consider the system of equations
+   | ax21 + bx1 + c = x2
+   | ax22 + bx2 + c = x3
+   | ···
+   | axn−1 + bxn−1 + c = xn
+   | ax2n + bxn + c = x1 ,
+   | with unknowns x1 , x2 , · · · , xn , where a, b, c are real and a 6= 0. Let ∆ =
+   | (b − 1)2 − 4ac. Prove that for this system
+   | (a) if ∆ < 0, there is no solution,
+   | (b) if ∆ = 0, there is exactly one solution,
+   | (c) if ∆ > 0, there is more than one solution.
+
+.. _imo-prob-1968_p4:
+
+IMO 1968/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | Prove that in every tetrahedron there is a vertex such that the three edges
+   | meeting there have lengths which are the sides of a triangle.
+
+.. _imo-prob-1968_p5:
+
+IMO 1968/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let f be a real-valued function defined for all real numbers x such that, for
+   | some positive constant a, the equation
+   | 1 q
+   | f (x + a) = + f (x) − [f (x)]2
+   | holds for all x.
+   | (a) Prove that the function f is periodic (i.e., there exists a positive number
+   | b such that f (x + b) = f (x) for all x).
+   | (b) For a = 1, give an example of a non-constant function with the required
+   | properties.
+
+.. _imo-prob-1968_p6:
+
+IMO 1968/6
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | For every natural number n, evaluate the sum
+   | "
+   | #
+   | ∞
+   | X
+   | n + 2k
+   | k=0
+   |
+   | 2k+1
+   |
+   | ·
+   |
+   | ¸
+   |
+   | ·
+   |
+   | ¸
+   |
+   | "
+   |
+   | #
+   |
+   | n+1
+   | n+2
+   | n + 2k
+   | =
+   | +
+   | + ··· +
+   | + ···
+   | 2k+1
+   |
+   | (The symbol [x] denotes the greatest integer not exceeding x.)
+
+IMO 1969 (3 geometry)
+---------------------
+
+.. _imo-prob-1969_p1:
+
+IMO 1969/1
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that there are infinitely many natural numbers a with the following
+   | property: the number z = n4 + a is not prime for any natura1 number n.
+
+.. _imo-prob-1969_p2:
+
+IMO 1969/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let a1 , a2 , · · · , an be real constants, x a real variable, and
+   | f (x) = cos(a1 + x) +
+   | +··· +
+   |
+   | 2n−1
+   |
+   | cos(a2 + x) + cos(a3 + x)
+   |
+   | cos(an + x).
+   |
+   | Given that f (x1 ) = f (x2 ) = 0, prove that x2 − x1 = mπ for some integer m.
+
+.. _imo-prob-1969_p3:
+
+IMO 1969/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: solid-3d]**
+
+**Toolsets:** ``geometor.polyhedra, sympy, ingetrazo``
+
+.. container:: imo-statement
+
+   | For each value of k = 1, 2, 3, 4, 5, find necessary and sufficient conditions on
+   | the number a > 0 so that there exists a tetrahedron with k edges of length
+   | a, and the remaining 6 − k edges of length 1.
+
+.. _imo-prob-1969_p4:
+
+IMO 1969/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | A semicircular arc γ is drawn on AB as diameter. C is a point on γ other
+   | than A and B, and D is the foot of the perpendicular from C to AB. We
+   | consider three circles, γ1 , γ2 , γ3 , all tangent to the line AB. Of these, γ1 is
+   | inscribed in ∆ABC, while γ2 and γ3 are both tangent to CD and to γ, one on
+   | each side of CD. Prove that γ1 , γ2 and γ3 have a second tangent in common.
+
+.. _imo-prob-1969_p5:
+
+IMO 1969/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Given n > 4 points³ in ´the plane such that no three are collinear. Prove that
+   | there are at least n−3
+   | convex quadrilaterals whose vertices are four of the
+   | given points.
+
+.. _imo-prob-1969_p6:
+
+IMO 1969/6
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that for all real numbers x1 , x2 , y1 , y2 , z1 , z2 , with x1 > 0, x2 > 0, x1 y1 −
+   | z12 > 0, x2 y2 − z22 > 0, the inequality
+   | +
+   | 2 ≤
+   | x1 y1 − z1 x2 y2 − z22
+   | (x1 + x2 ) (y1 + y2 ) − (z1 + z2 )
+   | is satisfied. Give necessary and sufficient conditions for equality.

@@ -1,0 +1,69 @@
+:order: 1
+:nav_title: IMO 1959/4
+:breadcrumb_title: IMO 1959/4
+
+.. _imo-sol-y1959_p4:
+
+IMO 1959/4 — Right Triangle with Geometric-Mean Median
+======================================================
+
+**Domain:** ``Geometry`` · **Geometry Subtype:** ``construction`` · **Field:** ``Q(sqrt(3))`` · **Status:** **VERIFIED**
+
+**Method:** Compass-and-straightedge construction via Thales circle + h = c/4 (geometor.model)
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.elements, sympy``
+
+Problem Statement
+-----------------
+
+.. container:: imo-statement
+
+   | Construct a right triangle with given hypotenuse c such that the median
+   | drawn to the hypotenuse is the geometric mean of the two legs of the triangle.
+
+Interactive Symbolic Figure
+---------------------------
+
+.. image:: /_static/figures/y1959_p4.svg
+   :alt: Exact symbolic construction for IMO 1959/4
+   :class: euclid-graphic
+
+Proof Strategy & Symbolic Construction
+--------------------------------------
+
+In any right triangle with hypotenuse c, the median to the hypotenuse has length m = c/2. Requiring m^2 = ab gives ab = c^2/4, so the altitude to the hypotenuse is h = ab/c = c/4. Intersecting the Thales semicircle on AB with the parallel line at distance c/4 yields the exact 15°–75°–90° triangle over Q(sqrt(3)).
+
+- Given hypotenuse AB of length c with midpoint O, draw Thales circle Omega = (O, A).
+- Erect the perpendicular at O to meet Omega at top pole T (OT = c/2).
+- The perpendicular bisector of OT is the horizontal locus at height h = c/4.
+- Its intersections C, C1 with Omega satisfy Q(A,C)*Q(B,C) = Q(O,C)^2 identically.
+- Generic symbolic verification proves the identity for every positive hypotenuse c > 0.
+
+Symbolic Verification Ledger
+----------------------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 28 12 60
+
+   * - Assertion
+     - Result
+     - Exact Symbolic Detail
+   * - ``right_angle_spread``
+     - **PASS**
+     - spread(AC, BC) = 1 (exact right angle)
+   * - ``pythagoras_quadrance``
+     - **PASS**
+     - Q(A,C) + Q(B,C) = (4\*sqrt(3) + 8) + (8 - 4\*sqrt(3)) = 16 = Q(A,B)
+   * - ``geometric_mean_instantiated``
+     - **PASS**
+     - Q(A,C)\*Q(B,C) = 16 = Q(O,C)^2 = 16
+   * - ``generic_c_pythagoras_and_gmean``
+     - **PASS**
+     - For all c > 0: Q(AC)+Q(BC)-c^2 = 0, Q(AC)\*Q(BC)-Q(OC)^2 = 0
+   * - ``exact_15_75_spreads``
+     - **PASS**
+     - s(A) = 1/2 - sqrt(3)/4 = sin^2(15°), s(B) = sqrt(3)/4 + 1/2 = sin^2(75°)
+   * - ``model_exact_float_free``
+     - **PASS**
+     - 9 points, 5 lines, 4 circles verified 100% exact symbolic

@@ -1,0 +1,518 @@
+src.geometor.imo
+================
+
+.. py:module:: src.geometor.imo
+
+.. autoapi-nested-parse::
+
+   Public package interface for ``geometor.imo``.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/geometor/imo/__main__/index
+   /modules/api/src/geometor/imo/app/index
+   /modules/api/src/geometor/imo/catalog/index
+   /modules/api/src/geometor/imo/present/index
+   /modules/api/src/geometor/imo/render/index
+   /modules/api/src/geometor/imo/solutions/index
+   /modules/api/src/geometor/imo/workbench/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.imo.DOMAIN_LABELS
+   src.geometor.imo.GEOMETRY_SUBTYPES
+   src.geometor.imo.__version__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.imo.CatalogEntrySpec
+   src.geometor.imo.IMOCatalog
+   src.geometor.imo.IMOProblem
+   src.geometor.imo.CheckResult
+   src.geometor.imo.SolutionSpec
+   src.geometor.imo.VerificationReport
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.imo.main
+   src.geometor.imo.run
+   src.geometor.imo.assert_no_floats
+   src.geometor.imo.load_catalog_manifest
+   src.geometor.imo.normalize_problem_id
+   src.geometor.imo.build_site_docs
+   src.geometor.imo.render_all_figures
+   src.geometor.imo.render_solution_figure
+   src.geometor.imo.all_solutions
+   src.geometor.imo.assert_model_exact
+   src.geometor.imo.get_solution
+   src.geometor.imo.imo_solution
+   src.geometor.imo.scaffold_solution
+   src.geometor.imo.verify_solution
+
+
+Package Contents
+----------------
+
+.. py:function:: main() -> None
+
+   Console-script entry point.
+
+
+.. py:function:: run(argv: collections.abc.Sequence[str] | None = None) -> int
+
+   Execute the command-line workflow.
+
+   :param argv: Optional sequence of CLI arguments (uses ``sys.argv[1:]`` when ``None``).
+
+   :returns: Exit code (``0`` on success).
+
+
+.. py:data:: DOMAIN_LABELS
+   :type:  dict[str, str]
+
+.. py:data:: GEOMETRY_SUBTYPES
+   :type:  tuple[str, ...]
+   :value: ('plane-euclidean', 'construction', 'locus', 'solid-3d', 'geometric-inequality',...
+
+
+.. py:class:: CatalogEntrySpec
+
+   Metadata descriptor for an atomic mathematical catalog entry.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+
+   .. py:attribute:: chapter
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: source_locus
+      :type:  str
+
+
+   .. py:attribute:: field
+      :type:  str
+      :value: 'exact-symbolic'
+
+
+
+   .. py:attribute:: status
+      :type:  str
+      :value: 'open'
+
+
+
+.. py:class:: IMOCatalog(problems: list[IMOProblem])
+
+   Queryable archive of International Mathematical Olympiad problems (1959–2023).
+
+
+   .. py:method:: load(problems_path: pathlib.Path | None = None, *, overlay_solutions: bool = True) -> IMOCatalog
+      :classmethod:
+
+
+      Load the canonical IMO problem archive from ``resources/problems.json``.
+
+      :param problems_path: Optional override path to a ``problems.json`` file.
+      :param overlay_solutions: When ``True``, dynamically mark problems that have
+                                registered solutions in :mod:`geometor.imo.solutions` as ``'verified'``.
+
+      :returns: Populated :class:`IMOCatalog` instance.
+
+
+
+   .. py:property:: problems
+      :type: tuple[IMOProblem, ...]
+
+
+      Return all problems in chronological order.
+
+
+   .. py:property:: years
+      :type: list[int]
+
+
+      Return sorted list of IMO years represented in the archive.
+
+
+   .. py:method:: get(raw_id: str | tuple[int, int]) -> IMOProblem
+
+      Look up one IMO problem by canonical or alternate ID.
+
+      :param raw_id: Problem identifier such as ``'1959/4'`` or ``'1959_p4'``.
+
+      :returns: Matching :class:`IMOProblem`.
+
+      :raises KeyError: If no problem matches the normalized identifier.
+
+
+
+   .. py:method:: filter(*, year: int | None = None, decade: str | None = None, domain: str | None = None, geometry_only: bool = False, subtype: str | None = None, benchmark: str | None = None, status: str | None = None, query: str | None = None) -> list[IMOProblem]
+
+      Filter the IMO archive by domain, geometry flag, subtype, year, or text.
+
+      :param year: Exact Olympiad year (e.g. ``1959``).
+      :param decade: Decade prefix such as ``'1950s'``, ``'1960'``, or ``'2020s'``.
+      :param domain: Primary domain name or code (``G``, ``A``, ``N``, ``C``).
+      :param geometry_only: If ``True``, include only geometry-flagged problems.
+      :param subtype: Geometry subtype (e.g. ``'plane-euclidean'``, ``'construction'``).
+      :param benchmark: Benchmark membership (e.g. ``'imo_ag_30'``, ``'newclid_imo'``).
+      :param status: Practice status (``'open'`` or ``'verified'``).
+      :param query: Case-insensitive substring search in problem statements and IDs.
+
+      :returns: Matching list of :class:`IMOProblem` records in chronological order.
+
+
+
+   .. py:method:: geometry_problems(subtype: str | None = None) -> list[IMOProblem]
+
+      Return all geometry-flagged problems, optionally restricted to one subtype.
+
+      :param subtype: Optional geometry subtype filter.
+
+      :returns: Chronologically ordered list of geometry-flagged problems.
+
+
+
+   .. py:method:: stats() -> dict[str, object]
+
+      Compute summary statistics across the entire archive.
+
+      :returns: Dictionary containing totals, domain counts, geometry subtype breakdown,
+                benchmark coverage, and verified solution counts.
+
+
+
+.. py:class:: IMOProblem
+
+   Structured record for one International Mathematical Olympiad problem.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: year
+      :type:  int
+
+
+   .. py:attribute:: number
+      :type:  int
+
+
+   .. py:attribute:: statement
+      :type:  str
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: is_geometry
+      :type:  bool
+
+
+   .. py:attribute:: geometry_subtype
+      :type:  str | None
+
+
+   .. py:attribute:: shortlist
+      :type:  str | None
+
+
+   .. py:attribute:: benchmarks
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: toolsets
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: status
+      :type:  str
+
+
+   .. py:attribute:: pdf
+      :type:  str
+
+
+   .. py:attribute:: shortlist_pdf
+      :type:  str | None
+
+
+   .. py:property:: decade
+      :type: str
+
+
+      Return decade bucket label such as ``'1950s'`` or ``'2020s'``.
+
+
+   .. py:property:: domain_code
+      :type: str
+
+
+      Return single-letter IMO domain code (``G``, ``A``, ``N``, or ``C``).
+
+
+   .. py:property:: excerpt
+      :type: str
+
+
+      Return compact single-line excerpt of the problem statement.
+
+
+.. py:function:: assert_no_floats(expr: object) -> None
+
+   Raise ``TypeError`` if ``expr`` is a Python ``float`` or contains ``sympy.Float`` atoms.
+
+   :param expr: Python object or SymPy symbolic expression to inspect.
+
+   :raises TypeError: If any floating-point approximation is present.
+
+
+.. py:function:: load_catalog_manifest(manifest_path: pathlib.Path | None = None) -> list[CatalogEntrySpec]
+
+   Load atomic catalog entries from ``resources/catalog_manifest.json``.
+
+   :param manifest_path: Optional override path to a catalog manifest JSON file.
+
+   :returns: Ordered list of :class:`CatalogEntrySpec` records.
+
+
+.. py:function:: normalize_problem_id(raw_id: str | tuple[int, int]) -> str
+
+   Normalize an IMO problem identifier into canonical ``YYYY/N`` form.
+
+   Accepts ``'1959/4'``, ``'1959_p4'``, ``'y1959_p4'``, ``'1959-4'``, or ``(1959, 4)``.
+
+   :param raw_id: Raw string or ``(year, number)`` pair.
+
+   :returns: Canonical string such as ``'1959/4'``.
+
+   :raises ValueError: If ``raw_id`` cannot be parsed as a year and problem number.
+
+
+.. py:function:: build_site_docs() -> list[pathlib.Path]
+
+   Regenerate all Sphinx Book Codex RST files under ``docsrc/catalog/``.
+
+   :returns: List of all generated RST file paths.
+
+
+.. py:function:: render_all_figures(*, output_dir: pathlib.Path | None = None) -> list[pathlib.Path]
+
+   Render `.euclid-graphic` SVGs for all registered geometric IMO solutions.
+
+   :param output_dir: Target directory (defaults to ``docsrc/_static/figures``).
+
+   :returns: List of generated SVG file paths.
+
+
+.. py:function:: render_solution_figure(problem_id: str, *, output_dir: pathlib.Path | None = None) -> pathlib.Path | None
+
+   Render one registered geometric IMO solution via ``geometor.explorer.render``.
+
+   :param problem_id: Canonical IMO problem identifier (e.g. ``'1959/4'``).
+   :param output_dir: Target directory (defaults to ``docsrc/_static/figures``).
+
+   :returns: Path to the written SVG file, or ``None`` if the solution has no geometric model.
+
+
+.. py:class:: CheckResult
+
+   Single symbolic proof check outcome.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: passed
+      :type:  bool
+
+
+   .. py:attribute:: detail
+      :type:  str
+      :value: ''
+
+
+
+.. py:class:: SolutionSpec
+
+   Registered exact symbolic solution for an IMO problem.
+
+
+   .. py:attribute:: problem_id
+      :type:  str
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: method
+      :type:  str
+
+
+   .. py:attribute:: field
+      :type:  str
+
+
+   .. py:attribute:: toolsets
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: verify_fn
+      :type:  collections.abc.Callable[[], VerificationReport]
+
+
+   .. py:attribute:: build_model_fn
+      :type:  collections.abc.Callable[[], geometor.model.Model] | None
+      :value: None
+
+
+
+   .. py:attribute:: summary
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: notes
+      :type:  tuple[str, ...]
+
+
+.. py:class:: VerificationReport
+
+   Aggregated verification result for one IMO solution.
+
+
+   .. py:attribute:: problem_id
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: passed
+      :type:  bool
+
+
+   .. py:attribute:: checks
+      :type:  tuple[CheckResult, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: summary
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: has_model
+      :type:  bool
+      :value: False
+
+
+
+.. py:function:: all_solutions() -> dict[str, SolutionSpec]
+
+   Return mapping of canonical IMO problem IDs to registered :class:`SolutionSpec`.
+
+
+.. py:function:: assert_model_exact(model: geometor.model.Model) -> None
+
+   Verify every point and circle radius in a ``geometor.model.Model`` is float-free.
+
+   :param model: Populated exact symbolic ``geometor.model.Model``.
+
+   :raises TypeError: If any coordinate or radius contains floating-point approximations.
+
+
+.. py:function:: get_solution(problem_id: str) -> SolutionSpec
+
+   Return the registered :class:`SolutionSpec` for one IMO problem.
+
+   :param problem_id: Canonical or alternate problem identifier.
+
+   :returns: Matching :class:`SolutionSpec`.
+
+   :raises KeyError: If no solution is registered for ``problem_id``.
+
+
+.. py:function:: imo_solution(problem_id: str, *, title: str, method: str, field: str = 'Q', toolsets: tuple[str, ...] = ('geometor.model', 'sympy'), build_model_fn: collections.abc.Callable[[], geometor.model.Model] | None = None, summary: str = '', notes: tuple[str, ...] = ()) -> collections.abc.Callable[[collections.abc.Callable[[], VerificationReport]], collections.abc.Callable[[], VerificationReport]]
+
+   Register a solution verifier (and optional symbolic geometry model) in the workbench.
+
+   :param problem_id: Canonical IMO problem identifier such as ``'1959/4'``.
+   :param title: Concise human-facing title for the solution.
+   :param method: Brief description of proof strategy / symbolic engine.
+   :param field: Exact algebraic number field or parametric ring (e.g. ``'Q(sqrt(3))'``).
+   :param toolsets: Tuple of GEOMETOR / symbolic toolsets used.
+   :param build_model_fn: Optional callable constructing an exact ``geometor.model.Model``.
+   :param summary: Short prose summary of the proof idea.
+   :param notes: Optional tuple of structured proof steps or remarks.
+
+   :returns: Decorator registering the verifier function.
+
+
+.. py:function:: scaffold_solution(problem_id: str, *, solutions_dir: pathlib.Path | None = None, overwrite: bool = False) -> pathlib.Path
+
+   Generate a ready-to-solve practice module for any IMO problem.
+
+   :param problem_id: Canonical or alternate IMO problem identifier (e.g. ``'1960/4'``).
+   :param solutions_dir: Optional target directory (defaults to ``src/geometor/imo/solutions``).
+   :param overwrite: When ``True``, replace an existing file.
+
+   :returns: Path to the created Python module.
+
+   :raises FileExistsError: If the target file exists and ``overwrite`` is ``False``.
+
+
+.. py:function:: verify_solution(problem_id: str) -> VerificationReport
+
+   Execute a registered solution's symbolic proof checks and float-free model audit.
+
+   :param problem_id: Canonical or alternate problem identifier.
+
+   :returns: :class:`VerificationReport` summarizing all assertions.
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+

@@ -1,0 +1,11 @@
+src.geometor.imo.__main__
+=========================
+
+.. py:module:: src.geometor.imo.__main__
+
+.. autoapi-nested-parse::
+
+   Package entry point for ``python -m geometor.imo``.
+
+
+

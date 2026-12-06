@@ -1,0 +1,21 @@
+src.geometor.imo.solutions
+==========================
+
+.. py:module:: src.geometor.imo.solutions
+
+.. autoapi-nested-parse::
+
+   Exact symbolic IMO solutions authored with GEOMETOR toolsets.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/geometor/imo/solutions/y1959_p4/index
+   /modules/api/src/geometor/imo/solutions/y1959_p5/index
+
+

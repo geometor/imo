@@ -1,0 +1,29 @@
+src.geometor.imo.present
+========================
+
+.. py:module:: src.geometor.imo.present
+
+.. autoapi-nested-parse::
+
+   Sphinx Book Codex RST generator for ``geometor.imo``.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.imo.present.build_site_docs
+
+
+Module Contents
+---------------
+
+.. py:function:: build_site_docs() -> list[pathlib.Path]
+
+   Regenerate all Sphinx Book Codex RST files under ``docsrc/catalog/``.
+
+   :returns: List of all generated RST file paths.
+
+

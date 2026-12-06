@@ -1,0 +1,319 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>IMO 1959/5 — Twin Squares: Concurrency, Fixed Point &amp; Locus — International Mathematical Olympiad • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/imo/catalog/solutions/y1959_p5.html" />
+  <meta name="description" content="Domain: Geometry · Geometry Subtype: plane-euclidean · Field: Q(L, t) · Status: VERIFIED" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="IMO 1959/5 — Twin Squares: Concurrency, Fixed Point &amp; Locus — International Mathematical Olympiad • GEOMETOR" />
+  <meta property="og:description" content="Domain: Geometry · Geometry Subtype: plane-euclidean · Field: Q(L, t) · Status: VERIFIED" />
+  <meta property="og:url" content="https://geometor.github.io/imo/catalog/solutions/y1959_p5.html" />
+  <meta property="og:image" content="https://geometor.github.io/imo/_static/logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="International Mathematical Olympiad — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IMO 1959/5 — Twin Squares: Concurrency, Fixed Point &amp; Locus — International Mathematical Olympiad • GEOMETOR" />
+  <meta name="twitter:description" content="Domain: Geometry · Geometry Subtype: plane-euclidean · Field: Q(L, t) · Status: VERIFIED" />
+  <meta name="twitter:image" content="https://geometor.github.io/imo/_static/logo.png" />
+  <meta name="twitter:image:alt" content="International Mathematical Olympiad — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR imo"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">imo</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >IMO Archive</a>
+        </li>
+        <li>
+          <a href="../../persons.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../usage/index.html"  >Usage</a>
+        </li>
+        <li>
+          <a href="../../demos/index.html"  >Demos</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+        <li>
+          <a href="../../modules/index.html"  >Modules</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="catalog/solutions/y1959_p5" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">IMO Archive</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="index.html">Solutions Workbench</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">IMO 1959/5</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="y1959_p4.html" title="IMO 1959/4 — Right Triangle with Geometric-Mean Median">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../years/index.html" title="Chronological IMO Archive (1959–2023)"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="imo-1959-5-twin-squares-concurrency-fixed-point-locus">
+        <span id="imo-sol-y1959-p5"></span><h1>IMO 1959/5 — Twin Squares: Concurrency, Fixed Point &amp; Locus<a class="headerlink" href="#imo-1959-5-twin-squares-concurrency-fixed-point-locus" title="Link to this heading">¶</a></h1>
+        <p><strong>Domain:</strong> <code class="docutils literal notranslate"><span class="pre">Geometry</span></code> · <strong>Geometry Subtype:</strong> <code class="docutils literal notranslate"><span class="pre">plane-euclidean</span></code> · <strong>Field:</strong> <code class="docutils literal notranslate"><span class="pre">Q(L,</span> <span class="pre">t)</span></code> · <strong>Status:</strong> <strong>VERIFIED</strong></p>
+        <p><strong>Method:</strong> Exact rational geometor.model + L2 parametric SymPy proof over Q(L, t)</p>
+        <p><strong>Toolsets:</strong> <code class="docutils literal notranslate"><span class="pre">geometor.model,</span> <span class="pre">geometor.explorer,</span> <span class="pre">geometor.wildberger,</span> <span class="pre">sympy</span></code></p>
+        <section class="level-2" id="problem-statement">
+        <h2>Problem Statement<a class="headerlink" href="#problem-statement" title="Link to this heading">¶</a></h2>
+        <div class="imo-statement docutils container">
+        <div class="line-block">
+        <div class="line">An arbitrary point M is selected in the interior of the segment AB. The</div>
+        <div class="line">squares AM CD and M BEF are constructed on the same side of AB, with</div>
+        <div class="line">the segments AM and M B as their respective bases. The circles circumscribed about these squares, with centers P and Q, intersect at M and also</div>
+        <div class="line">at another point N. Let N 0 denote the point of intersection of the straight</div>
+        <div class="line">lines AF and BC.</div>
+        <div class="line">(a) Prove that the points N and N 0 coincide.</div>
+        <div class="line">(b) Prove that the straight lines M N pass through a fixed point S independent of the choice of M.</div>
+        <div class="line">(c) Find the locus of the midpoints of the segments P Q as M varies between</div>
+        <div class="line">A and B.</div>
+        </div>
+        </div>
+        </section>
+        <section class="level-2" id="interactive-symbolic-figure">
+        <h2>Interactive Symbolic Figure<a class="headerlink" href="#interactive-symbolic-figure" title="Link to this heading">¶</a></h2>
+        <img alt="Exact symbolic construction for IMO 1959/5" class="euclid-graphic" src="../../_images/y1959_p5.svg" />
+        </section>
+        <section class="level-2" id="proof-strategy-symbolic-construction">
+        <h2>Proof Strategy &amp; Symbolic Construction<a class="headerlink" href="#proof-strategy-symbolic-construction" title="Link to this heading">¶</a></h2>
+        <p>Placing A=(0,0), B=(L,0), M=(t,0) for arbitrary 0 &lt; t &lt; L proves all three parts identically as rational polynomial identities: (a) AF ⊥ BC meets at N, which lies on both circumcircles (diameters AC and BF); (b) MN always passes through the lower Thales semicircle midpoint S = (L/2, -L/2); (c) the midpoint K of PQ equals ((L + 2t)/4, L/4), tracing the open horizontal segment from (L/4, L/4) to (3L/4, L/4).</p>
+        <ul class="simple">
+        <li><ol class="loweralpha simple">
+        <li><p>Direction vectors AF = (t, L-t) and BC = (t-L, t) have dot product 0, so AF ⊥ BC. Since M, C, F are collinear on x = t, ∠ANC = 90° and ∠BNF = 90°, putting N’ = AF ∩ BC on both square circumcircles -&gt; N’ = N.</p></li>
+        </ol>
+        </li>
+        <li><ol class="loweralpha simple" start="2">
+        <li><p>Since N lies on the upper Thales semicircle of AB and ∠ANM = ∠BNM = 45°, line MN bisects ∠ANB and passes through fixed lower-arc midpoint S = (L/2, -L/2).</p></li>
+        </ol>
+        </li>
+        <li><ol class="loweralpha simple" start="3">
+        <li><p>P = (t/2, t/2) and Q = ((L+t)/2, (L-t)/2) give K = ((L+2t)/4, L/4), an open segment of length L/2 parallel to AB at distance L/4.</p></li>
+        </ol>
+        </li>
+        </ul>
+        </section>
+        <section class="level-2" id="symbolic-verification-ledger">
+        <h2>Symbolic Verification Ledger<a class="headerlink" href="#symbolic-verification-ledger" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default">
+        <colgroup>
+        <col style="width: 28.0%" />
+        <col style="width: 12.0%" />
+        <col style="width: 60.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Assertion</p></th>
+        <th class="head"><p>Result</p></th>
+        <th class="head"><p>Exact Symbolic Detail</p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">part_a_N_equals_N_prime_generic</span></code></p></td>
+        <td><p><strong>PASS</strong></p></td>
+        <td><p>For all L, t: N’ = (t^2 L / (t^2+(L-t)^2), t(L-t)L / (t^2+(L-t)^2)) satisfies AF=0, BC=0, omega1=0, omega2=0</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">part_a_AF_perp_BC_and_spread</span></code></p></td>
+        <td><p><strong>PASS</strong></p></td>
+        <td><p>Generic dot(AF, BC) = 0; instantiated spread(AN, BN) = 1</p></td>
+        </tr>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">part_b_fixed_point_S_collinear_generic</span></code></p></td>
+        <td><p><strong>PASS</strong></p></td>
+        <td><p>det(M, N, S) = 0 identically for S = (L/2, -L/2) independent of M</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">part_c_midpoint_locus_generic</span></code></p></td>
+        <td><p><strong>PASS</strong></p></td>
+        <td><p>K(t) = (L/4 + t/2, L/4): open segment (L/4, L/4)..(3L/4, L/4) parallel to AB</p></td>
+        </tr>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">model_exact_float_free</span></code></p></td>
+        <td><p><strong>PASS</strong></p></td>
+        <td><p>15 points, 3 lines, 3 circles verified 100% exact symbolic</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="y1959_p4.html" title="IMO 1959/4 — Right Triangle with Geometric-Mean Median">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">IMO Archive</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../years/index.html" title="Chronological IMO Archive (1959–2023)"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">IMO Archive</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.340-000000/index.html">Initialize imo (catalog)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/initialization.html">initialization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../glossary.html"  >Glossary</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../changelog.html"  >changelog</a></li>
+        <li><a href="https://github.com/geometor/imo" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/imo/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>
