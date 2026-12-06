@@ -1,0 +1,1018 @@
+:order: 3
+:nav_title: 1981–1989
+:breadcrumb_title: 1981–1989
+
+.. _imo-decade-1981_1989:
+
+1981–1989 (IMO 22–30)
+=====================
+
+**54 problems** in this span · **23 geometry-flagged**.
+
+.. contents:: Years
+   :local:
+   :depth: 1
+
+IMO 1981 (2 geometry)
+---------------------
+
+.. _imo-prob-1981_p1:
+
+IMO 1981/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | P is a point inside a given triangle ABC.D, E, F are the feet of the
+   | perpendiculars from P to the lines BC, CA, AB respectively. Find all P for
+   | which
+   | CA AB
+   | BC
+   | +
+   | +
+   | PD PE PF
+   | is least.
+
+.. _imo-prob-1981_p2:
+
+IMO 1981/2
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let 1 ≤ r ≤ n and consider all subsets of r elements of the set
+   | {1, 2, ..., n}. Each of these subsets has a smallest member. Let F (n, r) denote
+   | the arithmetic mean of these smallest numbers; prove that
+   | F (n, r) =
+   |
+   | n+1
+   | .
+   | r+1
+
+.. _imo-prob-1981_p3:
+
+IMO 1981/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Determine the maximum value of m3 +n3 ,where m and n are integers
+   | satisfying m, n ∈ {1, 2, ..., 1981} and (n2 − mn − m2 )2 = 1.
+
+.. _imo-prob-1981_p4:
+
+IMO 1981/4
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | (a) For which values of n > 2 is there a set of n consecutive positive
+   | integers such that the largest number in the set is a divisor of the least
+   | common multiple of the remaining n − 1 numbers?
+   | (b) For which values of n > 2 is there exactly one set having the stated
+   | property?
+
+.. _imo-prob-1981_p5:
+
+IMO 1981/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Three congruent circles have a common point O and lie inside a
+   | given triangle. Each circle touches a pair of sides of the triangle. Prove
+   | that the incenter and the circumcenter of the triangle and the point O are
+   | collinear.
+
+.. _imo-prob-1981_p6:
+
+IMO 1981/6
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | The function f (x, y) satisfies
+   | (1) f (0, y) = y + 1,
+   | (2)f (x + 1, 0) = f (x, 1),
+   | (3) f (x + 1, y + 1) = f (x, f (x + 1, y)),
+   | for all non-negative integers x, y. Determine f (4, 1981).
+
+IMO 1982 (3 geometry)
+---------------------
+
+.. _imo-prob-1982_p1:
+
+IMO 1982/1
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | The function f (n) is defined for all positive integers n and takes on
+   | non-negative integer values. Also, for all m, n
+   | f (m + n) − f (m) − f (n) = 0 or 1
+   | f (2) = 0, f (3) > 0, and f (9999) = 3333.
+   | Determine f (1982).
+
+.. _imo-prob-1982_p2:
+
+IMO 1982/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | A non-isosceles triangle A1 A2 A3 is given with sides a1 , a2 , a3 (ai is
+   | the side opposite Ai ). For all i = 1, 2, 3, Mi is the midpoint of side ai , and Ti .
+   | is the point where the incircle touches side ai . Denote by Si the reflection
+   | of Ti in the interior bisector of angle Ai . Prove that the lines M1 , S1 , M2 S2 ,
+   | and M3 S3 are concurrent.
+
+.. _imo-prob-1982_p3:
+
+IMO 1982/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Consider the infinite sequences {xn } of positive real numbers with
+   | the following properties:
+   | x0 = 1, and for all i ≥ 0, xi+1 ≤ xi .
+   | (a) Prove that for every such sequence, there is an n ≥ 1 such that
+   | x2
+   | x20 x21
+   | +
+   | + · · · + n−1 ≥ 3.999.
+   | x1 x2
+   | xn
+   | (b) Find such a sequence for which
+   | x2n−1
+   | x20 x21
+   | +
+   | + ··· +
+   | < 4.
+   | x1 x2
+   | xn
+
+.. _imo-prob-1982_p4:
+
+IMO 1982/4
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that if n is a positive integer such that the equation
+   | x3 − 3xy 2 + y 3 = n
+   | has a solution in integers (x, y), then it has at least three such solutions.
+   | Show that the equation has no solutions in integers when n = 2891.
+
+.. _imo-prob-1982_p5:
+
+IMO 1982/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | The diagonals AC and CE of the regular hexagon ABCDEF are
+   | divided by the inner points M and N , respectively, so that
+   | CN
+   | AM
+   | =
+   | = r.
+   | AC
+   | CE
+   | Determine r if B, M, and N are collinear.
+
+.. _imo-prob-1982_p6:
+
+IMO 1982/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Let S be a square with sides of length 100, and let L be a path
+   | within S which does not meet itself and which is composed of line segments
+   | A0 A1 , A1 A2 , · · · , An−1 An with A0 6= An . Suppose that for every point P of
+   | the boundary of S there is a point of L at a distance from P not greater than
+   | 1/2. Prove that there are two points X and Y in L such that the distance
+   | between X and Y is not greater than 1, and the length of that part of L
+   | which lies between X and Y is not smaller than 198.
+
+IMO 1983 (3 geometry)
+---------------------
+
+.. _imo-prob-1983_p1:
+
+IMO 1983/1
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all functions f defined on the set of positive real numbers which
+   | take positive real values and satisfy the conditions:
+   | (i) f (xf (y)) = yf (x) for all positive x, y;
+   | (ii) f (x) → 0 as x → ∞.
+
+.. _imo-prob-1983_p2:
+
+IMO 1983/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, newclid``
+
+.. container:: imo-statement
+
+   | Let A be one of the two distinct points of intersection of two unequal
+   | coplanar circles C1 and C2 with centers O1 and O2 , respectively. One of the
+   | common tangents to the circles touches C1 at P1 and C2 at P2 , while the
+   | other touches C1 at Q1 and C2 at Q2 . Let M1 be the midpoint of P1 Q1 ,and
+   | M2 be the midpoint of P2 Q2 . Prove that 6 O1 AO2 = 6 M1 AM2 .
+
+.. _imo-prob-1983_p3:
+
+IMO 1983/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let a, b and c be positive integers, no two of which have a common
+   | divisor greater than 1. Show that 2abc − ab − bc − ca is the largest integer
+   | which cannot be expressed in the form xbc + yca + zab,where x, y and z are
+   | non-negative integers.
+
+.. _imo-prob-1983_p4:
+
+IMO 1983/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Let ABC be an equilateral triangle and E the set of all points
+   | contained in the three segments AB, BC and CA (including A, B and C).
+   | Determine whether, for every partition of E into two disjoint subsets, at least
+   | one of the two subsets contains the vertices of a right-angled triangle. Justify
+   | your answer.
+
+.. _imo-prob-1983_p5:
+
+IMO 1983/5
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Is it possible to choose 1983 distinct positive integers, all less than
+   | or equal to 105 , no three of which are consecutive terms of an arithmetic
+   | progression? Justify your answer.
+
+.. _imo-prob-1983_p6:
+
+IMO 1983/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let a, b and c be the lengths of the sides of a triangle. Prove that
+   | a2 b(a − b) + b2 c(b − c) + c2 a(c − a) ≥ 0.
+   | Determine when equality occurs.
+
+IMO 1984 (3 geometry)
+---------------------
+
+.. _imo-prob-1984_p1:
+
+IMO 1984/1
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that 0 ≤ yz + zx + xy − 2xyz ≤ 7/27, where x, y and z are
+   | non-negative real numbers for which x + y + z = 1.
+
+.. _imo-prob-1984_p2:
+
+IMO 1984/2
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Find one pair of positive integers a and b such that:
+   | (i) ab(a + b) is not divisible by 7;
+   | (ii) (a + b)7 − a7 − b7 is divisible by 77 .
+   | Justify your answer.
+
+.. _imo-prob-1984_p3:
+
+IMO 1984/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | In the plane two different points O and A are given. For each
+   | point X of the plane, other than O, denote by a(X) the measure of the angle
+   | between OA and OX in radians, counterclockwise from OA(0 ≤ a(X) < 2π).
+   | Let C(X) be the circle with center O and radius of length OX + a(X)/OX.
+   | Each point of the plane is colored by one of a finite number of colors. Prove
+   | that there exists a point Y for which a(Y ) > 0 such that its color appears
+   | on the circumference of the circle C(Y ).
+
+.. _imo-prob-1984_p4:
+
+IMO 1984/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let ABCD be a convex quadrilateral such that the line CD is a
+   | tangent to the circle on AB as diameter. Prove that the line AB is a tangent
+   | to the circle on CD as diameter if and only if the lines BC and AD are
+   | parallel.
+
+.. _imo-prob-1984_p5:
+
+IMO 1984/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let d be the sum of the lengths of all the diagonals of a plane convex
+   | polygon with n vertices (n > 3), and let p be its perimeter. Prove that
+   | · ¸·
+   |
+   | 2d
+   | n
+   | n−3<
+   | <
+   | p
+   |
+   | ¸
+   |
+   | n+1
+   | − 2,
+   |
+   | where [x] denotes the greatest integer not exceeding x.
+
+.. _imo-prob-1984_p6:
+
+IMO 1984/6
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let a, b, c and d be odd integers such that 0 < a < b < c < d and
+   | ad = bc. Prove that if a + d = 2k and b + c = 2m for some integers k and m,
+   | then a = 1.
+
+IMO 1985 (2 geometry)
+---------------------
+
+.. _imo-prob-1985_p1:
+
+IMO 1985/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | A circle has center on the side AB of the cyclic quadrilateral ABCD.
+   | The other three sides are tangent to the circle. Prove that AD + BC = AB.
+
+.. _imo-prob-1985_p2:
+
+IMO 1985/2
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let n and k be given relatively prime natural numbers, k < n. Each
+   | number in the set M = {1, 2, ..., n − 1} is colored either blue or white. It is
+   | given that
+   | (i) for each i ∈ M, both i and n − i have the same color;
+   | (ii) for each i ∈ M, i 6= k, both i and \|i − k\| have the same color. Prove that
+   | all numbers in M must have the same color.
+
+.. _imo-prob-1985_p3:
+
+IMO 1985/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | For any polynomial P (x) = a0 + a1 x + · · · + ak xk with integer
+   | coefficients, the number of coefficients which are odd is denoted by w(P ).
+   | For i = 0, 1, ..., let Qi (x) = (1 + x)i . Prove that if i1 i2 , ..., in are integers such
+   | that 0 ≤ i1 < i2 < · · · < in , then
+   | w(Qi1 + Qi2 , + + Qin ) ≥ w(Qi1 ).
+
+.. _imo-prob-1985_p4:
+
+IMO 1985/4
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Given a set M of 1985 distinct positive integers, none of which has
+   | a prime divisor greater than 26. Prove that M contains at least one subset
+   | of four distinct elements whose product is the fourth power of an integer.
+
+.. _imo-prob-1985_p5:
+
+IMO 1985/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | A circle with center O passes through the vertices A and C of triangle
+   | ABC and intersects the segments AB and BC again at distinct points K and
+   | N, respectively. The circumscribed circles of the triangles ABC and EBN
+   | intersect at exactly two distinct points B and M. Prove that angle OM B is
+   | a right angle.
+
+.. _imo-prob-1985_p6:
+
+IMO 1985/6
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | For every real number x1 , construct the sequence x1 , x2 , ... by setting
+   | µ
+   |
+   | xn+1 = xn xn +
+   |
+   | ¶
+   |
+   | for each n ≥ 1.
+   | n
+   |
+   | Prove that there exists exactly one value of x1 for which
+   | 0 < xn < xn+1 < 1
+   | for every n.
+
+IMO 1986 (3 geometry)
+---------------------
+
+.. _imo-prob-1986_p1:
+
+IMO 1986/1
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let d be any positive integer not equal to 2, 5, or 13. Show that one can find
+   | distinct a, b in the set {2, 5, 13, d} such that ab − 1 is not a perfect square.
+
+.. _imo-prob-1986_p2:
+
+IMO 1986/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | A triangle A1 A2 A3 and a point P0 are given in the plane. We define As = As−3
+   | for all s ≥ 4. We construct a set of points P1 , P2 , P3 , . . . , such that Pk+1 is
+   | the image of Pk under a rotation with center Ak+1 through angle 120◦ clockwise
+   | (for k = 0, 1, 2, . . . ). Prove that if P1986 = P0 , then the triangle A1 A2 A3 is
+   | equilateral.
+
+.. _imo-prob-1986_p3:
+
+IMO 1986/3
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | To each vertex of a regular pentagon an integer is assigned in such a way that
+   | the sum of all five numbers is positive. If three consecutive vertices are assigned
+   | the numbers x, y, z respectively and y < 0 then the following operation is
+   | allowed: the numbers x, y, z are replaced by x + y, −y, z + y respectively. Such
+   | an operation is performed repeatedly as long as at least one of the five numbers
+   | is negative. Determine whether this procedure necessarily comes to and end
+   | after a finite number of steps.
+   |
+   | Warsaw, Poland
+
+.. _imo-prob-1986_p4:
+
+IMO 1986/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: locus]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let A, B be adjacent vertices of a regular n-gon (n ≥ 5) in the plane having
+   | center at O. A triangle XY Z, which is congruent to and initially conincides
+   | with OAB, moves in the plane in such a way that Y and Z each trace out the
+   | whole boundary of the polygon, X remaining inside the polygon. Find the locus
+   | of X.
+
+.. _imo-prob-1986_p5:
+
+IMO 1986/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all functions f , defined on the non-negative real numbers and taking nonnegative real values, such that:
+   | (i) f (xf (y))f (y) = f (x + y) for all x, y ≥ 0,
+   | (ii) f (2) = 0,
+   | (iii) f (x) 6= 0 for 0 ≤ x < 2.
+
+.. _imo-prob-1986_p6:
+
+IMO 1986/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: lattice-geometry]**
+
+**Toolsets:** ``geometor.model, sympy, sympy.ntheory``
+
+.. container:: imo-statement
+
+   | One is given a finite set of points in the plane, each point having integer coordinates. Is it always possible to color some of the points in the set red and the
+   | remaining points white in such a way that for any straight line L parallel to
+   | either one of the coordinate axes the difference (in absolute value) between the
+   | numbers of white point and red points on L is not greater than 1?
+
+IMO 1987 (2 geometry)
+---------------------
+
+.. _imo-prob-1987_p1:
+
+IMO 1987/1
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let pn (k) be the number of permutations of the set {1, . . . , n}, n ≥ 1, which
+   | have exactly k fixed points. Prove that
+   | n
+   | X
+   |
+   | k · pn (k) = n!.
+   |
+   | k=0
+   |
+   | (Remark: A permutation f of a set S is a one-to-one mapping of S onto itself.
+   | An element i in S is called a fixed point of the permutation f if f (i) = i.)
+
+.. _imo-prob-1987_p2:
+
+IMO 1987/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | In an acute-angled triangle ABC the interior bisector of the angle A intersects
+   | BC at L and intersects the circumcircle of ABC again at N . From point L
+   | perpendiculars are drawn to AB and AC, the feet of these perpendiculars being
+   | K and M respectively. Prove that the quadrilateral AKN M and the triangle
+   | ABC have equal areas.
+
+.. _imo-prob-1987_p3:
+
+IMO 1987/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let x1 , x2 , . . . , xn be real numbers satisfying x21 + x22 + · · · + x2n = 1. Prove that
+   | for every integer k ≥ 2 there are integers a1 , a2 , . . . , an , not all 0, such that
+   | \|ai \| ≤ k − 1 for all i and
+   | √
+   | (k − 1) n
+   | .
+   | \|a1 x1 + a1 x2 + · · · + an xn \| ≤
+   | kn − 1
+   |
+   | Havana, Cuba
+
+.. _imo-prob-1987_p4:
+
+IMO 1987/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that there is no function f from the set of non-negative integers into itself
+   | such that f (f (n)) = n + 1987 for every n.
+
+.. _imo-prob-1987_p5:
+
+IMO 1987/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Let n be an integer greater than or equal to 3. Prove that there is a set of n
+   | points in the plane such that the distance between any two points is irrational
+   | and each set of three points determines a non-degenerate triangle with rational
+   | area.
+
+.. _imo-prob-1987_p6:
+
+IMO 1987/6
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let n be an integer greater than or equal
+   | p to 2. Prove 2that if k + k + n is prime
+   | for all integers k such that 0 ≤ k ≤ n/3, then k + k + n is prime for all
+   | integers k such that 0 ≤ k ≤ n − 2.
+
+IMO 1988 (2 geometry)
+---------------------
+
+.. _imo-prob-1988_p1:
+
+IMO 1988/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Consider two coplanar circles of radii R and r (R > r) with the same center.
+   | Let P be a fixed point on the smaller circle and B a variable point on the larger
+   | circle. The line BP meets the larger circle again at C. The perpendicular l to
+   | BP at P meets the smaller circle again at A. (If l is tangent to the circle at P
+   | then A = P .)
+   | (i) Find the set of values of BC 2 + CA2 + AB 2 .
+   | (ii) Find the locus of the midpoint of BC.
+
+.. _imo-prob-1988_p2:
+
+IMO 1988/2
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let n be a positive integer and let A1 , A2 , . . . , A2n+1 be subsets of a set B.
+   | Suppose that
+   | (a) Each Ai has exactly 2n elements,
+   | (b) Each Ai ∩ Aj (1 ≤ i < j ≤ 2n + 1) contains exactly one element, and
+   | (c) Every element of B belongs to at least two of the Ai .
+   | For which values of n can one assign to every element of B one of the numbers
+   | 0 and 1 in such a way that Ai has 0 assigned to exactly n of its elements?
+
+.. _imo-prob-1988_p3:
+
+IMO 1988/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | A function f is defined on the positive integers by
+   | f (1)
+   | f (2n)
+   | f (4n + 1)
+   | f (4n + 3)
+   |
+   | =
+   | =
+   | =
+   | =
+   |
+   | 1, f (3) = 3,
+   | f (n),
+   | 2f (2n + 1) − f (n),
+   | 3f (2n + 1) − 2f (n),
+   |
+   | for all positive integers n.
+   | Determine the number of positive integers n, less than or equal to 1988, for
+   | which f (n) = n.
+   |
+   | Canberra, Australia
+
+.. _imo-prob-1988_p4:
+
+IMO 1988/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Show that set of real numbers x which satisfy the inequality
+   | X
+   |
+   | k
+   | ≥
+   | x−k
+   | k=1
+   |
+   | is a union of disjoint intervals, the sum of whose lengths is 1988.
+
+.. _imo-prob-1988_p5:
+
+IMO 1988/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | ABC is a triangle right-angled at A, and D is the foot of the altitude from A.
+   | The straight line joining the incenters of the triangles ABD, ACD intersects
+   | the sides AB, AC at the points K, L respectively. S and T denote the areas of
+   | the triangles ABC and AKL respectively. Show that S ≥ 2T .
+
+.. _imo-prob-1988_p6:
+
+IMO 1988/6
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let a and b be positive integers such that ab + 1 divides a2 + b2 . Show that
+   | a2 + b2
+   | ab + 1
+   | is the square of an integer.
+
+IMO 1989 (3 geometry)
+---------------------
+
+.. _imo-prob-1989_p1:
+
+IMO 1989/1
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Prove that the set {1, 2, . . . , 1989} can be expressed as the disjoint union of
+   | subsets Ai (i = 1, 2, . . . , 117) such that:
+   | (i) Each Ai contains 17 elements;
+   | (ii) The sum of all the elements in each Ai is the same.
+
+.. _imo-prob-1989_p2:
+
+IMO 1989/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | In an acute-angled triangle ABC the internal bisector of angle A meets the
+   | circumcircle of the triangle again at A1 . Points B1 and C1 are defined similarly.
+   | Let A0 be the point of intersection of the line AA1 with the external bisectors
+   | of angles B and C. Points B0 and C0 are defined similarly. Prove that:
+   | (i) The area of the triangle A0 B0 C0 is twice the area of the hexagon AC1 BA1 CB1 .
+   | (ii) The area of the triangle A0 B0 C0 is at least four times the area of the
+   | triangle ABC.
+
+.. _imo-prob-1989_p3:
+
+IMO 1989/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Let n and k be positive integers and let S be a set of n points in the plane such
+   | that
+   | (i) No three points of S are collinear, and
+   | (ii) For any point P of S there are at least k points of S equidistant from P .
+   | Prove that:
+   | k<
+   |
+   | 1 √
+   | + 2n.
+   |
+   | Braunschweig, Germany
+
+.. _imo-prob-1989_p4:
+
+IMO 1989/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let ABCD be a convex quadrilateral such that the sides AB, AD, BC satisfy
+   | AB = AD + BC. There exists a point P inside the quadrilateral at a distance
+   | h from the line CD such that AP = h + AD and BP = h + BC. Show that:
+   | √ ≥√
+   | +√
+   | .
+   | AD
+   | BC
+   | h
+
+.. _imo-prob-1989_p5:
+
+IMO 1989/5
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that for each positive integer n there exist n consecutive positive integers
+   | none of which is an integral power of a prime number.
+
+.. _imo-prob-1989_p6:
+
+IMO 1989/6
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | A permutation (x1 , x2 , . . . , xm ) of the set {1, 2, . . . , 2n}, where n is a positive
+   | integer, is said to have property P if \|xi − xi+1 \| = n for at least one i in
+   | {1, 2, . . . , 2n − 1}. Show that, for each n, there are more permutations with
+   | property P than without.

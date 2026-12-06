@@ -1,0 +1,1156 @@
+:order: 6
+:nav_title: 2010–2019
+:breadcrumb_title: 2010–2019
+
+.. _imo-decade-2010_2019:
+
+2010–2019 (IMO 51–60)
+=====================
+
+**60 problems** in this span · **27 geometry-flagged**.
+
+.. contents:: Years
+   :local:
+   :depth: 1
+
+IMO 2010 (2 geometry)
+---------------------
+
+.. _imo-prob-2010_p1:
+
+IMO 2010/1
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Determine all functions f : R → R such that the equality
+   | Ä
+   |
+   | ä
+   |
+   | ö
+   |
+   | ù
+   |
+   | f bxcy = f (x) f (y)
+   |
+   | holds for all x, y ∈ R. (Here bzc denotes the greatest integer less than or equal to z.)
+
+.. _imo-prob-2010_p2:
+
+IMO 2010/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let I be the incentre of triangle ABC and let Γ be its circumcircle. Let the line AI
+   | ˙ and F a point on the side BC such that
+   | intersect Γ again at D. Let E be a point on the arc BDC
+   | ∠BAF = ∠CAE < 21 ∠BAC.
+   | Finally, let G be the midpoint of the segment IF . Prove that the lines DG and EI intersect on Γ.
+
+.. _imo-prob-2010_p3:
+
+IMO 2010/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let N be the set of positive integers. Determine all functions g : N → N such that
+   | Ä
+   |
+   | äÄ
+   |
+   | g(m) + n m + g(n)
+   |
+   | ä
+   |
+   | is a perfect square for all m, n ∈ N.
+   |
+   | Day: 2
+
+.. _imo-prob-2010_p4:
+
+IMO 2010/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let P be a point inside the triangle ABC. The lines AP , BP and CP intersect the
+   | circumcircle Γ of triangle ABC again at the points K, L and M respectively. The tangent to Γ at C
+   | intersects the line AB at S. Suppose that SC = SP . Prove that M K = M L.
+
+.. _imo-prob-2010_p5:
+
+IMO 2010/5
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | In each of six boxes B1 , B2 , B3 , B4 , B5 , B6 there is initially one coin. There are two
+   | types of operation allowed:
+   | Type 1: Choose a nonempty box Bj with 1 ≤ j ≤ 5. Remove one coin from Bj and add two
+   | coins to Bj+1 .
+   | Type 2: Choose a nonempty box Bk with 1 ≤ k ≤ 4. Remove one coin from Bk and exchange
+   | the contents of (possibly empty) boxes Bk+1 and Bk+2 .
+   | Determine whether there is a finite sequence of such operations that results in boxes B1 , B2 , B3 , B4 , B5
+   | c
+   | c
+   | being empty and box B6 containing exactly 20102010
+   | coins. (Note that ab = a(b ) .)
+
+.. _imo-prob-2010_p6:
+
+IMO 2010/6
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let a1 , a2 , a3 , . . . be a sequence of positive real numbers. Suppose that for some
+   | positive integer s, we have
+   | an = max{ak + an−k \| 1 ≤ k ≤ n − 1}
+   | for all n > s. Prove that there exist positive integers \` and N , with \` ≤ s and such that an = a\` +an−\`
+   | for all n ≥ N .
+
+IMO 2011 (2 geometry)
+---------------------
+
+.. _imo-prob-2011_p1:
+
+IMO 2011/1
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2011-A1``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Given any set A = {a\_1, a\_2, a\_3, a\_4} of four distinct positive integers, we denote the sum
+   | a\_1 + a\_2 + a\_3 + a\_4 by s\_A. Let n\_A denote the number of pairs (i, j) with 1 <= i < j <= 4 for which a\_i + a\_j
+   | divides s\_A. Find all sets A of four distinct positive integers which achieve the largest possible value
+   | of n\_A.
+
+.. _imo-prob-2011_p2:
+
+IMO 2011/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: combinatorial-geometry]** · Shortlist ``2011-C3``
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Let S be a finite set of at least two points in the plane. Assume that no three points
+   | of S are collinear. A windmill is a process that starts with a line l going through a single point
+   | P in S. The line rotates clockwise about the pivot P until the first time that the line meets some
+   | other point belonging to S. This point, Q, takes over as the new pivot, and the line now rotates
+   | clockwise about Q, until it next meets a point of S. This process continues indefinitely.
+   | Show that we can choose a point P in S and a line l going through P such that the resulting windmill
+   | uses each point of S as a pivot infinitely many times.
+
+.. _imo-prob-2011_p3:
+
+IMO 2011/3
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2011-A6``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let f : R -> R be a real-valued function defined on the set of real numbers that
+   | satisfies
+   | f(x + y) <= y f(x) + f(f(x))
+   | for all real numbers x and y. Prove that f(x) = 0 for all x <= 0.
+
+.. _imo-prob-2011_p4:
+
+IMO 2011/4
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2011-C1``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let n > 0 be an integer. We are given a balance and n weights of weight 2^0,
+   | 2^1, ..., 2^(n-1). We are to place each of the n weights on the balance, one after another, in such a
+   | way that the right pan is never heavier than the left pan. At each step we choose one of the weights
+   | that has not yet been placed on the balance, and place it on either the left pan or the right pan,
+   | until all of the weights have been placed.
+   | Determine the number of ways in which this can be done.
+
+.. _imo-prob-2011_p5:
+
+IMO 2011/5
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2011-N5``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let f be a function from the set of integers to the set of positive integers. Suppose
+   | that, for any two integers m and n, the difference f(m) - f(n) is divisible by f(m - n). Prove that,
+   | for all integers m and n with f(m) <= f(n), the number f(n) is divisible by f(m).
+
+.. _imo-prob-2011_p6:
+
+IMO 2011/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2011-G8`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let ABC be an acute triangle with circumcircle Gamma. Let l be a tangent line to Gamma, and
+   | let l\_a, l\_b and l\_c be the lines obtained by reflecting l in the lines BC, CA and AB, respectively. Show
+   | that the circumcircle of the triangle determined by the lines l\_a, l\_b and l\_c is tangent to the circle Gamma.
+
+IMO 2012 (2 geometry)
+---------------------
+
+.. _imo-prob-2012_p1:
+
+IMO 2012/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2012-G1`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Given triangle ABC the point J is the centre of the excircle opposite the vertex A.
+   | This excircle is tangent to the side BC at M , and to the lines AB and AC at K and L, respectively.
+   | The lines LM and BJ meet at F , and the lines KM and CJ meet at G. Let S be the point of
+   | intersection of the lines AF and BC, and let T be the point of intersection of the lines AG and BC.
+   | Prove that M is the midpoint of ST .
+   | (The excircle of ABC opposite the vertex A is the circle that is tangent to the line segment BC,
+   | to the ray AB beyond B, and to the ray AC beyond C.)
+
+.. _imo-prob-2012_p2:
+
+IMO 2012/2
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2012-N2``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let n ≥ 3 be an integer, and let a2 , a3 , . . . , an be positive real numbers such that
+   | a2 a3 · · · an = 1. Prove that
+   | (1 + a2 )2 (1 + a3 )3 · · · (1 + an )n > nn .
+
+.. _imo-prob-2012_p3:
+
+IMO 2012/3
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2012-C6``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | The liar’s guessing game is a game played between two players A and B. The rules
+   | of the game depend on two positive integers k and n which are known to both players.
+   | At the start of the game A chooses integers x and N with 1 ≤ x ≤ N . Player A keeps x secret,
+   | and truthfully tells N to player B. Player B now tries to obtain information about x by asking player
+   | A questions as follows: each question consists of B specifying an arbitrary set S of positive integers
+   | (possibly one specified in some previous question), and asking A whether x belongs to S. Player
+   | B may ask as many such questions as he wishes. After each question, player A must immediately
+   | answer it with yes or no, but is allowed to lie as many times as she wants; the only restriction is
+   | that, among any k + 1 consecutive answers, at least one answer must be truthful.
+   | After B has asked as many questions as he wants, he must specify a set X of at most n positive
+   | integers. If x belongs to X, then B wins; otherwise, he loses. Prove that:
+   | 1. If n ≥ 2k , then B can guarantee a win.
+   | 2. For all sufficiently large k, there exists an integer n ≥ 1.99k such that B cannot guarantee a
+   | win.
+   |
+   | Language:
+   |
+   | English
+   | Day:
+
+.. _imo-prob-2012_p4:
+
+IMO 2012/4
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2012-A1``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all functions f : Z → Z such that, for all integers a, b, c that satisfy a + b + c = 0,
+   |
+   | the following equality holds:
+   |
+   | f (a)2 + f (b)2 + f (c)2 = 2f (a)f (b) + 2f (b)f (c) + 2f (c)f (a).
+   | (Here Z denotes the set of integers.)
+
+.. _imo-prob-2012_p5:
+
+IMO 2012/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2012-G4`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let ABC be a triangle with ∠BCA = 90◦ , and let D be the foot of the altitude from
+   |
+   | C . Let X be a point in the interior of the segment CD. Let K be the point on the segment AX
+   | such that BK = BC . Similarly, let L be the point on the segment BX such that AL = AC . Let M
+   | be the point of intersection of AL and BK .
+   | Show that M K = M L.
+
+.. _imo-prob-2012_p6:
+
+IMO 2012/6
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2012-N6``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Find all positive integers n for which there exist non-negative integers a1 , a2 , . . . , an
+   |
+   | such that
+   |
+   | n
+   | +
+   | + · · · + an = a1 + a2 + · · · + an = 1.
+   | 2a1 2a2
+
+IMO 2013 (4 geometry)
+---------------------
+
+.. _imo-prob-2013_p1:
+
+IMO 2013/1
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2013-N2``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that for any pair of positive integers k and n, there exist k positive integers
+   | m1 , m2 , . . . , mk (not necessarily different) such that
+   | 
+   | 
+   |  
+   | 
+   | 2k − 1
+   | = 1+
+   | 1+
+   | ··· 1 +
+   | .
+   | 1+
+   | n
+   | m1
+   | m2
+   | mk
+
+.. _imo-prob-2013_p2:
+
+IMO 2013/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: combinatorial-geometry]** · Shortlist ``2013-C2``
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | A configuration of 4027 points in the plane is called Colombian if it consists of 2013 red
+   | points and 2014 blue points, and no three of the points of the configuration are collinear. By drawing
+   | some lines, the plane is divided into several regions. An arrangement of lines is good for a Colombian
+   | configuration if the following two conditions are satisfied:
+   | • no line passes through any point of the configuration;
+   | • no region contains points of both colours.
+   | Find the least value of k such that for any Colombian configuration of 4027 points, there is a good
+   | arrangement of k lines.
+
+.. _imo-prob-2013_p3:
+
+IMO 2013/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2013-G6``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let the excircle of triangle ABC opposite the vertex A be tangent to the side BC at the
+   | point A1 . Define the points B1 on CA and C1 on AB analogously, using the excircles opposite B and
+   | C, respectively. Suppose that the circumcentre of triangle A1 B1 C1 lies on the circumcircle of triangle
+   | ABC. Prove that triangle ABC is right-angled.
+   | The excircle of triangle ABC opposite the vertex A is the circle that is tangent to the line segment
+   | BC, to the ray AB beyond B, and to the ray AC beyond C. The excircles opposite B and C are similarly
+   | defined.
+   |
+   | Day: 2
+
+.. _imo-prob-2013_p4:
+
+IMO 2013/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2013-G1`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let ABC be an acute-angled triangle with orthocentre H, and let W be a point on the
+   | side BC, lying strictly between B and C. The points M and N are the feet of the altitudes from B and
+   | C, respectively. Denote by ω1 the circumcircle of BW N , and let X be the point on ω1 such that W X
+   | is a diameter of ω1 . Analogously, denote by ω2 the circumcircle of CW M , and let Y be the point on ω2
+   | such that W Y is a diameter of ω2 . Prove that X, Y and H are collinear.
+
+.. _imo-prob-2013_p5:
+
+IMO 2013/5
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2013-A3``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let Q>0 be the set of positive rational numbers. Let f : Q>0 → R be a function satisfying
+   | the following three conditions:
+   | (i) for all x, y ∈ Q>0 , we have f (x)f (y) ≥ f (xy);
+   | (ii) for all x, y ∈ Q>0 , we have f (x + y) ≥ f (x) + f (y);
+   | (iii) there exists a rational number a > 1 such that f (a) = a.
+   | Prove that f (x) = x for all x ∈ Q>0 .
+
+.. _imo-prob-2013_p6:
+
+IMO 2013/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: combinatorial-geometry]** · Shortlist ``2013-C7``
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Let n ≥ 3 be an integer, and consider a circle with n + 1 equally spaced points marked
+   | on it. Consider all labellings of these points with the numbers 0, 1, . . . , n such that each label is used
+   | exactly once; two such labellings are considered to be the same if one can be obtained from the other
+   | by a rotation of the circle. A labelling is called beautiful if, for any four labels a < b < c < d with
+   | a + d = b + c, the chord joining the points labelled a and d does not intersect the chord joining the
+   | points labelled b and c.
+   | Let M be the number of beautiful labellings, and let N be the number of ordered pairs (x, y) of
+   | positive integers such that x + y ≤ n and gcd(x, y) = 1. Prove that
+   | M = N + 1.
+
+IMO 2014 (3 geometry)
+---------------------
+
+.. _imo-prob-2014_p1:
+
+IMO 2014/1
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2014-A1``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let a\_0 < a\_1 < a\_2 < ... be an infinite sequence of positive integers. Prove that there
+   | exists a unique integer n >= 1 such that
+   | a\_n < (a\_0 + a\_1 + ... + a\_n) / n <= a\_(n+1).
+
+.. _imo-prob-2014_p2:
+
+IMO 2014/2
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2014-C3``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let n >= 2 be an integer. Consider an n x n chessboard consisting of n^2 unit squares.
+   | A configuration of n rooks on this board is peaceful if every row and every column contains exactly
+   | one rook. Find the greatest positive integer k such that, for each peaceful configuration of n rooks,
+   | there is a k x k square which does not contain a rook on any of its k^2 unit squares.
+
+.. _imo-prob-2014_p3:
+
+IMO 2014/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2014-G5`` · Benchmarks: ``newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, newclid``
+
+.. container:: imo-statement
+
+   | Convex quadrilateral ABCD has angle ABC = angle CDA = 90 deg. Point H is the foot of the
+   | perpendicular from A to BD. Points S and T lie on sides AB and AD, respectively, such that H
+   | lies inside triangle SCT and
+   | angle CHS - angle CSB = 90 deg, angle THC - angle DTC = 90 deg.
+   | Prove that line BD is tangent to the circumcircle of triangle TSH.
+
+.. _imo-prob-2014_p4:
+
+IMO 2014/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2014-G1`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Points P and Q lie on side BC of acute-angled triangle ABC so that angle PAB = angle BCA
+   | and angle CAQ = angle ABC. Points M and N lie on lines AP and AQ, respectively, such that P is the
+   | midpoint of AM, and Q is the midpoint of AN. Prove that lines BM and CN intersect on the
+   | circumcircle of triangle ABC.
+
+.. _imo-prob-2014_p5:
+
+IMO 2014/5
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2014-N3``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | For each positive integer n, the Bank of Cape Town issues coins of denomination 1/n.
+   | Given a finite collection of such coins (of not necessarily different denominations) with total value at
+   | most 99 + 1/2, prove that it is possible to split this collection into 100 or fewer groups, such that each
+   | group has total value at most 1.
+
+.. _imo-prob-2014_p6:
+
+IMO 2014/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: combinatorial-geometry]** · Shortlist ``2014-C5``
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | A set of lines in the plane is in general position if no two are parallel and no three
+   | pass through the same point. A set of lines in general position cuts the plane into regions, some of
+   | which have finite area; we call these its finite regions. Prove that for all sufficiently large n, in any
+   | set of n lines in general position it is possible to colour at least sqrt(n) of the lines blue in such a way
+   | that none of its finite regions has a completely blue boundary.
+   | Note: Results with sqrt(n) replaced by c\*sqrt(n) will be awarded points depending on the value of the
+   | constant c.
+
+IMO 2015 (3 geometry)
+---------------------
+
+.. _imo-prob-2015_p1:
+
+IMO 2015/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: combinatorial-geometry]** · Shortlist ``2015-C2``
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | We say that a finite set S of points in the plane is balanced if, for any two different
+   | points A and B in S, there is a point C in S such that AC = BC. We say that S is centre-free if
+   | for any three different points A, B and C in S, there is no point P in S such that PA = PB = PC.
+   | (a) Show that for all integers n >= 3, there exists a balanced set consisting of n points.
+   | (b) Determine all integers n >= 3 for which there exists a balanced centre-free set consisting of n points.
+
+.. _imo-prob-2015_p2:
+
+IMO 2015/2
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2015-N5``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Determine all triples (a, b, c) of positive integers such that each of the numbers
+   | ab - c, bc - a, ca - b
+   | is a power of 2.
+   | (A power of 2 is an integer of the form 2^n, where n is a non-negative integer.)
+
+.. _imo-prob-2015_p3:
+
+IMO 2015/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2015-G6`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let ABC be an acute triangle with AB > AC. Let Gamma be its circumcircle, H its
+   | orthocentre, and F the foot of the altitude from A. Let M be the midpoint of BC. Let Q be the
+   | point on Gamma such that angle HQA = 90 deg, and let K be the point on Gamma such that angle HKQ = 90 deg.
+   | Assume that the points A, B, C, K and Q are all different, and lie on Gamma in this order.
+   | Prove that the circumcircles of triangles KQH and FKM are tangent to each other.
+
+.. _imo-prob-2015_p4:
+
+IMO 2015/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2015-G1`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Triangle ABC has circumcircle Omega and circumcentre O. A circle Gamma with centre A
+   | intersects the segment BC at points D and E, such that B, D, E and C are all different and lie
+   | on line BC in this order. Let F and G be the points of intersection of Gamma and Omega, such that A, F,
+   | B, C and G lie on Omega in this order. Let K be the second point of intersection of the circumcircle of
+   | triangle BDF and the segment AB. Let L be the second point of intersection of the circumcircle of
+   | triangle CGE and the segment CA.
+   | Suppose that the lines FK and GL are different and intersect at the point X. Prove that X lies on
+   | the line AO.
+
+.. _imo-prob-2015_p5:
+
+IMO 2015/5
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2015-A4``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let R be the set of real numbers. Determine all functions f : R -> R satisfying the
+   | equation
+   | f(x + f(x + y)) + f(xy) = x + f(x + y) + yf(x)
+   | for all real numbers x and y.
+
+.. _imo-prob-2015_p6:
+
+IMO 2015/6
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2015-N2``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | The sequence a\_1, a\_2, ... of integers satisfies the following conditions:
+   | (i) 1 <= a\_j <= 2015 for all j >= 1;
+   | (ii) k + a\_k != l + a\_l for all 1 <= k < l.
+   | Prove that there exist two positive integers b and N such that
+   | \|sum\_{j=m+1}^{n} (a\_j - b)\| <= 1007^2
+   | for all integers m and n satisfying n > m >= N.
+
+IMO 2016 (3 geometry)
+---------------------
+
+.. _imo-prob-2016_p1:
+
+IMO 2016/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2016-G1`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | (IMO 2016 Shortlist G1)
+   | In a convex pentagon ABCDE, let F be a point on AC such that angle FBC = 90 deg.
+   | Suppose triangles ABF, ACD and ADE are similar isosceles triangles with
+   | angle FAB = angle FBA = angle DAC = angle DCA = angle EAD = angle EDA.
+   | Let M be the midpoint of CF. Point X is chosen such that AMXE is a parallelogram.
+   | Show that BD, EM and FX are concurrent.
+
+.. _imo-prob-2016_p2:
+
+IMO 2016/2
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2016-C4``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | (IMO 2016 Shortlist C4)
+   | Find all positive integers n for which we can fill in the entries of an n x n table with
+   | the following properties:
+   | - each entry can be one of I, M and O;
+   | - in each row and each column, the letters I, M and O occur the same number of times; and
+   | - in any diagonal whose number of entries is a multiple of three, the letters I, M and O
+   | occur the same number of times.
+
+.. _imo-prob-2016_p3:
+
+IMO 2016/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Number Theory · **[GEOMETRY: lattice-geometry]** · Shortlist ``2016-N7``
+
+**Toolsets:** ``geometor.model, sympy, sympy.ntheory``
+
+.. container:: imo-statement
+
+   | (IMO 2016 Shortlist N7)
+   | Let n be an odd positive integer. In the Cartesian plane, a cyclic polygon P with area S
+   | is chosen. All its vertices have integral coordinates, and all squares of its side lengths
+   | are divisible by n. Prove that 2S is an integer divisible by n.
+
+.. _imo-prob-2016_p4:
+
+IMO 2016/4
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2016-N3``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | (IMO 2016 Shortlist N3)
+   | Define P(n) = n^2 + n + 1. For any positive integers a and b, the set
+   | {P(a), P(a + 1), P(a + 2), ..., P(a + b)}
+   | is said to be fragrant if none of its elements is relatively prime to the product of the other
+   | elements. Determine the smallest size of a fragrant set.
+
+.. _imo-prob-2016_p5:
+
+IMO 2016/5
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2016-A6``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | (IMO 2016 Shortlist A6)
+   | The equation
+   | (x - 1)(x - 2)...(x - 2016) = (x - 1)(x - 2)...(x - 2016)
+   | is written on the board. One tries to erase some linear factors from both sides so that each
+   | side still has at least one factor, and the resulting equation has no real roots. Find the least
+   | number of linear factors one needs to erase to achieve this.
+
+.. _imo-prob-2016_p6:
+
+IMO 2016/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: combinatorial-geometry]** · Shortlist ``2016-C7``
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | (IMO 2016 Shortlist C7)
+   | Let n >= 2 be an integer. In the plane, there are n segments given in such a way that
+   | any two segments have an intersection point in the interior, and no three segments intersect
+   | at a single point. Jeff places a snail at one of the endpoints of each of the segments and claps
+   | his hands n - 1 times. Each time when he claps his hands, all the snails move along their own
+   | segments and stay at the next intersection points until the next clap. Since there are n - 1
+   | intersection points on each segment, all snails will reach the furthest intersection points from
+   | their starting points after n - 1 claps.
+   | (a) Prove that if n is odd then Jeff can always place the snails so that no two of them ever
+   | occupy the same intersection point.
+   | (b) Prove that if n is even then there must be a moment when some two snails occupy the
+   | same intersection point no matter how Jeff places the snails.
+
+IMO 2017 (3 geometry)
+---------------------
+
+.. _imo-prob-2017_p1:
+
+IMO 2017/1
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | For each integer a0 > 1, define the sequence a0 , a1 , a2 , . . . by:
+   |  √
+   | √
+   | an
+   | if an is an integer,
+   | an+1 =
+   | for each n > 0.
+   | an + 3 otherwise,
+   | Determine all values of a0 for which there is a number A such that an = A for infinitely many values
+   | of n.
+
+.. _imo-prob-2017_p2:
+
+IMO 2017/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let R be the set of real numbers. Determine all functions f : R → R such that, for
+   | all real numbers x and y,
+   | f (f (x)f (y)) + f (x + y) = f (xy).
+
+.. _imo-prob-2017_p3:
+
+IMO 2017/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | A hunter and an invisible rabbit play a game in the Euclidean plane. The rabbit’s
+   | starting point, A0 , and the hunter’s starting point, B0 , are the same. After n − 1 rounds of the game,
+   | the rabbit is at point An−1 and the hunter is at point Bn−1 . In the nth round of the game, three
+   | things occur in order.
+   | (i) The rabbit moves invisibly to a point An such that the distance between An−1 and An is
+   | exactly 1.
+   | (ii) A tracking device reports a point Pn to the hunter. The only guarantee provided by the tracking
+   | device to the hunter is that the distance between Pn and An is at most 1.
+   | (iii) The hunter moves visibly to a point Bn such that the distance between Bn−1 and Bn is
+   | exactly 1.
+   | Is it always possible, no matter how the rabbit moves, and no matter what points are reported
+   | by the tracking device, for the hunter to choose her moves so that after 109 rounds she can ensure
+   | that the distance between her and the rabbit is at most 100?
+
+.. _imo-prob-2017_p4:
+
+IMO 2017/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let R and S be different points on a circle Ω such that RS is not a diameter. Let \`
+   | be the tangent line to Ω at R. Point T is such that S is the midpoint of the line segment RT . Point
+   | J is chosen on the shorter arc RS of Ω so that the circumcircle Γ of triangle JST intersects \` at two
+   | distinct points. Let A be the common point of Γ and \` that is closer to R. Line AJ meets Ω again
+   | at K. Prove that the line KT is tangent to Γ.
+
+.. _imo-prob-2017_p5:
+
+IMO 2017/5
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2017-C4``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | An integer N > 2 is given. A collection of N (N + 1) soccer players, no two of whom
+   | are of the same height, stand in a row. Sir Alex wants to remove N (N − 1) players from this row
+   | leaving a new row of 2N players in which the following N conditions hold:
+   | (1) no one stands between the two tallest players,
+   | (2) no one stands between the third and fourth tallest players,
+   | ..
+   | .
+   | (N ) no one stands between the two shortest players.
+   | Show that this is always possible.
+
+.. _imo-prob-2017_p6:
+
+IMO 2017/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Number Theory · **[GEOMETRY: lattice-geometry]**
+
+**Toolsets:** ``geometor.model, sympy, sympy.ntheory``
+
+.. container:: imo-statement
+
+   | An ordered pair (x, y) of integers is a primitive point if the greatest common divisor
+   | of x and y is 1. Given a finite set S of primitive points, prove that there exist a positive integer n
+   | and integers a0 , a1 , . . . , an such that, for each (x, y) in S, we have:
+   | a0 xn + a1 xn−1 y + a2 xn−2 y 2 + · · · + an−1 xy n−1 + an y n = 1.
+
+IMO 2018 (3 geometry)
+---------------------
+
+.. _imo-prob-2018_p1:
+
+IMO 2018/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let Γ be the circumcircle of acute-angled triangle ABC. Points D and E lie on
+   | segments AB and AC, respectively, such that AD = AE. The perpendicular bisectors of BD and
+   | CE intersect the minor arcs AB and AC of Γ at points F and G, respectively. Prove that the lines
+   | DE and F G are parallel (or are the same line).
+
+.. _imo-prob-2018_p2:
+
+IMO 2018/2
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2018-A2``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all integers n ≥ 3 for which there exist real numbers a1 , a2 , . . . , an+2 , such that
+   | an+1 = a1 and an+2 = a2 , and
+   | ai ai+1 + 1 = ai+2
+   | for i = 1, 2, . . . , n.
+
+.. _imo-prob-2018_p3:
+
+IMO 2018/3
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2018-C4``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | An anti-Pascal triangle is an equilateral triangular array of numbers such that, except
+   | for the numbers in the bottom row, each number is the absolute value of the difference of the two
+   | numbers immediately below it. For example, the following array is an anti-Pascal triangle with four
+   | rows which contains every integer from 1 to 10.
+   |
+   | Does there exist an anti-Pascal triangle with 2018 rows which contains every integer from 1 to
+   | 1 + 2 + · · · + 2018?
+
+.. _imo-prob-2018_p4:
+
+IMO 2018/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: lattice-geometry]**
+
+**Toolsets:** ``geometor.model, sympy, sympy.ntheory``
+
+.. container:: imo-statement
+
+   | A site is any point (x, y) in the plane such that x and y are both positive integers less
+   | than or equal to 20.
+   | Initially, each of the 400 sites is unoccupied. Amy and Ben take turns placing stones with Amy
+   | going first. On her turn, Amy places a new red stone on an√unoccupied site such that the distance
+   | between any two sites occupied by red stones is not equal to 5. On his turn, Ben places a new blue
+   | stone on any unoccupied site. (A site occupied by a blue stone is allowed to be at any distance from
+   | any other occupied site.) They stop as soon as a player cannot place a stone.
+   | Find the greatest K such that Amy can ensure that she places at least K red stones, no matter
+   | how Ben places his blue stones.
+
+.. _imo-prob-2018_p5:
+
+IMO 2018/5
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2018-N1``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let a1 , a2 , . . . be an infinite sequence of positive integers. Suppose that there is an
+   | integer N > 1 such that, for each n ≥ N , the number
+   | an−1 an
+   | a1 a2
+   | +
+   | + ··· +
+   | +
+   | a2 a3
+   | an
+   | a1
+   | is an integer. Prove that there is a positive integer M such that am = am+1 for all m ≥ M .
+
+.. _imo-prob-2018_p6:
+
+IMO 2018/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2018-G6`` · Benchmarks: ``newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, newclid``
+
+.. container:: imo-statement
+
+   | A convex quadrilateral ABCD satisfies AB · CD = BC · DA. Point X lies inside
+   | ABCD so that
+   | ∠XAB = ∠XCD and ∠XBC = ∠XDA.
+   | Prove that ∠BXA + ∠DXC = 180◦ .
+
+IMO 2019 (2 geometry)
+---------------------
+
+.. _imo-prob-2019_p1:
+
+IMO 2019/1
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2019-N4``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let Z be the set of integers. Determine all functions f : Z → Z such that, for all
+   | integers a and b,
+   | f (2a) + 2f (b) = f (f (a + b)).
+
+.. _imo-prob-2019_p2:
+
+IMO 2019/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2019-G3`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | In triangle ABC, point A1 lies on side BC and point B1 lies on side AC. Let P and Q
+   | be points on segments AA1 and BB1 , respectively, such that P Q is parallel to AB. Let P1 be a point
+   | on line P B1 , such that B1 lies strictly between P and P1 , and ∠P P1 C = ∠BAC. Similarly, let Q1
+   | be a point on line QA1 , such that A1 lies strictly between Q and Q1 , and ∠CQ1 Q = ∠CBA.
+   | Prove that points P , Q, P1 , and Q1 are concyclic.
+
+.. _imo-prob-2019_p3:
+
+IMO 2019/3
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2019-C5``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | A social network has 2019 users, some pairs of whom are friends. Whenever user A
+   | is friends with user B, user B is also friends with user A. Events of the following kind may happen
+   | repeatedly, one at a time:
+   | Three users A, B, and C such that A is friends with both B and C, but B and C are
+   | not friends, change their friendship statuses such that B and C are now friends, but A is
+   | no longer friends with B, and no longer friends with C. All other friendship statuses are
+   | unchanged.
+   | Initially, 1010 users have 1009 friends each, and 1009 users have 1010 friends each. Prove that there
+   | exists a sequence of such events after which each user is friends with at most one other user.
+
+.. _imo-prob-2019_p4:
+
+IMO 2019/4
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2019-N2``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Find all pairs (k, n) of positive integers such that
+   | k! = (2n − 1)(2n − 2)(2n − 4) · · · (2n − 2n−1 ).
+
+.. _imo-prob-2019_p5:
+
+IMO 2019/5
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2019-C3``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | The Bank of Bath issues coins with an H on one side and a T on the other. Harry has
+   | n of these coins arranged in a line from left to right. He repeatedly performs the following operation:
+   | if there are exactly k > 0 coins showing H, then he turns over the k th coin from the left; otherwise,
+   | all coins show T and he stops. For example, if n = 3 the process starting with the configuration
+   | T HT would be T HT → HHT → HT T → T T T , which stops after three operations.
+   | (a) Show that, for each initial configuration, Harry stops after a finite number of operations.
+   | (b) For each initial configuration C, let L(C) be the number of operations before Harry stops. For
+   | example, L(T HT ) = 3 and L(T T T ) = 0. Determine the average value of L(C) over all 2n
+   | possible initial configurations C.
+
+.. _imo-prob-2019_p6:
+
+IMO 2019/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2019-G7`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let I be the incentre of acute triangle ABC with AB 6= AC. The incircle ω of ABC is
+   | tangent to sides BC, CA, and AB at D, E, and F , respectively. The line through D perpendicular
+   | to EF meets ω again at R. Line AR meets ω again at P . The circumcircles of triangles P CE
+   | and P BF meet again at Q.
+   | Prove that lines DI and P Q meet on the line through A perpendicular to AI.

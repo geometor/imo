@@ -1,0 +1,3410 @@
+{
+  "catalog": "geometor-imo-geometry",
+  "description": "All geometry-flagged International Mathematical Olympiad problems (1959–2023).",
+  "total_entries": 156,
+  "entries": [
+    {
+      "id": "1959_p4",
+      "imo_id": "1959/4",
+      "year": 1959,
+      "number": 4,
+      "chapter": "1950s",
+      "title": "IMO 1959/4 (construction)",
+      "source_locus": "IMO 1959/4",
+      "domain": "geometry",
+      "geometry_subtype": "construction",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.elements",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Construct a right triangle with given hypotenuse c such that the median drawn to the hypotenuse is t…"
+    },
+    {
+      "id": "1959_p5",
+      "imo_id": "1959/5",
+      "year": 1959,
+      "number": 5,
+      "chapter": "1950s",
+      "title": "IMO 1959/5 (plane-euclidean)",
+      "source_locus": "IMO 1959/5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "An arbitrary point M is selected in the interior of the segment AB. The squares AM CD and M BEF are…"
+    },
+    {
+      "id": "1959_p6",
+      "imo_id": "1959/6",
+      "year": 1959,
+      "number": 6,
+      "chapter": "1950s",
+      "title": "IMO 1959/6 (solid-3d)",
+      "source_locus": "IMO 1959/6",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Two planes, P and Q, intersect along the line p. The point A is given in the plane P, and the point…"
+    },
+    {
+      "id": "1960_p3",
+      "imo_id": "1960/3",
+      "year": 1960,
+      "number": 3,
+      "chapter": "1960s",
+      "title": "IMO 1960/3 (plane-euclidean)",
+      "source_locus": "IMO 1960/3",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In a given right triangle ABC, the hypotenuse BC, of length a, is divided into n equal parts (n an o…"
+    },
+    {
+      "id": "1960_p4",
+      "imo_id": "1960/4",
+      "year": 1960,
+      "number": 4,
+      "chapter": "1960s",
+      "title": "IMO 1960/4 (construction)",
+      "source_locus": "IMO 1960/4",
+      "domain": "geometry",
+      "geometry_subtype": "construction",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.elements",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Construct triangle ABC, given ha , hb (the altitudes from A and B) and ma , the median from vertex A…"
+    },
+    {
+      "id": "1960_p5",
+      "imo_id": "1960/5",
+      "year": 1960,
+      "number": 5,
+      "chapter": "1960s",
+      "title": "IMO 1960/5 (solid-3d)",
+      "source_locus": "IMO 1960/5",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider the cube ABCDA0 B 0 C 0 D0 (with face ABCD directly above face A0 B 0 C 0 D0 ). (a) Find th…"
+    },
+    {
+      "id": "1960_p6",
+      "imo_id": "1960/6",
+      "year": 1960,
+      "number": 6,
+      "chapter": "1960s",
+      "title": "IMO 1960/6 (solid-3d)",
+      "source_locus": "IMO 1960/6",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider a cone of revolution with an inscribed sphere tangent to the base of the cone. A cylinder i…"
+    },
+    {
+      "id": "1960_p7",
+      "imo_id": "1960/7",
+      "year": 1960,
+      "number": 7,
+      "chapter": "1960s",
+      "title": "IMO 1960/7 (plane-euclidean)",
+      "source_locus": "IMO 1960/7",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "An isosceles trapezoid with bases a and c and altitude h is given. (a) On the axis of symmetry of th…"
+    },
+    {
+      "id": "1961_p2",
+      "imo_id": "1961/2",
+      "year": 1961,
+      "number": 2,
+      "chapter": "1960s",
+      "title": "IMO 1961/2 (geometric-inequality)",
+      "source_locus": "IMO 1961/2",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "√ Let a, b, c be the sides of a triangle, and T its area. Prove: a2 +b2 +c2 ≥ 4 3T. In what case doe…"
+    },
+    {
+      "id": "1961_p4",
+      "imo_id": "1961/4",
+      "year": 1961,
+      "number": 4,
+      "chapter": "1960s",
+      "title": "IMO 1961/4 (geometric-inequality)",
+      "source_locus": "IMO 1961/4",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider triangle P1 P2 P3 and a point P within the triangle. Lines P1 P, P2 P, P3 P intersect the o…"
+    },
+    {
+      "id": "1961_p5",
+      "imo_id": "1961/5",
+      "year": 1961,
+      "number": 5,
+      "chapter": "1960s",
+      "title": "IMO 1961/5 (construction)",
+      "source_locus": "IMO 1961/5",
+      "domain": "geometry",
+      "geometry_subtype": "construction",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.elements",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Construct triangle ABC if AC = b, AB = c and 6 AM B = ω, where M is the midpoint of segment BC and ω…"
+    },
+    {
+      "id": "1961_p6",
+      "imo_id": "1961/6",
+      "year": 1961,
+      "number": 6,
+      "chapter": "1960s",
+      "title": "IMO 1961/6 (solid-3d)",
+      "source_locus": "IMO 1961/6",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider a plane ε and three non-collinear points A, B, C on the same side of ε; suppose the plane d…"
+    },
+    {
+      "id": "1962_p3",
+      "imo_id": "1962/3",
+      "year": 1962,
+      "number": 3,
+      "chapter": "1960s",
+      "title": "IMO 1962/3 (solid-3d)",
+      "source_locus": "IMO 1962/3",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider the cube ABCDA0 B 0 C 0 D0 (ABCD and A0 B 0 C 0 D0 are the upper and lower bases, respectiv…"
+    },
+    {
+      "id": "1962_p5",
+      "imo_id": "1962/5",
+      "year": 1962,
+      "number": 5,
+      "chapter": "1960s",
+      "title": "IMO 1962/5 (construction)",
+      "source_locus": "IMO 1962/5",
+      "domain": "geometry",
+      "geometry_subtype": "construction",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.elements",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "On the circle K there are given three distinct points A, B, C. Construct (using only straightedge an…"
+    },
+    {
+      "id": "1962_p6",
+      "imo_id": "1962/6",
+      "year": 1962,
+      "number": 6,
+      "chapter": "1960s",
+      "title": "IMO 1962/6 (plane-euclidean)",
+      "source_locus": "IMO 1962/6",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider an isosceles triangle. Let r be the radius of its circumscribed circle and ρ the radius of…"
+    },
+    {
+      "id": "1962_p7",
+      "imo_id": "1962/7",
+      "year": 1962,
+      "number": 7,
+      "chapter": "1960s",
+      "title": "IMO 1962/7 (solid-3d)",
+      "source_locus": "IMO 1962/7",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "The tetrahedron SABC has the following property: there exist five spheres, each tangent to the edges…"
+    },
+    {
+      "id": "1963_p2",
+      "imo_id": "1963/2",
+      "year": 1963,
+      "number": 2,
+      "chapter": "1960s",
+      "title": "IMO 1963/2 (solid-3d)",
+      "source_locus": "IMO 1963/2",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Point A and segment BC are given. Determine the locus of points in space which are vertices of right…"
+    },
+    {
+      "id": "1963_p3",
+      "imo_id": "1963/3",
+      "year": 1963,
+      "number": 3,
+      "chapter": "1960s",
+      "title": "IMO 1963/3 (plane-euclidean)",
+      "source_locus": "IMO 1963/3",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In an n-gon all of whose interior angles are equal, the lengths of consecutive sides satisfy the rel…"
+    },
+    {
+      "id": "1964_p2",
+      "imo_id": "1964/2",
+      "year": 1964,
+      "number": 2,
+      "chapter": "1960s",
+      "title": "IMO 1964/2 (geometric-inequality)",
+      "source_locus": "IMO 1964/2",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Suppose a, b, c are the sides of a triangle. Prove that a2 (b + c − a) + b2 (c + a − b) + c2 (a + b…"
+    },
+    {
+      "id": "1964_p3",
+      "imo_id": "1964/3",
+      "year": 1964,
+      "number": 3,
+      "chapter": "1960s",
+      "title": "IMO 1964/3 (plane-euclidean)",
+      "source_locus": "IMO 1964/3",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A circle is inscribed in triangle ABC with sides a, b, c. Tangents to the circle parallel to the sid…"
+    },
+    {
+      "id": "1964_p5",
+      "imo_id": "1964/5",
+      "year": 1964,
+      "number": 5,
+      "chapter": "1960s",
+      "title": "IMO 1964/5 (combinatorial-geometry)",
+      "source_locus": "IMO 1964/5",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Suppose five points in a plane are situated so that no two of the straight lines joining them are pa…"
+    },
+    {
+      "id": "1964_p6",
+      "imo_id": "1964/6",
+      "year": 1964,
+      "number": 6,
+      "chapter": "1960s",
+      "title": "IMO 1964/6 (solid-3d)",
+      "source_locus": "IMO 1964/6",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In tetrahedron ABCD, vertex D is connected with D0 the centroid of ∆ABC. Lines parallel to DD0 are d…"
+    },
+    {
+      "id": "1965_p3",
+      "imo_id": "1965/3",
+      "year": 1965,
+      "number": 3,
+      "chapter": "1960s",
+      "title": "IMO 1965/3 (solid-3d)",
+      "source_locus": "IMO 1965/3",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Given the tetrahedron ABCD whose edges AB and CD have lengths a and b respectively. The distance bet…"
+    },
+    {
+      "id": "1965_p5",
+      "imo_id": "1965/5",
+      "year": 1965,
+      "number": 5,
+      "chapter": "1960s",
+      "title": "IMO 1965/5 (locus)",
+      "source_locus": "IMO 1965/5",
+      "domain": "geometry",
+      "geometry_subtype": "locus",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider ∆OAB with acute angle AOB. Through a point M 6= O perpendiculars are drawn to OA and OB, th…"
+    },
+    {
+      "id": "1965_p6",
+      "imo_id": "1965/6",
+      "year": 1965,
+      "number": 6,
+      "chapter": "1960s",
+      "title": "IMO 1965/6 (combinatorial-geometry)",
+      "source_locus": "IMO 1965/6",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In a plane a set of n points (n ≥ 3) is given. Each pair of points is connected by a segment. Let d…"
+    },
+    {
+      "id": "1966_p2",
+      "imo_id": "1966/2",
+      "year": 1966,
+      "number": 2,
+      "chapter": "1960s",
+      "title": "IMO 1966/2 (plane-euclidean)",
+      "source_locus": "IMO 1966/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let a, b, c be the lengths of the sides of a triangle, and α, β, γ, respectively, the angles opposit…"
+    },
+    {
+      "id": "1966_p3",
+      "imo_id": "1966/3",
+      "year": 1966,
+      "number": 3,
+      "chapter": "1960s",
+      "title": "IMO 1966/3 (solid-3d)",
+      "source_locus": "IMO 1966/3",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Prove: The sum of the distances of the vertices of a regular tetrahedron from the center of its circ…"
+    },
+    {
+      "id": "1966_p6",
+      "imo_id": "1966/6",
+      "year": 1966,
+      "number": 6,
+      "chapter": "1960s",
+      "title": "IMO 1966/6 (geometric-inequality)",
+      "source_locus": "IMO 1966/6",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In the interior of sides BC, CA, AB of triangle ABC, any points K, L, M, respectively, are selected.…"
+    },
+    {
+      "id": "1967_p1",
+      "imo_id": "1967/1",
+      "year": 1967,
+      "number": 1,
+      "chapter": "1960s",
+      "title": "IMO 1967/1 (plane-euclidean)",
+      "source_locus": "IMO 1967/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABCD be a parallelogram with side lengths AB = a, AD = 1, and with BAD = α. If ∆ABD is acute, pr…"
+    },
+    {
+      "id": "1967_p2",
+      "imo_id": "1967/2",
+      "year": 1967,
+      "number": 2,
+      "chapter": "1960s",
+      "title": "IMO 1967/2 (solid-3d)",
+      "source_locus": "IMO 1967/2",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Prove that if one and only one edge of a tetrahedron is greater than 1, then its volume is ≤ 1/8."
+    },
+    {
+      "id": "1967_p4",
+      "imo_id": "1967/4",
+      "year": 1967,
+      "number": 4,
+      "chapter": "1960s",
+      "title": "IMO 1967/4 (construction)",
+      "source_locus": "IMO 1967/4",
+      "domain": "geometry",
+      "geometry_subtype": "construction",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.elements",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let A0 B0 C0 and A1 B1 C1 be any two acute-angled triangles. Consider all triangles ABC that are sim…"
+    },
+    {
+      "id": "1968_p1",
+      "imo_id": "1968/1",
+      "year": 1968,
+      "number": 1,
+      "chapter": "1960s",
+      "title": "IMO 1968/1 (plane-euclidean)",
+      "source_locus": "IMO 1968/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Prove that there is one and only one triangle whose side lengths are consecutive integers, and one o…"
+    },
+    {
+      "id": "1968_p4",
+      "imo_id": "1968/4",
+      "year": 1968,
+      "number": 4,
+      "chapter": "1960s",
+      "title": "IMO 1968/4 (solid-3d)",
+      "source_locus": "IMO 1968/4",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Prove that in every tetrahedron there is a vertex such that the three edges meeting there have lengt…"
+    },
+    {
+      "id": "1969_p3",
+      "imo_id": "1969/3",
+      "year": 1969,
+      "number": 3,
+      "chapter": "1960s",
+      "title": "IMO 1969/3 (solid-3d)",
+      "source_locus": "IMO 1969/3",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "For each value of k = 1, 2, 3, 4, 5, find necessary and sufficient conditions on the number a > 0 so…"
+    },
+    {
+      "id": "1969_p4",
+      "imo_id": "1969/4",
+      "year": 1969,
+      "number": 4,
+      "chapter": "1960s",
+      "title": "IMO 1969/4 (plane-euclidean)",
+      "source_locus": "IMO 1969/4",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A semicircular arc γ is drawn on AB as diameter. C is a point on γ other than A and B, and D is the…"
+    },
+    {
+      "id": "1969_p5",
+      "imo_id": "1969/5",
+      "year": 1969,
+      "number": 5,
+      "chapter": "1960s",
+      "title": "IMO 1969/5 (combinatorial-geometry)",
+      "source_locus": "IMO 1969/5",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Given n > 4 points³ in ´the plane such that no three are collinear. Prove that there are at least n−…"
+    },
+    {
+      "id": "1970_p1",
+      "imo_id": "1970/1",
+      "year": 1970,
+      "number": 1,
+      "chapter": "1970s",
+      "title": "IMO 1970/1 (plane-euclidean)",
+      "source_locus": "IMO 1970/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let M be a point on the side AB of ∆ABC. Let r1 , r2 and r be the radii of the inscribed circles of…"
+    },
+    {
+      "id": "1970_p5",
+      "imo_id": "1970/5",
+      "year": 1970,
+      "number": 5,
+      "chapter": "1970s",
+      "title": "IMO 1970/5 (solid-3d)",
+      "source_locus": "IMO 1970/5",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In the tetrahedron ABCD, angle BDC is a right angle. Suppose that the foot H of the perpendicular fr…"
+    },
+    {
+      "id": "1970_p6",
+      "imo_id": "1970/6",
+      "year": 1970,
+      "number": 6,
+      "chapter": "1970s",
+      "title": "IMO 1970/6 (combinatorial-geometry)",
+      "source_locus": "IMO 1970/6",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In a plane there are 100 points, no three of which are collinear. Consider all possible triangles ha…"
+    },
+    {
+      "id": "1971_p2",
+      "imo_id": "1971/2",
+      "year": 1971,
+      "number": 2,
+      "chapter": "1970s",
+      "title": "IMO 1971/2 (solid-3d)",
+      "source_locus": "IMO 1971/2",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider a convex polyhedron P1 with nine vertices A1 A2 , ..., A9 ; let Pi be the polyhedron obtain…"
+    },
+    {
+      "id": "1971_p4",
+      "imo_id": "1971/4",
+      "year": 1971,
+      "number": 4,
+      "chapter": "1970s",
+      "title": "IMO 1971/4 (solid-3d)",
+      "source_locus": "IMO 1971/4",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "All the faces of tetrahedron ABCD are acute-angled triangles. We consider all closed polygonal paths…"
+    },
+    {
+      "id": "1971_p5",
+      "imo_id": "1971/5",
+      "year": 1971,
+      "number": 5,
+      "chapter": "1970s",
+      "title": "IMO 1971/5 (combinatorial-geometry)",
+      "source_locus": "IMO 1971/5",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Prove that for every natural number m, there exists a finite set S of points in a plane with the fol…"
+    },
+    {
+      "id": "1972_p2",
+      "imo_id": "1972/2",
+      "year": 1972,
+      "number": 2,
+      "chapter": "1970s",
+      "title": "IMO 1972/2 (plane-euclidean)",
+      "source_locus": "IMO 1972/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Prove that if n ≥ 4, every quadrilateral that can be inscribed in a circle can be dissected into n q…"
+    },
+    {
+      "id": "1972_p6",
+      "imo_id": "1972/6",
+      "year": 1972,
+      "number": 6,
+      "chapter": "1970s",
+      "title": "IMO 1972/6 (solid-3d)",
+      "source_locus": "IMO 1972/6",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Given four distinct parallel planes, prove that there exists a regular tetrahedron with a vertex on…"
+    },
+    {
+      "id": "1973_p1",
+      "imo_id": "1973/1",
+      "year": 1973,
+      "number": 1,
+      "chapter": "1970s",
+      "title": "IMO 1973/1 (plane-euclidean)",
+      "source_locus": "IMO 1973/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "−−→ −−→ −−→ Point O lies on line g; OP1 , OP2 , ..., OPn are unit vectors such that points P1 , P2 ,…"
+    },
+    {
+      "id": "1973_p2",
+      "imo_id": "1973/2",
+      "year": 1973,
+      "number": 2,
+      "chapter": "1970s",
+      "title": "IMO 1973/2 (solid-3d)",
+      "source_locus": "IMO 1973/2",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Determine whether or not there exists a finite set M of points in space not lying in the same plane…"
+    },
+    {
+      "id": "1973_p4",
+      "imo_id": "1973/4",
+      "year": 1973,
+      "number": 4,
+      "chapter": "1970s",
+      "title": "IMO 1973/4 (geometric-inequality)",
+      "source_locus": "IMO 1973/4",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A soldier needs to check on the presence of mines in a region having the shape of an equilateral tri…"
+    },
+    {
+      "id": "1974_p2",
+      "imo_id": "1974/2",
+      "year": 1974,
+      "number": 2,
+      "chapter": "1970s",
+      "title": "IMO 1974/2 (plane-euclidean)",
+      "source_locus": "IMO 1974/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In the triangle ABC, prove that there is a point D on side AB such that CD is the geometric mean of…"
+    },
+    {
+      "id": "1975_p3",
+      "imo_id": "1975/3",
+      "year": 1975,
+      "number": 3,
+      "chapter": "1970s",
+      "title": "IMO 1975/3 (plane-euclidean)",
+      "source_locus": "IMO 1975/3",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "On the sides of an arbitrary triangle ABC, triangles ABR, BCP, CAQ are constructed externally with 6…"
+    },
+    {
+      "id": "1975_p5",
+      "imo_id": "1975/5",
+      "year": 1975,
+      "number": 5,
+      "chapter": "1970s",
+      "title": "IMO 1975/5 (lattice-geometry)",
+      "source_locus": "IMO 1975/5",
+      "domain": "geometry",
+      "geometry_subtype": "lattice-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "sympy",
+        "sympy.ntheory"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Determine, with proof, whether or not one can find 1975 points on the circumference of a circle with…"
+    },
+    {
+      "id": "1976_p1",
+      "imo_id": "1976/1",
+      "year": 1976,
+      "number": 1,
+      "chapter": "1970s",
+      "title": "IMO 1976/1 (geometric-inequality)",
+      "source_locus": "IMO 1976/1",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In a plane convex quadrilateral of area 32, the sum of the lengths of two opposite sides and one dia…"
+    },
+    {
+      "id": "1976_p3",
+      "imo_id": "1976/3",
+      "year": 1976,
+      "number": 3,
+      "chapter": "1970s",
+      "title": "IMO 1976/3 (solid-3d)",
+      "source_locus": "IMO 1976/3",
+      "domain": "combinatorics",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A rectangular box can be filled completely with unit cubes. If one places as many cubes as possible,…"
+    },
+    {
+      "id": "1977_p1",
+      "imo_id": "1977/1",
+      "year": 1977,
+      "number": 1,
+      "chapter": "1970s",
+      "title": "IMO 1977/1 (plane-euclidean)",
+      "source_locus": "IMO 1977/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Equilateral triangles ABK, BCL, CDM, DAN are constructed inside the square ABCD. Prove that the midp…"
+    },
+    {
+      "id": "1978_p2",
+      "imo_id": "1978/2",
+      "year": 1978,
+      "number": 2,
+      "chapter": "1970s",
+      "title": "IMO 1978/2 (solid-3d)",
+      "source_locus": "IMO 1978/2",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "P is a given point inside a given sphere. Three mutually perpendicular rays from P intersect the sph…"
+    },
+    {
+      "id": "1978_p4",
+      "imo_id": "1978/4",
+      "year": 1978,
+      "number": 4,
+      "chapter": "1970s",
+      "title": "IMO 1978/4 (plane-euclidean)",
+      "source_locus": "IMO 1978/4",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In triangle ABC, AB = AC. A circle is tangent internally to the circumcircle of triangle ABC and als…"
+    },
+    {
+      "id": "1979_p3",
+      "imo_id": "1979/3",
+      "year": 1979,
+      "number": 3,
+      "chapter": "1970s",
+      "title": "IMO 1979/3 (plane-euclidean)",
+      "source_locus": "IMO 1979/3",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Two circles in a plane intersect. Let A be one of the points of intersection. Starting simultaneousl…"
+    },
+    {
+      "id": "1979_p4",
+      "imo_id": "1979/4",
+      "year": 1979,
+      "number": 4,
+      "chapter": "1970s",
+      "title": "IMO 1979/4 (solid-3d)",
+      "source_locus": "IMO 1979/4",
+      "domain": "geometry",
+      "geometry_subtype": "solid-3d",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.polyhedra",
+        "sympy",
+        "ingetrazo"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Given a plane π, a point P in this plane and a point Q not in π, find all points R in π such that th…"
+    },
+    {
+      "id": "1981_p1",
+      "imo_id": "1981/1",
+      "year": 1981,
+      "number": 1,
+      "chapter": "1980s",
+      "title": "IMO 1981/1 (geometric-inequality)",
+      "source_locus": "IMO 1981/1",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "P is a point inside a given triangle ABC.D, E, F are the feet of the perpendiculars from P to the li…"
+    },
+    {
+      "id": "1981_p5",
+      "imo_id": "1981/5",
+      "year": 1981,
+      "number": 5,
+      "chapter": "1980s",
+      "title": "IMO 1981/5 (plane-euclidean)",
+      "source_locus": "IMO 1981/5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Three congruent circles have a common point O and lie inside a given triangle. Each circle touches a…"
+    },
+    {
+      "id": "1982_p2",
+      "imo_id": "1982/2",
+      "year": 1982,
+      "number": 2,
+      "chapter": "1980s",
+      "title": "IMO 1982/2 (plane-euclidean)",
+      "source_locus": "IMO 1982/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A non-isosceles triangle A1 A2 A3 is given with sides a1 , a2 , a3 (ai is the side opposite Ai ). Fo…"
+    },
+    {
+      "id": "1982_p5",
+      "imo_id": "1982/5",
+      "year": 1982,
+      "number": 5,
+      "chapter": "1980s",
+      "title": "IMO 1982/5 (plane-euclidean)",
+      "source_locus": "IMO 1982/5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "The diagonals AC and CE of the regular hexagon ABCDEF are divided by the inner points M and N , resp…"
+    },
+    {
+      "id": "1982_p6",
+      "imo_id": "1982/6",
+      "year": 1982,
+      "number": 6,
+      "chapter": "1980s",
+      "title": "IMO 1982/6 (combinatorial-geometry)",
+      "source_locus": "IMO 1982/6",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let S be a square with sides of length 100, and let L be a path within S which does not meet itself…"
+    },
+    {
+      "id": "1983_p2",
+      "imo_id": "1983/2",
+      "year": 1983,
+      "number": 2,
+      "chapter": "1980s",
+      "title": "IMO 1983/2 (plane-euclidean)",
+      "source_locus": "IMO 1983/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let A be one of the two distinct points of intersection of two unequal coplanar circles C1 and C2 wi…"
+    },
+    {
+      "id": "1983_p4",
+      "imo_id": "1983/4",
+      "year": 1983,
+      "number": 4,
+      "chapter": "1980s",
+      "title": "IMO 1983/4 (combinatorial-geometry)",
+      "source_locus": "IMO 1983/4",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be an equilateral triangle and E the set of all points contained in the three segments AB, B…"
+    },
+    {
+      "id": "1983_p6",
+      "imo_id": "1983/6",
+      "year": 1983,
+      "number": 6,
+      "chapter": "1980s",
+      "title": "IMO 1983/6 (geometric-inequality)",
+      "source_locus": "IMO 1983/6",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let a, b and c be the lengths of the sides of a triangle. Prove that a2 b(a − b) + b2 c(b − c) + c2…"
+    },
+    {
+      "id": "1984_p3",
+      "imo_id": "1984/3",
+      "year": 1984,
+      "number": 3,
+      "chapter": "1980s",
+      "title": "IMO 1984/3 (combinatorial-geometry)",
+      "source_locus": "IMO 1984/3",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In the plane two different points O and A are given. For each point X of the plane, other than O, de…"
+    },
+    {
+      "id": "1984_p4",
+      "imo_id": "1984/4",
+      "year": 1984,
+      "number": 4,
+      "chapter": "1980s",
+      "title": "IMO 1984/4 (plane-euclidean)",
+      "source_locus": "IMO 1984/4",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABCD be a convex quadrilateral such that the line CD is a tangent to the circle on AB as diamete…"
+    },
+    {
+      "id": "1984_p5",
+      "imo_id": "1984/5",
+      "year": 1984,
+      "number": 5,
+      "chapter": "1980s",
+      "title": "IMO 1984/5 (geometric-inequality)",
+      "source_locus": "IMO 1984/5",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let d be the sum of the lengths of all the diagonals of a plane convex polygon with n vertices (n >…"
+    },
+    {
+      "id": "1985_p1",
+      "imo_id": "1985/1",
+      "year": 1985,
+      "number": 1,
+      "chapter": "1980s",
+      "title": "IMO 1985/1 (plane-euclidean)",
+      "source_locus": "IMO 1985/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A circle has center on the side AB of the cyclic quadrilateral ABCD. The other three sides are tange…"
+    },
+    {
+      "id": "1985_p5",
+      "imo_id": "1985/5",
+      "year": 1985,
+      "number": 5,
+      "chapter": "1980s",
+      "title": "IMO 1985/5 (plane-euclidean)",
+      "source_locus": "IMO 1985/5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A circle with center O passes through the vertices A and C of triangle ABC and intersects the segmen…"
+    },
+    {
+      "id": "1986_p2",
+      "imo_id": "1986/2",
+      "year": 1986,
+      "number": 2,
+      "chapter": "1980s",
+      "title": "IMO 1986/2 (plane-euclidean)",
+      "source_locus": "IMO 1986/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A triangle A1 A2 A3 and a point P0 are given in the plane. We define As = As−3 for all s ≥ 4. We con…"
+    },
+    {
+      "id": "1986_p4",
+      "imo_id": "1986/4",
+      "year": 1986,
+      "number": 4,
+      "chapter": "1980s",
+      "title": "IMO 1986/4 (locus)",
+      "source_locus": "IMO 1986/4",
+      "domain": "geometry",
+      "geometry_subtype": "locus",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let A, B be adjacent vertices of a regular n-gon (n ≥ 5) in the plane having center at O. A triangle…"
+    },
+    {
+      "id": "1986_p6",
+      "imo_id": "1986/6",
+      "year": 1986,
+      "number": 6,
+      "chapter": "1980s",
+      "title": "IMO 1986/6 (lattice-geometry)",
+      "source_locus": "IMO 1986/6",
+      "domain": "combinatorics",
+      "geometry_subtype": "lattice-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "sympy",
+        "sympy.ntheory"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "One is given a finite set of points in the plane, each point having integer coordinates. Is it alway…"
+    },
+    {
+      "id": "1987_p2",
+      "imo_id": "1987/2",
+      "year": 1987,
+      "number": 2,
+      "chapter": "1980s",
+      "title": "IMO 1987/2 (plane-euclidean)",
+      "source_locus": "IMO 1987/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In an acute-angled triangle ABC the interior bisector of the angle A intersects BC at L and intersec…"
+    },
+    {
+      "id": "1987_p5",
+      "imo_id": "1987/5",
+      "year": 1987,
+      "number": 5,
+      "chapter": "1980s",
+      "title": "IMO 1987/5 (combinatorial-geometry)",
+      "source_locus": "IMO 1987/5",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let n be an integer greater than or equal to 3. Prove that there is a set of n points in the plane s…"
+    },
+    {
+      "id": "1988_p1",
+      "imo_id": "1988/1",
+      "year": 1988,
+      "number": 1,
+      "chapter": "1980s",
+      "title": "IMO 1988/1 (plane-euclidean)",
+      "source_locus": "IMO 1988/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider two coplanar circles of radii R and r (R > r) with the same center. Let P be a fixed point…"
+    },
+    {
+      "id": "1988_p5",
+      "imo_id": "1988/5",
+      "year": 1988,
+      "number": 5,
+      "chapter": "1980s",
+      "title": "IMO 1988/5 (plane-euclidean)",
+      "source_locus": "IMO 1988/5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "ABC is a triangle right-angled at A, and D is the foot of the altitude from A. The straight line joi…"
+    },
+    {
+      "id": "1989_p2",
+      "imo_id": "1989/2",
+      "year": 1989,
+      "number": 2,
+      "chapter": "1980s",
+      "title": "IMO 1989/2 (plane-euclidean)",
+      "source_locus": "IMO 1989/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In an acute-angled triangle ABC the internal bisector of angle A meets the circumcircle of the trian…"
+    },
+    {
+      "id": "1989_p3",
+      "imo_id": "1989/3",
+      "year": 1989,
+      "number": 3,
+      "chapter": "1980s",
+      "title": "IMO 1989/3 (combinatorial-geometry)",
+      "source_locus": "IMO 1989/3",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let n and k be positive integers and let S be a set of n points in the plane such that (i) No three…"
+    },
+    {
+      "id": "1989_p4",
+      "imo_id": "1989/4",
+      "year": 1989,
+      "number": 4,
+      "chapter": "1980s",
+      "title": "IMO 1989/4 (plane-euclidean)",
+      "source_locus": "IMO 1989/4",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABCD be a convex quadrilateral such that the sides AB, AD, BC satisfy AB = AD + BC. There exists…"
+    },
+    {
+      "id": "1990_p1",
+      "imo_id": "1990/1",
+      "year": 1990,
+      "number": 1,
+      "chapter": "1990s",
+      "title": "IMO 1990/1 (plane-euclidean)",
+      "source_locus": "IMO 1990/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Chords AB and CD of a circle intersect at a point E inside the circle. Let M be an interior point of…"
+    },
+    {
+      "id": "1990_p2",
+      "imo_id": "1990/2",
+      "year": 1990,
+      "number": 2,
+      "chapter": "1990s",
+      "title": "IMO 1990/2 (combinatorial-geometry)",
+      "source_locus": "IMO 1990/2",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let n ≥ 3 and consider a set E of 2n − 1 distinct points on a circle. Suppose that exactly k of thes…"
+    },
+    {
+      "id": "1990_p6",
+      "imo_id": "1990/6",
+      "year": 1990,
+      "number": 6,
+      "chapter": "1990s",
+      "title": "IMO 1990/6 (combinatorial-geometry)",
+      "source_locus": "IMO 1990/6",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Prove that there exists a convex 1990-gon with the following two properties: (a) All angles are equa…"
+    },
+    {
+      "id": "1991_p1",
+      "imo_id": "1991/1",
+      "year": 1991,
+      "number": 1,
+      "chapter": "1990s",
+      "title": "IMO 1991/1 (geometric-inequality)",
+      "source_locus": "IMO 1991/1",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Given a triangle ABC, let I be the center of its inscribed circle. The internal bisectors of the ang…"
+    },
+    {
+      "id": "1991_p5",
+      "imo_id": "1991/5",
+      "year": 1991,
+      "number": 5,
+      "chapter": "1990s",
+      "title": "IMO 1991/5 (geometric-inequality)",
+      "source_locus": "IMO 1991/5",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be a triangle and P an interior point of ABC . Show that at least one of the angles 6 P AB,…"
+    },
+    {
+      "id": "1992_p4",
+      "imo_id": "1992/4",
+      "year": 1992,
+      "number": 4,
+      "chapter": "1990s",
+      "title": "IMO 1992/4 (locus)",
+      "source_locus": "IMO 1992/4",
+      "domain": "geometry",
+      "geometry_subtype": "locus",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In the plane let C be a circle, L a line tangent to the circle C, and M a point on L. Find the locus…"
+    },
+    {
+      "id": "1992_p5",
+      "imo_id": "1992/5",
+      "year": 1992,
+      "number": 5,
+      "chapter": "1990s",
+      "title": "IMO 1992/5 (combinatorial-geometry)",
+      "source_locus": "IMO 1992/5",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let S be a finite set of points in three-dimensional space. Let Sx , Sy , Sz be the sets consisting…"
+    },
+    {
+      "id": "1993_p2",
+      "imo_id": "1993/2",
+      "year": 1993,
+      "number": 2,
+      "chapter": "1990s",
+      "title": "IMO 1993/2 (plane-euclidean)",
+      "source_locus": "IMO 1993/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let D be a point inside acute triangle ABC such that 6 ADB = 6 ACB + π/2 and AC · BD = AD · BC. (a)…"
+    },
+    {
+      "id": "1993_p4",
+      "imo_id": "1993/4",
+      "year": 1993,
+      "number": 4,
+      "chapter": "1990s",
+      "title": "IMO 1993/4 (geometric-inequality)",
+      "source_locus": "IMO 1993/4",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "For three points P, Q, R in the plane, we define m(P QR) as the minimum length of the three altitude…"
+    },
+    {
+      "id": "1994_p2",
+      "imo_id": "1994/2",
+      "year": 1994,
+      "number": 2,
+      "chapter": "1990s",
+      "title": "IMO 1994/2 (plane-euclidean)",
+      "source_locus": "IMO 1994/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "ABC is an isosceles triangle with AB = AC. Suppose that 1. M is the midpoint of BC and O is the poin…"
+    },
+    {
+      "id": "1995_p1",
+      "imo_id": "1995/1",
+      "year": 1995,
+      "number": 1,
+      "chapter": "1990s",
+      "title": "IMO 1995/1 (plane-euclidean)",
+      "source_locus": "IMO 1995/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let A, B, C, D be four distinct points on a line, in that order. The circles with diameters AC and B…"
+    },
+    {
+      "id": "1995_p3",
+      "imo_id": "1995/3",
+      "year": 1995,
+      "number": 3,
+      "chapter": "1990s",
+      "title": "IMO 1995/3 (combinatorial-geometry)",
+      "source_locus": "IMO 1995/3",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Determine all integers n > 3 for which there exist n points A1 , . . . , An in the plane, no three c…"
+    },
+    {
+      "id": "1995_p5",
+      "imo_id": "1995/5",
+      "year": 1995,
+      "number": 5,
+      "chapter": "1990s",
+      "title": "IMO 1995/5 (geometric-inequality)",
+      "source_locus": "IMO 1995/5",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABCDEF be a convex hexagon with AB = BC = CD and DE = EF = F A, such that 6 BCD = 6 EF A = π/3.…"
+    },
+    {
+      "id": "1996_p2",
+      "imo_id": "1996/2",
+      "year": 1996,
+      "number": 2,
+      "chapter": "1990s",
+      "title": "IMO 1996/2 (plane-euclidean)",
+      "source_locus": "IMO 1996/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let P be a point inside triangle ABC such that AP B − 6 ACB = 6 AP C − 6 ABC. Let D, E be the incent…"
+    },
+    {
+      "id": "1996_p5",
+      "imo_id": "1996/5",
+      "year": 1996,
+      "number": 5,
+      "chapter": "1990s",
+      "title": "IMO 1996/5 (geometric-inequality)",
+      "source_locus": "IMO 1996/5",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABCDEF be a convex hexagon such that AB is parallel to DE, BC is parallel to EF , and CD is para…"
+    },
+    {
+      "id": "1997_p1",
+      "imo_id": "1997/1",
+      "year": 1997,
+      "number": 1,
+      "chapter": "1990s",
+      "title": "IMO 1997/1 (combinatorial-geometry)",
+      "source_locus": "IMO 1997/1",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In the plane the points with integer coordinates are the vertices of unit squares. The squares are c…"
+    },
+    {
+      "id": "1997_p2",
+      "imo_id": "1997/2",
+      "year": 1997,
+      "number": 2,
+      "chapter": "1990s",
+      "title": "IMO 1997/2 (plane-euclidean)",
+      "source_locus": "IMO 1997/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "The angle at A is the smallest angle of triangle ABC. The points B and C divide the circumcircle of…"
+    },
+    {
+      "id": "1998_p1",
+      "imo_id": "1998/1",
+      "year": 1998,
+      "number": 1,
+      "chapter": "1990s",
+      "title": "IMO 1998/1 (plane-euclidean)",
+      "source_locus": "IMO 1998/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In the convex quadrilateral ABCD, the diagonals AC and BD are perpendicular and the opposite sides A…"
+    },
+    {
+      "id": "1998_p5",
+      "imo_id": "1998/5",
+      "year": 1998,
+      "number": 5,
+      "chapter": "1990s",
+      "title": "IMO 1998/5 (plane-euclidean)",
+      "source_locus": "IMO 1998/5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let I be the incenter of triangle ABC. Let the incircle of ABC touch the sides BC, CA, and AB at K,…"
+    },
+    {
+      "id": "1999_p1",
+      "imo_id": "1999/1",
+      "year": 1999,
+      "number": 1,
+      "chapter": "1990s",
+      "title": "IMO 1999/1 (combinatorial-geometry)",
+      "source_locus": "IMO 1999/1",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Determine all finite sets S of at least three points in the plane which satisfy the following condit…"
+    },
+    {
+      "id": "1999_p5",
+      "imo_id": "1999/5",
+      "year": 1999,
+      "number": 5,
+      "chapter": "1990s",
+      "title": "IMO 1999/5 (plane-euclidean)",
+      "source_locus": "IMO 1999/5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Two circles G1 and G2 are contained inside the circle G, and are tangent to G at the distinct points…"
+    },
+    {
+      "id": "2000_p1",
+      "imo_id": "2000/1",
+      "year": 2000,
+      "number": 1,
+      "chapter": "2000s",
+      "title": "IMO 2000/1 (plane-euclidean)",
+      "source_locus": "IMO 2000/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "AB is tangent to the circles CAM N and N M BD. M lies between C and D on the line CD, and CD is para…"
+    },
+    {
+      "id": "2000_p6",
+      "imo_id": "2000/6",
+      "year": 2000,
+      "number": 6,
+      "chapter": "2000s",
+      "title": "IMO 2000/6 (plane-euclidean)",
+      "source_locus": "IMO 2000/6",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A1 A2 A3 is an acute-angled triangle. The foot of the altitude from Ai is Ki and the incircle touche…"
+    },
+    {
+      "id": "2001_p1",
+      "imo_id": "2001/1",
+      "year": 2001,
+      "number": 1,
+      "chapter": "2000s",
+      "title": "IMO 2001/1 (plane-euclidean)",
+      "source_locus": "IMO 2001/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be an acute-angled triangle with circumcentre O . Let P on BC be the foot of the altitude fr…"
+    },
+    {
+      "id": "2001_p5",
+      "imo_id": "2001/5",
+      "year": 2001,
+      "number": 5,
+      "chapter": "2000s",
+      "title": "IMO 2001/5 (plane-euclidean)",
+      "source_locus": "IMO 2001/5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In a triangle ABC , let AP bisect \u0001BAC , with P on BC , and let BQ bisect \u0001ABC , with Q on CA. It is…"
+    },
+    {
+      "id": "2002_p2",
+      "imo_id": "2002/2",
+      "year": 2002,
+      "number": 2,
+      "chapter": "2000s",
+      "title": "IMO 2002/2 (plane-euclidean)",
+      "source_locus": "IMO 2002/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "BC is a diameter of a circle center O. A is any point on the circle with 6 AOC > 60o . EF is the cho…"
+    },
+    {
+      "id": "2002_p6",
+      "imo_id": "2002/6",
+      "year": 2002,
+      "number": 6,
+      "chapter": "2000s",
+      "title": "IMO 2002/6 (geometric-inequality)",
+      "source_locus": "IMO 2002/6",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "n > 2 circles of radius 1 are drawn in the plane so that no line meets more than two of the circles.…"
+    },
+    {
+      "id": "2003_p3",
+      "imo_id": "2003/3",
+      "year": 2003,
+      "number": 3,
+      "chapter": "2000s",
+      "title": "IMO 2003/3 (plane-euclidean)",
+      "source_locus": "IMO 2003/3",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A convex hexagon has the property √that for any pair of opposite sides the distance between their mi…"
+    },
+    {
+      "id": "2003_p4",
+      "imo_id": "2003/4",
+      "year": 2003,
+      "number": 4,
+      "chapter": "2000s",
+      "title": "IMO 2003/4 (plane-euclidean)",
+      "source_locus": "IMO 2003/4",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "ABCD is cyclic. The feet of the perpendicular from D to the lines AB, BC, CA are P, Q, R respectivel…"
+    },
+    {
+      "id": "2004_p1",
+      "imo_id": "2004/1",
+      "year": 2004,
+      "number": 1,
+      "chapter": "2000s",
+      "title": "IMO 2004/1 (plane-euclidean)",
+      "source_locus": "IMO 2004/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be an acute-angled triangle with AB 6= AC. The circle with diameter BC intersects the sides…"
+    },
+    {
+      "id": "2004_p5",
+      "imo_id": "2004/5",
+      "year": 2004,
+      "number": 5,
+      "chapter": "2000s",
+      "title": "IMO 2004/5 (plane-euclidean)",
+      "source_locus": "IMO 2004/5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In a convex quadrilateral ABCD the diagonal BD does not bisect the angles ABC and CDA. The point P l…"
+    },
+    {
+      "id": "2005_p1",
+      "imo_id": "2005/1",
+      "year": 2005,
+      "number": 1,
+      "chapter": "2000s",
+      "title": "IMO 2005/1 (plane-euclidean)",
+      "source_locus": "IMO 2005/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Six points are chosen on the sides of an equilateral triangle ABC: A1 , A2 on BC, B1 , B2 on CA and…"
+    },
+    {
+      "id": "2005_p5",
+      "imo_id": "2005/5",
+      "year": 2005,
+      "number": 5,
+      "chapter": "2000s",
+      "title": "IMO 2005/5 (plane-euclidean)",
+      "source_locus": "IMO 2005/5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABCD be a fixed convex quadrilateral with BC = DA and BC not parallel with DA. Let two variable…"
+    },
+    {
+      "id": "2006_p1",
+      "imo_id": "2006/1",
+      "year": 2006,
+      "number": 1,
+      "chapter": "2000s",
+      "title": "IMO 2006/1 (plane-euclidean)",
+      "source_locus": "IMO 2006/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be a triangle with incentre I. A point P in the interior of the triangle satisfies 6 P BA +…"
+    },
+    {
+      "id": "2006_p2",
+      "imo_id": "2006/2",
+      "year": 2006,
+      "number": 2,
+      "chapter": "2000s",
+      "title": "IMO 2006/2 (combinatorial-geometry)",
+      "source_locus": "IMO 2006/2",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let P be a regular 2006-gon. A diagonal of P is called good if its endpoints divide the boundary of…"
+    },
+    {
+      "id": "2006_p6",
+      "imo_id": "2006/6",
+      "year": 2006,
+      "number": 6,
+      "chapter": "2000s",
+      "title": "IMO 2006/6 (geometric-inequality)",
+      "source_locus": "IMO 2006/6",
+      "domain": "geometry",
+      "geometry_subtype": "geometric-inequality",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Assign to each side b of a convex polygon P the maximum area of a triangle that has b as a side and…"
+    },
+    {
+      "id": "2007_p2",
+      "imo_id": "2007/2",
+      "year": 2007,
+      "number": 2,
+      "chapter": "2000s",
+      "title": "IMO 2007/2 (plane-euclidean)",
+      "source_locus": "IMO 2007/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider five points A, B, C, D and E such that ABCD is a parallelogram and BCED is a cyclic quadril…"
+    },
+    {
+      "id": "2007_p4",
+      "imo_id": "2007/4",
+      "year": 2007,
+      "number": 4,
+      "chapter": "2000s",
+      "title": "IMO 2007/4 (plane-euclidean)",
+      "source_locus": "IMO 2007/4",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In triangle ABC the bisector of angle BCA intersects the circumcircle again at R, the perpendicular…"
+    },
+    {
+      "id": "2008_p1",
+      "imo_id": "2008/1",
+      "year": 2008,
+      "number": 1,
+      "chapter": "2000s",
+      "title": "IMO 2008/1 (plane-euclidean)",
+      "source_locus": "IMO 2008/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "An acute-angled triangle ABC has orthocentre H. The circle passing through H with centre the midpoin…"
+    },
+    {
+      "id": "2008_p6",
+      "imo_id": "2008/6",
+      "year": 2008,
+      "number": 6,
+      "chapter": "2000s",
+      "title": "IMO 2008/6 (plane-euclidean)",
+      "source_locus": "IMO 2008/6",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABCD be a convex quadrilateral with |BA| 6= |BC|. Denote the incircles of triangles ABC and ADC…"
+    },
+    {
+      "id": "2009_p2",
+      "imo_id": "2009/2",
+      "year": 2009,
+      "number": 2,
+      "chapter": "2000s",
+      "title": "IMO 2009/2 (plane-euclidean)",
+      "source_locus": "2009-G2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be a triangle with circumcentre O. The points P and Q are interior points of the sides CA an…"
+    },
+    {
+      "id": "2009_p4",
+      "imo_id": "2009/4",
+      "year": 2009,
+      "number": 4,
+      "chapter": "2000s",
+      "title": "IMO 2009/4 (plane-euclidean)",
+      "source_locus": "2009-G1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be a triangle with AB = AC. The angle bisectors of 6 CAB and 6 ABC meet the sides BC and CA…"
+    },
+    {
+      "id": "2010_p2",
+      "imo_id": "2010/2",
+      "year": 2010,
+      "number": 2,
+      "chapter": "2010s",
+      "title": "IMO 2010/2 (plane-euclidean)",
+      "source_locus": "IMO 2010/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let I be the incentre of triangle ABC and let Γ be its circumcircle. Let the line AI ˙ and F a point…"
+    },
+    {
+      "id": "2010_p4",
+      "imo_id": "2010/4",
+      "year": 2010,
+      "number": 4,
+      "chapter": "2010s",
+      "title": "IMO 2010/4 (plane-euclidean)",
+      "source_locus": "IMO 2010/4",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let P be a point inside the triangle ABC. The lines AP , BP and CP intersect the circumcircle Γ of t…"
+    },
+    {
+      "id": "2011_p2",
+      "imo_id": "2011/2",
+      "year": 2011,
+      "number": 2,
+      "chapter": "2010s",
+      "title": "IMO 2011/2 (combinatorial-geometry)",
+      "source_locus": "2011-C3",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let S be a finite set of at least two points in the plane. Assume that no three points of S are coll…"
+    },
+    {
+      "id": "2011_p6",
+      "imo_id": "2011/6",
+      "year": 2011,
+      "number": 6,
+      "chapter": "2010s",
+      "title": "IMO 2011/6 (plane-euclidean)",
+      "source_locus": "2011-G8",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be an acute triangle with circumcircle Gamma. Let l be a tangent line to Gamma, and let l_a,…"
+    },
+    {
+      "id": "2012_p1",
+      "imo_id": "2012/1",
+      "year": 2012,
+      "number": 1,
+      "chapter": "2010s",
+      "title": "IMO 2012/1 (plane-euclidean)",
+      "source_locus": "2012-G1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Given triangle ABC the point J is the centre of the excircle opposite the vertex A. This excircle is…"
+    },
+    {
+      "id": "2012_p5",
+      "imo_id": "2012/5",
+      "year": 2012,
+      "number": 5,
+      "chapter": "2010s",
+      "title": "IMO 2012/5 (plane-euclidean)",
+      "source_locus": "2012-G4",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be a triangle with ∠BCA = 90◦ , and let D be the foot of the altitude from C . Let X be a po…"
+    },
+    {
+      "id": "2013_p2",
+      "imo_id": "2013/2",
+      "year": 2013,
+      "number": 2,
+      "chapter": "2010s",
+      "title": "IMO 2013/2 (combinatorial-geometry)",
+      "source_locus": "2013-C2",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A configuration of 4027 points in the plane is called Colombian if it consists of 2013 red points an…"
+    },
+    {
+      "id": "2013_p3",
+      "imo_id": "2013/3",
+      "year": 2013,
+      "number": 3,
+      "chapter": "2010s",
+      "title": "IMO 2013/3 (plane-euclidean)",
+      "source_locus": "2013-G6",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let the excircle of triangle ABC opposite the vertex A be tangent to the side BC at the point A1 . D…"
+    },
+    {
+      "id": "2013_p4",
+      "imo_id": "2013/4",
+      "year": 2013,
+      "number": 4,
+      "chapter": "2010s",
+      "title": "IMO 2013/4 (plane-euclidean)",
+      "source_locus": "2013-G1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be an acute-angled triangle with orthocentre H, and let W be a point on the side BC, lying s…"
+    },
+    {
+      "id": "2013_p6",
+      "imo_id": "2013/6",
+      "year": 2013,
+      "number": 6,
+      "chapter": "2010s",
+      "title": "IMO 2013/6 (combinatorial-geometry)",
+      "source_locus": "2013-C7",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let n ≥ 3 be an integer, and consider a circle with n + 1 equally spaced points marked on it. Consid…"
+    },
+    {
+      "id": "2014_p3",
+      "imo_id": "2014/3",
+      "year": 2014,
+      "number": 3,
+      "chapter": "2010s",
+      "title": "IMO 2014/3 (plane-euclidean)",
+      "source_locus": "2014-G5",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Convex quadrilateral ABCD has angle ABC = angle CDA = 90 deg. Point H is the foot of the perpendicul…"
+    },
+    {
+      "id": "2014_p4",
+      "imo_id": "2014/4",
+      "year": 2014,
+      "number": 4,
+      "chapter": "2010s",
+      "title": "IMO 2014/4 (plane-euclidean)",
+      "source_locus": "2014-G1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Points P and Q lie on side BC of acute-angled triangle ABC so that angle PAB = angle BCA and angle C…"
+    },
+    {
+      "id": "2014_p6",
+      "imo_id": "2014/6",
+      "year": 2014,
+      "number": 6,
+      "chapter": "2010s",
+      "title": "IMO 2014/6 (combinatorial-geometry)",
+      "source_locus": "2014-C5",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A set of lines in the plane is in general position if no two are parallel and no three pass through…"
+    },
+    {
+      "id": "2015_p1",
+      "imo_id": "2015/1",
+      "year": 2015,
+      "number": 1,
+      "chapter": "2010s",
+      "title": "IMO 2015/1 (combinatorial-geometry)",
+      "source_locus": "2015-C2",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "We say that a finite set S of points in the plane is balanced if, for any two different points A and…"
+    },
+    {
+      "id": "2015_p3",
+      "imo_id": "2015/3",
+      "year": 2015,
+      "number": 3,
+      "chapter": "2010s",
+      "title": "IMO 2015/3 (plane-euclidean)",
+      "source_locus": "2015-G6",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be an acute triangle with AB > AC. Let Gamma be its circumcircle, H its orthocentre, and F t…"
+    },
+    {
+      "id": "2015_p4",
+      "imo_id": "2015/4",
+      "year": 2015,
+      "number": 4,
+      "chapter": "2010s",
+      "title": "IMO 2015/4 (plane-euclidean)",
+      "source_locus": "2015-G1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Triangle ABC has circumcircle Omega and circumcentre O. A circle Gamma with centre A intersects the…"
+    },
+    {
+      "id": "2016_p1",
+      "imo_id": "2016/1",
+      "year": 2016,
+      "number": 1,
+      "chapter": "2010s",
+      "title": "IMO 2016/1 (plane-euclidean)",
+      "source_locus": "2016-G1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "(IMO 2016 Shortlist G1) In a convex pentagon ABCDE, let F be a point on AC such that angle FBC = 90…"
+    },
+    {
+      "id": "2016_p3",
+      "imo_id": "2016/3",
+      "year": 2016,
+      "number": 3,
+      "chapter": "2010s",
+      "title": "IMO 2016/3 (lattice-geometry)",
+      "source_locus": "2016-N7",
+      "domain": "number_theory",
+      "geometry_subtype": "lattice-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "sympy",
+        "sympy.ntheory"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "(IMO 2016 Shortlist N7) Let n be an odd positive integer. In the Cartesian plane, a cyclic polygon P…"
+    },
+    {
+      "id": "2016_p6",
+      "imo_id": "2016/6",
+      "year": 2016,
+      "number": 6,
+      "chapter": "2010s",
+      "title": "IMO 2016/6 (combinatorial-geometry)",
+      "source_locus": "2016-C7",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "(IMO 2016 Shortlist C7) Let n >= 2 be an integer. In the plane, there are n segments given in such a…"
+    },
+    {
+      "id": "2017_p3",
+      "imo_id": "2017/3",
+      "year": 2017,
+      "number": 3,
+      "chapter": "2010s",
+      "title": "IMO 2017/3 (combinatorial-geometry)",
+      "source_locus": "IMO 2017/3",
+      "domain": "combinatorics",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A hunter and an invisible rabbit play a game in the Euclidean plane. The rabbit’s starting point, A0…"
+    },
+    {
+      "id": "2017_p4",
+      "imo_id": "2017/4",
+      "year": 2017,
+      "number": 4,
+      "chapter": "2010s",
+      "title": "IMO 2017/4 (plane-euclidean)",
+      "source_locus": "IMO 2017/4",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let R and S be different points on a circle Ω such that RS is not a diameter. Let ` be the tangent l…"
+    },
+    {
+      "id": "2017_p6",
+      "imo_id": "2017/6",
+      "year": 2017,
+      "number": 6,
+      "chapter": "2010s",
+      "title": "IMO 2017/6 (lattice-geometry)",
+      "source_locus": "IMO 2017/6",
+      "domain": "number_theory",
+      "geometry_subtype": "lattice-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "sympy",
+        "sympy.ntheory"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "An ordered pair (x, y) of integers is a primitive point if the greatest common divisor of x and y is…"
+    },
+    {
+      "id": "2018_p1",
+      "imo_id": "2018/1",
+      "year": 2018,
+      "number": 1,
+      "chapter": "2010s",
+      "title": "IMO 2018/1 (plane-euclidean)",
+      "source_locus": "IMO 2018/1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let Γ be the circumcircle of acute-angled triangle ABC. Points D and E lie on segments AB and AC, re…"
+    },
+    {
+      "id": "2018_p4",
+      "imo_id": "2018/4",
+      "year": 2018,
+      "number": 4,
+      "chapter": "2010s",
+      "title": "IMO 2018/4 (lattice-geometry)",
+      "source_locus": "IMO 2018/4",
+      "domain": "combinatorics",
+      "geometry_subtype": "lattice-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "sympy",
+        "sympy.ntheory"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A site is any point (x, y) in the plane such that x and y are both positive integers less than or eq…"
+    },
+    {
+      "id": "2018_p6",
+      "imo_id": "2018/6",
+      "year": 2018,
+      "number": 6,
+      "chapter": "2010s",
+      "title": "IMO 2018/6 (plane-euclidean)",
+      "source_locus": "2018-G6",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "A convex quadrilateral ABCD satisfies AB · CD = BC · DA. Point X lies inside ABCD so that ∠XAB = ∠XC…"
+    },
+    {
+      "id": "2019_p2",
+      "imo_id": "2019/2",
+      "year": 2019,
+      "number": 2,
+      "chapter": "2010s",
+      "title": "IMO 2019/2 (plane-euclidean)",
+      "source_locus": "2019-G3",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "In triangle ABC, point A1 lies on side BC and point B1 lies on side AC. Let P and Q be points on seg…"
+    },
+    {
+      "id": "2019_p6",
+      "imo_id": "2019/6",
+      "year": 2019,
+      "number": 6,
+      "chapter": "2010s",
+      "title": "IMO 2019/6 (plane-euclidean)",
+      "source_locus": "2019-G7",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let I be the incentre of acute triangle ABC with AB 6= AC. The incircle ω of ABC is tangent to sides…"
+    },
+    {
+      "id": "2020_p1",
+      "imo_id": "2020/1",
+      "year": 2020,
+      "number": 1,
+      "chapter": "2020s",
+      "title": "IMO 2020/1 (plane-euclidean)",
+      "source_locus": "2020-G2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Consider the convex quadrilateral ABCD. The point P is in the interior of ABCD. The following ratio…"
+    },
+    {
+      "id": "2020_p6",
+      "imo_id": "2020/6",
+      "year": 2020,
+      "number": 6,
+      "chapter": "2020s",
+      "title": "IMO 2020/6 (combinatorial-geometry)",
+      "source_locus": "2020-G9",
+      "domain": "geometry",
+      "geometry_subtype": "combinatorial-geometry",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "sympy",
+        "python"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Prove that there exists a positive constant c such that the following statement is true: Consider an…"
+    },
+    {
+      "id": "2021_p3",
+      "imo_id": "2021/3",
+      "year": 2021,
+      "number": 3,
+      "chapter": "2020s",
+      "title": "IMO 2021/3 (plane-euclidean)",
+      "source_locus": "2021-G7",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let D be an interior point of the acute triangle ABC with AB > AC so that ∠DAB = ∠CAD. The point E o…"
+    },
+    {
+      "id": "2021_p4",
+      "imo_id": "2021/4",
+      "year": 2021,
+      "number": 4,
+      "chapter": "2020s",
+      "title": "IMO 2021/4 (plane-euclidean)",
+      "source_locus": "2021-G2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let Γ be a circle with centre I, and ABCD a convex quadrilateral such that each of the segments AB,…"
+    },
+    {
+      "id": "2022_p4",
+      "imo_id": "2022/4",
+      "year": 2022,
+      "number": 4,
+      "chapter": "2020s",
+      "title": "IMO 2022/4 (plane-euclidean)",
+      "source_locus": "2022-G1",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [
+        "imo_ag_30",
+        "newclid_imo",
+        "newclid_larger"
+      ],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy",
+        "alphageometry",
+        "newclid"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABCDE be a convex pentagon such that BC = DE. Assume that there is a point T inside ABCDE with T…"
+    },
+    {
+      "id": "2023_p2",
+      "imo_id": "2023/2",
+      "year": 2023,
+      "number": 2,
+      "chapter": "2020s",
+      "title": "IMO 2023/2 (plane-euclidean)",
+      "source_locus": "IMO 2023/2",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be an acute-angled triangle with AB < AC. Let Ω be the circumcircle of ABC. Let S be the mid…"
+    },
+    {
+      "id": "2023_p6",
+      "imo_id": "2023/6",
+      "year": 2023,
+      "number": 6,
+      "chapter": "2020s",
+      "title": "IMO 2023/6 (plane-euclidean)",
+      "source_locus": "IMO 2023/6",
+      "domain": "geometry",
+      "geometry_subtype": "plane-euclidean",
+      "benchmarks": [],
+      "toolsets": [
+        "geometor.model",
+        "geometor.explorer",
+        "geometor.wildberger",
+        "sympy"
+      ],
+      "field": "exact-symbolic",
+      "status": "open",
+      "excerpt": "Let ABC be an equilateral triangle. Let A1 , B1 , C1 be interior points of ABC such that BA1 = A1 C,…"
+    }
+  ]
+}

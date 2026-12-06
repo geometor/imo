@@ -1,0 +1,1121 @@
+:order: 5
+:nav_title: 2000–2009
+:breadcrumb_title: 2000–2009
+
+.. _imo-decade-2000_2009:
+
+2000–2009 (IMO 41–50)
+=====================
+
+**60 problems** in this span · **21 geometry-flagged**.
+
+.. contents:: Years
+   :local:
+   :depth: 1
+
+IMO 2000 (2 geometry)
+---------------------
+
+.. _imo-prob-2000_p1:
+
+IMO 2000/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry``
+
+.. container:: imo-statement
+
+   | AB is tangent to the circles CAM N and N M BD. M lies
+   | between C and D on the line CD, and CD is parallel to AB. The chords
+   | N A and CM meet at P ; the chords N B and M D meet at Q. The rays CA
+   | and DB meet at E. Prove that P E = QE.
+
+.. _imo-prob-2000_p2:
+
+IMO 2000/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | A, B, C are positive reals with product 1. Prove that (A − 1 +
+   | B )(B − 1 + C )(C − 1 + A ) ≤ 1.
+
+.. _imo-prob-2000_p3:
+
+IMO 2000/3
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | k is a positive real. N is an integer greater than 1. N points
+   | are placed on a line, not all coincident. A move is carried out as follows.
+   | Pick any two points A and B which are not coincident. Suppose that A lies
+   | to the right of B. Replace B by another point B 0 to the right of A such that
+   | AB 0 = kBA. For what values of k can we move the points arbitrarily far to
+   | the right by repeated moves?
+
+.. _imo-prob-2000_p4:
+
+IMO 2000/4
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | 100 cards are numbered 1 to 100 (each card different) and
+   | placed in 3 boxes (at least one card in each box). How many ways can this
+   | be done so that if two boxes are selected and a card is taken from each, then
+   | the knowledge of their sum alone is always sufficient to identify the third
+   | box?
+
+.. _imo-prob-2000_p5:
+
+IMO 2000/5
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Can we find N divisible by just 2000 different primes, so that
+   | N divides 2N + 1? [N may be divisible by a prime power.]
+
+.. _imo-prob-2000_p6:
+
+IMO 2000/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | A1 A2 A3 is an acute-angled triangle. The foot of the altitude
+   | from Ai is Ki and the incircle touches the side opposite Ai at Li . The line
+   | K1 K2 is reflected in the line L1 L2 . Similarly, the line K2 K3 is reflected in
+   | L2 L3 and K3 K1 is reflected in L3 L1 . Show that the three new lines form a
+   | triangle with vertices on the incircle.
+
+IMO 2001 (2 geometry)
+---------------------
+
+.. _imo-prob-2001_p1:
+
+IMO 2001/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let ABC be an acute-angled triangle with circumcentre O . Let P on BC be the foot of the altitude from A.
+   | Suppose that BCA  ABC  30 .
+   | Prove that CAB  COP  90 .
+
+.. _imo-prob-2001_p2:
+
+IMO 2001/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that
+   |
+   | b
+   | c
+   | a
+   |   
+   |   1
+   | 
+   |   
+   | 
+   | 
+   | 
+   | b2  8ca
+   | c2  8ab
+   | a2  8bc
+   | for all positive real numbers a, b and c .
+
+.. _imo-prob-2001_p3:
+
+IMO 2001/3
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Twenty-one girls and twenty-one boys took part in a mathematical contest.
+   | • Each contestant solved at most six problems.
+   | • For each girl and each boy, at least one problem was solved by both of them.
+   | Prove that there was a problem that was solved by at least three girls and at least three boys.
+
+.. _imo-prob-2001_p4:
+
+IMO 2001/4
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let n be an odd integer greater than 1, and let k1 , k2 , …, kn be given integers. For each of the n permutations
+   | a  a1 , a2 , …, an  of 1, 2, …, n , let
+   | n
+   |
+   | Sa   ki ai .
+   | i1
+   |
+   | Prove that there are two permutations b and c, b
+   |
+   | c, such that n  is a divisor of Sb
+   |
+   | http://imo.wolfram.com/
+   |
+   | Sc.
+   |
+   | IMO 2001 Competition Problems
+
+.. _imo-prob-2001_p5:
+
+IMO 2001/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | In a triangle ABC , let AP bisect BAC , with P on BC , and let BQ bisect ABC , with Q on CA.
+   | It is known that BAC  60 and that AB  BP  AQ  QB.
+   | What are the possible angles of triangle ABC ?
+
+.. _imo-prob-2001_p6:
+
+IMO 2001/6
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let a, b, c, d be integers with a
+   |
+   | ac  bd  b  d  a
+   |
+   | b
+   |
+   | c
+   |
+   | d
+   |
+   | cb  d
+   |
+   | 0. Suppose that
+   |
+   | a  c.
+   |
+   | Prove that ab  cd is not prime.
+   |
+   | http://imo.wolfram.com/
+
+IMO 2002 (2 geometry)
+---------------------
+
+.. _imo-prob-2002_p1:
+
+IMO 2002/1
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | S is the set of all (h, k) with h, k non-negative integers such
+   | that h + k < n. Each element of S is colored red or blue, so that if (h, k)
+   | is red and h0 ≤ h, k 0 ≤ k, then (h0 , k 0 ) is also red. A type 1 subset of S has
+   | n blue elements with different first member and a type 2 subset of S has n
+   | blue elements with different second member. Show that there are the same
+   | number of type 1 and type 2 subsets.
+
+.. _imo-prob-2002_p2:
+
+IMO 2002/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | BC is a diameter of a circle center O. A is any point on
+   | the circle with 6 AOC > 60o . EF is the chord which is the perpendicular
+   | bisector of AO. D is the midpoint of the minor arc AB. The line through
+   | O parallel to AD meets AC at J. Show that J is the incenter of triangle
+   | CEF .
+
+.. _imo-prob-2002_p3:
+
+IMO 2002/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Find all pairs of integers m > 2, n > 2 such that there are
+   | infinitely many positive integers k for which k n + k 2 − 1 divides k m + k − 1.
+
+.. _imo-prob-2002_p4:
+
+IMO 2002/4
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | The positive divisors of the integer n > 1 are d1 < d2 < . . . <
+   | dk , so that d1 = 1, dk = n. Let d = d1 d2 + d2 d3 + · · · + dk−1 dk . Show that
+   | d < n2 and find all n for which d divides n2 .
+
+.. _imo-prob-2002_p5:
+
+IMO 2002/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all real-valued functions on the reals such that (f (x) +
+   | f (y))((f (u) + f (v)) = f (xu − yv) + f (xv + yu) for all x, y, u, v.
+
+.. _imo-prob-2002_p6:
+
+IMO 2002/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | n > 2 circles of radius 1 are drawn in the plane so that no line
+   | meets more than two of the circles. Their centers are O1 , O2 , · · · , On . Show
+   | P
+   | that i<j 1/Oi Oj ≤ (n − 1)π/4.
+
+IMO 2003 (2 geometry)
+---------------------
+
+.. _imo-prob-2003_p1:
+
+IMO 2003/1
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | S is the set {1, 2, 3, . . . , 1000000}. Show that for any subset A
+   | of S with 101 elements we can find 100 distinct elements xi of S, such that
+   | the sets {a + xi \|a ∈ A} are all pairwise disjoint.
+
+.. _imo-prob-2003_p2:
+
+IMO 2003/2
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Find all pairs (m, n) of positive integers such that 2mn2m−n3 +1
+   | is a positive integer.
+
+.. _imo-prob-2003_p3:
+
+IMO 2003/3 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | A convex hexagon has the property
+   | √that for any pair of opposite
+   | sides the distance between their midpoints is 3/2 times the sum of their
+   | lengths Show that all the hexagon’s angles are equal.
+
+.. _imo-prob-2003_p4:
+
+IMO 2003/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | ABCD is cyclic. The feet of the perpendicular from D to the
+   | lines AB, BC, CA are P, Q, R respectively. Show that the angle bisectors of
+   | ABC and CDA meet on the line AC iff RP = RQ.
+
+.. _imo-prob-2003_p5:
+
+IMO 2003/5
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Given n > 2 and reals x1 ≤ x2 ≤ · · · ≤ xn , show that
+   | P
+   | P
+   | ( i,j \|xi − xj \|)2 ≤ 32 (n2 − 1) i,j (xi − xj )2 . Show that we have equality iff
+   | the sequence is an arithmetic progression.
+
+.. _imo-prob-2003_p6:
+
+IMO 2003/6
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Show that for each prime p, there exists a prime q such that
+   | np − p is not divisible by q for any positive integer n.
+
+IMO 2004 (2 geometry)
+---------------------
+
+.. _imo-prob-2004_p1:
+
+IMO 2004/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let ABC be an acute-angled triangle with AB 6= AC. The
+   | circle with diameter BC intersects the sides AB and AC at M and N
+   | respectively. Denote by O the midpoint of the side BC. The bisectors of
+   | the angles 6 BAC and 6 M ON intersect at R. Prove that the circumcircles
+   | of the triangles BM R and CN R have a common point lying on the side
+   | BC.
+
+.. _imo-prob-2004_p2:
+
+IMO 2004/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all polynomials f with real coefficients such that for all
+   | reals a,b,c such that ab + bc + ca = 0 we have the following relations
+   | f (a − b) + f (b − c) + f (c − a) = 2f (a + b + c).
+
+.. _imo-prob-2004_p3:
+
+IMO 2004/3
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Define a ”hook” to be a figure made up of six unit squares
+   | as shown below in the picture, or any of the figures obtained by applying
+   | rotations and reflections to this figure.
+   |
+   | Determine all m×n rectangles that can be covered without gaps and without
+   | overlaps with hooks such that
+   | • the rectangle is covered without gaps and without overlaps
+   | • no part of a hook covers area outside the rectagle.
+
+.. _imo-prob-2004_p4:
+
+IMO 2004/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let n ≥ 3 be an integer. Let t1 , t2 , ..., tn be positive real
+   | numbers such that
+   | n + 1 > (t1 + t2 + ... + tn )
+   | + + ... +
+   | .
+   | t1 t2
+   | tn
+   | 
+   |
+   | 
+   |
+   | Show that ti , tj , tk are side lengths of a triangle for all i, j, k with
+   | 1 ≤ i < j < k ≤ n.
+
+.. _imo-prob-2004_p5:
+
+IMO 2004/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | In a convex quadrilateral ABCD the diagonal BD does not
+   | bisect the angles ABC and CDA. The point P lies inside ABCD and
+   | satisfies
+   | 6 P BC = 6 DBA and 6 P DC = 6 BDA.
+   | Prove that ABCD is a cyclic quadrilateral if and only if AP = CP .
+
+.. _imo-prob-2004_p6:
+
+IMO 2004/6
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | We call a positive integer alternating if every two consecutive
+   | digits in its decimal representation are of different parity.
+   | Find all positive integers n such that n has a multiple which is alternating.
+
+IMO 2005 (2 geometry)
+---------------------
+
+.. _imo-prob-2005_p1:
+
+IMO 2005/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Six points are chosen on the sides of an equilateral triangle
+   | ABC: A1 , A2 on BC, B1 , B2 on CA and C1 , C2 on AB, such that they are
+   | the vertices of a convex hexagon A1 A2 B1 B2 C1 C2 with equal side lengths.
+   | Prove that the lines A1 B2 , B1 C2 and C1 A2 are concurrent.
+
+.. _imo-prob-2005_p2:
+
+IMO 2005/2
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let a1 , a2 , . . . be a sequence of integers with infinitely many
+   | positive and negative terms. Suppose that for every positive integer n the
+   | numbers a1 , a2 , . . . , an leave n different remainders upon division by n.
+   | Prove that every integer occurs exactly once in the sequence a1 , a2 , . . ..
+
+.. _imo-prob-2005_p3:
+
+IMO 2005/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Let x, y, z be three positive reals such that xyz ≥ 1. Prove
+   | that
+   | x5 − x2
+   | y5 − y2
+   | z5 − z2
+   | + 2
+   | + 2
+   | ≥ 0.
+   | x +y +z
+   | x +y +z
+   | x + y2 + z5
+
+.. _imo-prob-2005_p4:
+
+IMO 2005/4
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Determine all positive integers relatively prime to all the terms
+   | of the infinite sequence
+   | an = 2n + 3n + 6n − 1, n ≥ 1.
+
+.. _imo-prob-2005_p5:
+
+IMO 2005/5 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let ABCD be a fixed convex quadrilateral with BC = DA
+   | and BC not parallel with DA. Let two variable points E and F lie of the
+   | sides BC and DA, respectively and satisfy BE = DF . The lines AC and
+   | BD meet at P , the lines BD and EF meet at Q, the lines EF and AC meet
+   | at R.
+   | Prove that the circumcircles of the triangles P QR, as E and F vary, have a
+   | common point other than P .
+
+.. _imo-prob-2005_p6:
+
+IMO 2005/6
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | In a mathematical competition, in which 6 problems were
+   | posed to the participants, every two of these problems were solved by more
+   | than 25 of the contestants. Moreover, no contestant solved all the 6 problems.
+   | Show that there are at least 2 contestants who solved exactly 5 problems
+   | each.
+
+IMO 2006 (3 geometry)
+---------------------
+
+.. _imo-prob-2006_p1:
+
+IMO 2006/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let ABC be a triangle with incentre I. A point P in the interior of the
+   | triangle satisfies
+   | 6 P BA + 6 P CA = 6 P BC + 6 P CB.
+   | Show that AP ≥ AI, and that equality holds if and only if P = I.
+
+.. _imo-prob-2006_p2:
+
+IMO 2006/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Combinatorics · **[GEOMETRY: combinatorial-geometry]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, sympy, python``
+
+.. container:: imo-statement
+
+   | Let P be a regular 2006-gon. A diagonal of P is called good if its endpoints
+   | divide the boundary of P into two parts, each composed of an odd number of sides of P .
+   | The sides of P are also called good .
+   | Suppose P has been dissected into triangles by 2003 diagonals, no two of which have
+   | a common point in the interior of P . Find the maximum number of isosceles triangles
+   | having two good sides that could appear in such a configuration.
+
+.. _imo-prob-2006_p3:
+
+IMO 2006/3
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Determine the least real number M such that the inequality
+   | ab(a2 − b2 ) + bc(b2 − c2 ) + ca(c2 − a2 ) ≤ M (a2 + b2 + c2 )2
+   | holds for all real numbers a, b and c.
+   |
+   | Time allowed: 4 hours 30 minutes
+   |
+   | day: 2
+   |
+   | 13 July 2006
+
+.. _imo-prob-2006_p4:
+
+IMO 2006/4
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Determine all pairs (x, y) of integers such that
+   | 1 + 2x + 22x+1 = y 2 .
+
+.. _imo-prob-2006_p5:
+
+IMO 2006/5
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let P (x) be a polynomial of degree n > 1 with integer coefficients and let
+   | k be a positive integer. Consider the polynomial Q(x) = P (P (. . . P (P (x)) . . .)), where P
+   | occurs k times. Prove that there are at most n integers t such that Q(t) = t.
+
+.. _imo-prob-2006_p6:
+
+IMO 2006/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: geometric-inequality]**
+
+**Toolsets:** ``geometor.model, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Assign to each side b of a convex polygon P the maximum area of a triangle
+   | that has b as a side and is contained in P . Show that the sum of the areas assigned to
+   | the sides of P is at least twice the area of P .
+   |
+   | Time allowed: 4 hours 30 minutes
+
+IMO 2007 (2 geometry)
+---------------------
+
+.. _imo-prob-2007_p1:
+
+IMO 2007/1
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Real numbers a1 , a2 , . . . , an are given. For each i (1 ≤ i ≤ n) define
+   | di = max{aj : 1 ≤ j ≤ i} − min{aj : i ≤ j ≤ n}
+   | and let
+   | d = max{di : 1 ≤ i ≤ n}.
+   | (a) Prove that, for any real numbers x1 ≤ x2 ≤ · · · ≤ xn ,
+   | d
+   | max{\|xi − ai \| : 1 ≤ i ≤ n} ≥ .
+   |
+   | (∗)
+   |
+   | (b) Show that there are real numbers x1 ≤ x2 ≤ · · · ≤ xn such that equality holds
+   | in (∗).
+
+.. _imo-prob-2007_p2:
+
+IMO 2007/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]**
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Consider five points A, B, C, D and E such that ABCD is a parallelogram
+   | and BCED is a cyclic quadrilateral. Let \` be a line passing through A. Suppose that
+   | \` intersects the interior of the segment DC at F and intersects line BC at G. Suppose
+   | also that EF = EG = EC. Prove that \` is the bisector of angle DAB.
+
+.. _imo-prob-2007_p3:
+
+IMO 2007/3
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | In a mathematical competition some competitors are friends. Friendship
+   | is always mutual. Call a group of competitors a clique if each two of them are friends. (In
+   | particular, any group of fewer than two competitors is a clique.) The number of members
+   | of a clique is called its size.
+   | Given that, in this competition, the largest size of a clique is even, prove that the
+   | competitors can be arranged in two rooms such that the largest size of a clique contained
+   | in one room is the same as the largest size of a clique contained in the other room.
+   |
+   | Time allowed: 4 hours 30 minutes
+
+.. _imo-prob-2007_p4:
+
+IMO 2007/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | In triangle ABC the bisector of angle BCA intersects the circumcircle
+   | again at R, the perpendicular bisector of BC at P , and the perpendicular bisector of AC
+   | at Q. The midpoint of BC is K and the midpoint of AC is L. Prove that the triangles
+   | RP K and RQL have the same area.
+
+.. _imo-prob-2007_p5:
+
+IMO 2007/5
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let a and b be positive integers. Show that if 4ab − 1 divides (4a2 − 1)2 ,
+   | then a = b.
+
+.. _imo-prob-2007_p6:
+
+IMO 2007/6
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let n be a positive integer. Consider
+   | S = {(x, y, z) : x, y, z ∈ {0, 1, . . . , n}, x + y + z > 0}
+   | as a set of (n + 1)3 − 1 points in three-dimensional space. Determine the smallest possible
+   | number of planes, the union of which contains S but does not include (0, 0, 0).
+   |
+   | Time allowed: 4 hours 30 minutes
+
+IMO 2008 (2 geometry)
+---------------------
+
+.. _imo-prob-2008_p1:
+
+IMO 2008/1 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | An acute-angled triangle ABC has orthocentre H. The circle passing through H with
+   | centre the midpoint of BC intersects the line BC at A1 and A2 . Similarly, the circle passing through
+   | H with centre the midpoint of CA intersects the line CA at B1 and B2 , and the circle passing through
+   | H with centre the midpoint of AB intersects the line AB at C1 and C2 . Show that A1 , A2 , B1 , B2 ,
+   | C1 , C2 lie on a circle.
+
+.. _imo-prob-2008_p2:
+
+IMO 2008/2
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | (a) Prove that
+   | x2
+   | y2
+   | z2
+   | +
+   | +
+   | ≥1
+   | (x − 1)2
+   | (y − 1)2
+   | (z − 1)2
+   |
+   | for all real numbers x, y, z, each different from 1, and satisfying xyz = 1.
+   | (b) Prove that equality holds above for infinitely many triples of rational numbers x, y, z, each
+   | different from 1, and satisfying xyz = 1.
+
+.. _imo-prob-2008_p3:
+
+IMO 2008/3
+^^^^^^^^^^
+
+**Domain:** Number Theory
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Prove that there exist
+   | √ infinitely many positive integers n such that n + 1 has a prime
+   | divisor which is greater than 2n + 2n.
+   |
+   | Day: 2
+   |
+   | MADRID (SPAIN), JULY 10-22, 2008
+
+.. _imo-prob-2008_p4:
+
+IMO 2008/4
+^^^^^^^^^^
+
+**Domain:** Algebra
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Find all functions f : (0, ∞) → (0, ∞) (so, f is a function from the positive real
+   | numbers to the positive real numbers) such that
+   | 
+   |
+   | 2
+   |
+   | f (w)
+   |
+   | 
+   |
+   | + f (x)
+   |
+   | f (y 2 ) + f (z 2 )
+   |
+   | 2
+   |
+   | =
+   |
+   | w 2 + x2
+   | y2 + z2
+   |
+   | for all positive real numbers w, x, y, z, satisfying wx = yz.
+
+.. _imo-prob-2008_p5:
+
+IMO 2008/5
+^^^^^^^^^^
+
+**Domain:** Combinatorics
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let n and k be positive integers with k ≥ n and k − n an even number. Let 2n lamps
+   | labelled 1, 2, . . . , 2n be given, each of which can be either on or off. Initially all the lamps are off.
+   | We consider sequences of steps: at each step one of the lamps is switched (from on to off or from off
+   | to on).
+   | Let N be the number of such sequences consisting of k steps and resulting in the state where
+   | lamps 1 through n are all on, and lamps n + 1 through 2n are all off.
+   | Let M be the number of such sequences consisting of k steps, resulting in the state where lamps
+   | 1 through n are all on, and lamps n + 1 through 2n are all off, but where none of the lamps n + 1
+   | through 2n is ever switched on.
+   | Determine the ratio N/M .
+
+.. _imo-prob-2008_p6:
+
+IMO 2008/6 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Benchmarks: ``imo_ag_30, newclid_imo``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let ABCD be a convex quadrilateral with \|BA\| 6= \|BC\|. Denote the incircles of
+   | triangles ABC and ADC by ω1 and ω2 respectively. Suppose that there exists a circle ω tangent to
+   | the ray BA beyond A and to the ray BC beyond C, which is also tangent to the lines AD and CD.
+   | Prove that the common external tangents of ω1 and ω2 intersect on ω.
+
+IMO 2009 (2 geometry)
+---------------------
+
+.. _imo-prob-2009_p1:
+
+IMO 2009/1
+^^^^^^^^^^
+
+**Domain:** Number Theory · Shortlist ``2009-N3``
+
+**Toolsets:** ``sympy.ntheory, sympy, python``
+
+.. container:: imo-statement
+
+   | Let n be a positive integer and let a1 , . . . , ak (k ≥ 2) be distinct integers in the set
+   | {1, . . . , n} such that n divides ai (ai+1 −1) for i = 1, . . . , k −1. Prove that n does not divide ak (a1 −1).
+
+.. _imo-prob-2009_p2:
+
+IMO 2009/2 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2009-G2`` · Benchmarks: ``imo_ag_30, newclid_imo, newclid_larger``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy, alphageometry, newclid``
+
+.. container:: imo-statement
+
+   | Let ABC be a triangle with circumcentre O. The points P and Q are interior points
+   | of the sides CA and AB, respectively. Let K, L and M be the midpoints of the segments BP , CQ
+   | and P Q, respectively, and let Γ be the circle passing through K, L and M . Suppose that the line
+   | P Q is tangent to the circle Γ. Prove that OP = OQ.
+
+.. _imo-prob-2009_p3:
+
+IMO 2009/3
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2009-A6``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Suppose that s1 , s2 , s3 , . . . is a strictly increasing sequence of positive integers such
+   | that the subsequences
+   | ss1 , ss2 , ss3 , . . .
+   |
+   | and
+   |
+   | ss1 +1 , ss2 +1 , ss3 +1 , . . .
+   |
+   | are both arithmetic progressions. Prove that the sequence s1 , s2 , s3 , . . . is itself an arithmetic progression.
+   |
+   | Language:
+   |
+   | English
+   | Day:
+
+.. _imo-prob-2009_p4:
+
+IMO 2009/4 [GEOMETRY]
+^^^^^^^^^^^^^^^^^^^^^
+
+**Domain:** Geometry · **[GEOMETRY: plane-euclidean]** · Shortlist ``2009-G1``
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+.. container:: imo-statement
+
+   | Let ABC be a triangle with AB = AC. The angle bisectors of 6 CAB and 6 ABC
+   | meet the sides BC and CA at D and E, respectively. Let K be the incentre of triangle ADC.
+   | Suppose that 6 BEK = 45◦ . Find all possible values of 6 CAB.
+
+.. _imo-prob-2009_p5:
+
+IMO 2009/5
+^^^^^^^^^^
+
+**Domain:** Algebra · Shortlist ``2009-A3``
+
+**Toolsets:** ``sympy, python``
+
+.. container:: imo-statement
+
+   | Determine all functions f from the set of positive integers to the set of positive integers
+   | such that, for all positive integers a and b, there exists a non-degenerate triangle with sides of lengths
+   | a, f (b) and f (b + f (a) − 1).
+   | (A triangle is non-degenerate if its vertices are not collinear.)
+
+.. _imo-prob-2009_p6:
+
+IMO 2009/6
+^^^^^^^^^^
+
+**Domain:** Combinatorics · Shortlist ``2009-C7``
+
+**Toolsets:** ``python, sympy``
+
+.. container:: imo-statement
+
+   | Let a1 , a2 , . . . , an be distinct positive integers and let M be a set of n − 1 positive
+   | integers not containing s = a1 + a2 + · · · + an . A grasshopper is to jump along the real axis, starting
+   | at the point 0 and making n jumps to the right with lengths a1 , a2 , . . . , an in some order. Prove that
+   | the order can be chosen in such a way that the grasshopper never lands on any point in M .

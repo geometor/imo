@@ -1,0 +1,71 @@
+:order: 2
+:nav_title: IMO 1959/5
+:breadcrumb_title: IMO 1959/5
+
+.. _imo-sol-y1959_p5:
+
+IMO 1959/5 — Twin Squares: Concurrency, Fixed Point & Locus
+===========================================================
+
+**Domain:** ``Geometry`` · **Geometry Subtype:** ``plane-euclidean`` · **Field:** ``Q(L, t)`` · **Status:** **VERIFIED**
+
+**Method:** Exact rational geometor.model + L2 parametric SymPy proof over Q(L, t)
+
+**Toolsets:** ``geometor.model, geometor.explorer, geometor.wildberger, sympy``
+
+Problem Statement
+-----------------
+
+.. container:: imo-statement
+
+   | An arbitrary point M is selected in the interior of the segment AB. The
+   | squares AM CD and M BEF are constructed on the same side of AB, with
+   | the segments AM and M B as their respective bases. The circles circumscribed about these squares, with centers P and Q, intersect at M and also
+   | at another point N. Let N 0 denote the point of intersection of the straight
+   | lines AF and BC.
+   | (a) Prove that the points N and N 0 coincide.
+   | (b) Prove that the straight lines M N pass through a fixed point S independent of the choice of M.
+   | (c) Find the locus of the midpoints of the segments P Q as M varies between
+   | A and B.
+
+Interactive Symbolic Figure
+---------------------------
+
+.. image:: /_static/figures/y1959_p5.svg
+   :alt: Exact symbolic construction for IMO 1959/5
+   :class: euclid-graphic
+
+Proof Strategy & Symbolic Construction
+--------------------------------------
+
+Placing A=(0,0), B=(L,0), M=(t,0) for arbitrary 0 < t < L proves all three parts identically as rational polynomial identities: (a) AF ⊥ BC meets at N, which lies on both circumcircles (diameters AC and BF); (b) MN always passes through the lower Thales semicircle midpoint S = (L/2, -L/2); (c) the midpoint K of PQ equals ((L + 2t)/4, L/4), tracing the open horizontal segment from (L/4, L/4) to (3L/4, L/4).
+
+- (a) Direction vectors AF = (t, L-t) and BC = (t-L, t) have dot product 0, so AF ⊥ BC. Since M, C, F are collinear on x = t, ∠ANC = 90° and ∠BNF = 90°, putting N' = AF ∩ BC on both square circumcircles -> N' = N.
+- (b) Since N lies on the upper Thales semicircle of AB and ∠ANM = ∠BNM = 45°, line MN bisects ∠ANB and passes through fixed lower-arc midpoint S = (L/2, -L/2).
+- (c) P = (t/2, t/2) and Q = ((L+t)/2, (L-t)/2) give K = ((L+2t)/4, L/4), an open segment of length L/2 parallel to AB at distance L/4.
+
+Symbolic Verification Ledger
+----------------------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 28 12 60
+
+   * - Assertion
+     - Result
+     - Exact Symbolic Detail
+   * - ``part_a_N_equals_N_prime_generic``
+     - **PASS**
+     - For all L, t: N' = (t^2 L / (t^2+(L-t)^2), t(L-t)L / (t^2+(L-t)^2)) satisfies AF=0, BC=0, omega1=0, omega2=0
+   * - ``part_a_AF_perp_BC_and_spread``
+     - **PASS**
+     - Generic dot(AF, BC) = 0; instantiated spread(AN, BN) = 1
+   * - ``part_b_fixed_point_S_collinear_generic``
+     - **PASS**
+     - det(M, N, S) = 0 identically for S = (L/2, -L/2) independent of M
+   * - ``part_c_midpoint_locus_generic``
+     - **PASS**
+     - K(t) = (L/4 + t/2, L/4): open segment (L/4, L/4)..(3L/4, L/4) parallel to AB
+   * - ``model_exact_float_free``
+     - **PASS**
+     - 15 points, 3 lines, 3 circles verified 100% exact symbolic

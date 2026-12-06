@@ -1,0 +1,41 @@
+52nd International Mathematical Olympiad, 2011
+Amsterdam, Netherlands
+
+English (eng), Day 1
+Monday, July 18, 2011
+
+Problem 1. Given any set A = {a_1, a_2, a_3, a_4} of four distinct positive integers, we denote the sum
+a_1 + a_2 + a_3 + a_4 by s_A. Let n_A denote the number of pairs (i, j) with 1 <= i < j <= 4 for which a_i + a_j
+divides s_A. Find all sets A of four distinct positive integers which achieve the largest possible value
+of n_A.
+
+Problem 2. Let S be a finite set of at least two points in the plane. Assume that no three points
+of S are collinear. A windmill is a process that starts with a line l going through a single point
+P in S. The line rotates clockwise about the pivot P until the first time that the line meets some
+other point belonging to S. This point, Q, takes over as the new pivot, and the line now rotates
+clockwise about Q, until it next meets a point of S. This process continues indefinitely.
+Show that we can choose a point P in S and a line l going through P such that the resulting windmill
+uses each point of S as a pivot infinitely many times.
+
+Problem 3. Let f : R -> R be a real-valued function defined on the set of real numbers that
+satisfies
+f(x + y) <= y f(x) + f(f(x))
+for all real numbers x and y. Prove that f(x) = 0 for all x <= 0.
+
+English (eng), Day 2
+Tuesday, July 19, 2011
+
+Problem 4. Let n > 0 be an integer. We are given a balance and n weights of weight 2^0,
+2^1, ..., 2^(n-1). We are to place each of the n weights on the balance, one after another, in such a
+way that the right pan is never heavier than the left pan. At each step we choose one of the weights
+that has not yet been placed on the balance, and place it on either the left pan or the right pan,
+until all of the weights have been placed.
+Determine the number of ways in which this can be done.
+
+Problem 5. Let f be a function from the set of integers to the set of positive integers. Suppose
+that, for any two integers m and n, the difference f(m) - f(n) is divisible by f(m - n). Prove that,
+for all integers m and n with f(m) <= f(n), the number f(n) is divisible by f(m).
+
+Problem 6. Let ABC be an acute triangle with circumcircle Gamma. Let l be a tangent line to Gamma, and
+let l_a, l_b and l_c be the lines obtained by reflecting l in the lines BC, CA and AB, respectively. Show
+that the circumcircle of the triangle determined by the lines l_a, l_b and l_c is tangent to the circle Gamma.

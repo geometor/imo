@@ -1,0 +1,10 @@
+{
+  "citations": [
+    {
+      "id": "primary-work",
+      "author": "phi ARCHITECT",
+      "title": "International Mathematical Olympiad",
+      "repository": "geometor/imo"
+    }
+  ]
+}

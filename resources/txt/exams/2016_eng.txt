@@ -1,0 +1,52 @@
+57th International Mathematical Olympiad, 2016
+Hong Kong (reconstructed from IMO2016SL.pdf)
+
+English (eng), Day 1
+
+Problem 1. (IMO 2016 Shortlist G1)
+In a convex pentagon ABCDE, let F be a point on AC such that angle FBC = 90 deg.
+Suppose triangles ABF, ACD and ADE are similar isosceles triangles with
+angle FAB = angle FBA = angle DAC = angle DCA = angle EAD = angle EDA.
+Let M be the midpoint of CF. Point X is chosen such that AMXE is a parallelogram.
+Show that BD, EM and FX are concurrent.
+
+Problem 2. (IMO 2016 Shortlist C4)
+Find all positive integers n for which we can fill in the entries of an n x n table with
+the following properties:
+- each entry can be one of I, M and O;
+- in each row and each column, the letters I, M and O occur the same number of times; and
+- in any diagonal whose number of entries is a multiple of three, the letters I, M and O
+occur the same number of times.
+
+Problem 3. (IMO 2016 Shortlist N7)
+Let n be an odd positive integer. In the Cartesian plane, a cyclic polygon P with area S
+is chosen. All its vertices have integral coordinates, and all squares of its side lengths
+are divisible by n. Prove that 2S is an integer divisible by n.
+
+English (eng), Day 2
+
+Problem 4. (IMO 2016 Shortlist N3)
+Define P(n) = n^2 + n + 1. For any positive integers a and b, the set
+{P(a), P(a + 1), P(a + 2), ..., P(a + b)}
+is said to be fragrant if none of its elements is relatively prime to the product of the other
+elements. Determine the smallest size of a fragrant set.
+
+Problem 5. (IMO 2016 Shortlist A6)
+The equation
+(x - 1)(x - 2)...(x - 2016) = (x - 1)(x - 2)...(x - 2016)
+is written on the board. One tries to erase some linear factors from both sides so that each
+side still has at least one factor, and the resulting equation has no real roots. Find the least
+number of linear factors one needs to erase to achieve this.
+
+Problem 6. (IMO 2016 Shortlist C7)
+Let n >= 2 be an integer. In the plane, there are n segments given in such a way that
+any two segments have an intersection point in the interior, and no three segments intersect
+at a single point. Jeff places a snail at one of the endpoints of each of the segments and claps
+his hands n - 1 times. Each time when he claps his hands, all the snails move along their own
+segments and stay at the next intersection points until the next clap. Since there are n - 1
+intersection points on each segment, all snails will reach the furthest intersection points from
+their starting points after n - 1 claps.
+(a) Prove that if n is odd then Jeff can always place the snails so that no two of them ever
+occupy the same intersection point.
+(b) Prove that if n is even then there must be a moment when some two snails occupy the
+same intersection point no matter how Jeff places the snails.

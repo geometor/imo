@@ -1,0 +1,10 @@
+{
+  "persons": [
+    {
+      "id": "primary-author",
+      "name": "phi ARCHITECT",
+      "role": "Primary Author",
+      "work": "International Mathematical Olympiad"
+    }
+  ]
+}
