@@ -62,11 +62,12 @@
       "url": "https://geometor.github.io/imo/catalog/",
       "kicker": "GEOMETOR • imo",
       "hero_kicker": "GEOMETOR Practice Workbench · 1959–2023",
-      "description": "This codex archives 386 problems across 64 International Mathematical Olympiads (1959–2023; no IMO was held in 1980), ported from the archived geometor/aimoprize collection alongside official IMO Shortlists (2006–2022) and…",
-      "description_source": "fallback",
+      "description": "Complete 1959–2023 archive of 386 International Mathematical Olympiad problems with taxonomy, 156 geometry problems, and exact symbolic workbenches.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/imo/_static/logo.png",
       "image": "https://geometor.github.io/imo/_static/figures/y1959_p5.svg",
       "image_alt": "International Mathematical Olympiad",
+      "media_style": "vector",
       "featured": 1,
       "labels": [
         "imo-catalog"
