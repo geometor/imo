@@ -8,6 +8,8 @@
 :kicker: GEOMETOR Practice Workbench · 1959–2023
 :card_image: _static/figures/y1959_p5.svg
 :featured: true
+:excerpt: Complete 1959–2023 archive of 386 International Mathematical Olympiad problems with taxonomy, 156 geometry problems, and exact symbolic workbenches.
+:media_style: vector
 
 .. _imo-catalog:
 
